@@ -23,6 +23,7 @@ class Watch:
     title: str
     start: dt.date
     end: dt.date
+    title_en: str | None = None
 
 
 @dataclass(frozen=True)
@@ -38,6 +39,8 @@ class Event:
     summary: str
     status: str
     sources: tuple[str, ...]
+    title_en: str | None = None
+    summary_en: str | None = None
 
 
 @dataclass(frozen=True)
@@ -57,6 +60,13 @@ def _date(value, where, errors):
         return None
 
 
+def _optional_text(doc, key, where, errors):
+    value = doc.get(key)
+    if value is not None and (not isinstance(value, str) or not value.strip()):
+        errors.append(f"{where}: {key} must be non-empty text when given")
+    return value
+
+
 def parse_config(watch_doc: dict, events_doc: dict) -> Config:
     errors: list[str] = []
 
@@ -67,6 +77,7 @@ def parse_config(watch_doc: dict, events_doc: dict) -> Config:
         errors.append("watch: start must be before end")
     if not w.get("title"):
         errors.append("watch.title is required")
+    watch_title_en = _optional_text(w, "title_en", "watch", errors)
 
     models = []
     seen = set()
@@ -98,11 +109,12 @@ def parse_config(watch_doc: dict, events_doc: dict) -> Config:
         for s in sources:
             if not str(s).startswith(("https://", "http://")):
                 errors.append(f"{where}: source is not a URL: {s!r}")
-        events.append(Event(date, e.get("title", ""), e.get("summary", ""), status, sources))
+        events.append(Event(date, e.get("title", ""), e.get("summary", ""), status, sources,
+                            _optional_text(e, "title_en", where, errors), _optional_text(e, "summary_en", where, errors)))
 
     if errors:
         raise ConfigError("\n".join(errors))
-    return Config(Watch(w["title"], start, end), tuple(models), tuple(sorted(events, key=lambda e: e.date)))
+    return Config(Watch(w["title"], start, end, watch_title_en), tuple(models), tuple(sorted(events, key=lambda e: e.date)))
 
 
 def load_config(root: Path) -> Config:

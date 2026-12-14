@@ -1,5 +1,6 @@
 # Events timeline. Each [[event]] needs: date, title, summary, status, sources.
 # status: confirmed (事实, needs >= 2 independent sources), reported (报道), rumor (传言).
+# Optional: title_en, summary_en for the English page at /en/; it falls back to title, summary.
 # Stick to what the sources say; no commentary.
 
 [[event]]
