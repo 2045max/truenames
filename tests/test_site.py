@@ -6,9 +6,12 @@ import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from truenames.site import build
+from unittest import mock
 
-from .fake import config
+from truenames.config import parse_config
+from truenames.site import SITE, build
+
+from .fake import WATCH, config
 
 FIXTURE = Path(__file__).resolve().parent / "fixture" / "data"
 NOW = dt.datetime(2026, 12, 22, 9, tzinfo=dt.timezone.utc)
@@ -59,6 +62,7 @@ class SiteTest(unittest.TestCase):
         build(config("acme/Base-7B", "lab/Vision-2B"), FIXTURE, self.out, NOW)
         files = [f for f in self.out.rglob("*") if f.is_file()]
         self.assertGreater(len(files), 5)
+        self.assertTrue({self.out / "en" / "index.html", self.out / "en" / "about.html"} <= set(files))
         for f in files:
             text = f.read_text()
             for repo in repos:
@@ -80,3 +84,78 @@ class SiteTest(unittest.TestCase):
         build(config("acme/Base-7B"), Path(self.tmp.name) / "missing", self.out, NOW)
         self.assertIn("等待首次快照", (self.out / "index.html").read_text())
         ET.parse(self.out / "feed.xml")
+
+    def test_english_pages(self):
+        build(config("acme/Base-7B", "lab/Vision-2B"), FIXTURE, self.out, NOW)
+        index = (self.out / "en" / "index.html").read_text()
+        self.assertIn('<html lang="en">', index)
+        for text in ("Day 9 of 100", "Days left: 92", "Deleted or private", "Recent changes", "acme/Base-7B"):
+            self.assertIn(text, index)
+        self.assertIn("Days left: '+left", index)  # in-page countdown speaks English too
+        self.assertNotIn("剩余", index)
+        about = (self.out / "en" / "about.html").read_text()
+        self.assertIn("<h1>Name and background</h1>", about)
+        self.assertIn('<a href="../about.html" hreflang="zh-CN" lang="zh-CN">Read it in Chinese</a>', about)  # no content/about.en.html yet
+        llms = (self.out / "llms.txt").read_text()
+        for page in ("en/index.html", "en/about.html"):
+            self.assertIn(f"({page})", llms)
+
+    def test_languages_cross_link(self):
+        build(config("acme/Base-7B"), FIXTURE, self.out, NOW)
+        for page, url in (("index.html", ""), ("about.html", "about.html")):
+            zh, en = (self.out / page).read_text(), (self.out / "en" / page).read_text()
+            self.assertIn('<html lang="zh-CN">', zh)
+            for html in (zh, en):
+                self.assertIn(f'<link rel="alternate" hreflang="zh-CN" href="{SITE}{url}">', html)
+                self.assertIn(f'<link rel="alternate" hreflang="en" href="{SITE}en/{url}">', html)
+                self.assertIn(f'<link rel="alternate" hreflang="x-default" href="{SITE}{url}">', html)
+            self.assertIn(f'<p class="mute">中文 / <a href="en/{page}" hreflang="en" lang="en">English</a></p>', zh)
+            self.assertIn(f'<p class="mute"><a href="../{page}" hreflang="zh-CN" lang="zh-CN">中文</a> / English</p>', en)
+
+    def test_links_resolve_in_both_languages(self):
+        build(config("acme/Base-7B", "lab/Vision-2B"), FIXTURE, self.out, NOW)
+        pages = list(self.out.rglob("*.html"))
+        self.assertEqual(len(pages), 4)
+        checked = 0
+        for page in pages:
+            for href in re.findall(r'href="([^"#]*)', page.read_text()):
+                if href.startswith(SITE):
+                    target = self.out / href.removeprefix(SITE)
+                elif re.match(r"[a-z]+:", href) or not href:
+                    continue
+                else:
+                    target = page.parent / href
+                if target.is_dir():
+                    target /= "index.html"
+                self.assertTrue(target.resolve().is_file(), f"{href} in {page.relative_to(self.out)}")
+                self.assertTrue(target.resolve().is_relative_to(self.out.resolve()), href)
+                checked += 1
+        self.assertGreater(checked, 40)
+
+    def test_english_event_text_falls_back_to_chinese(self):
+        src = ["https://example.org/a", "https://example.org/b"]
+        events = {"event": [
+            {"date": "2026-12-14", "title": "观察开始", "summary": "开始记录", "status": "reported", "sources": src,
+             "title_en": "Watch begins", "summary_en": "Recording starts"},
+            {"date": "2026-12-15", "title": "只有中文", "summary": "中文摘要", "status": "rumor", "sources": src},
+        ]}
+        cfg = parse_config({**WATCH, "model": [{"id": "acme/Base-7B", "origin": "CN"}]}, events)
+        build(cfg, FIXTURE, self.out, NOW)
+        zh, en = (self.out / "index.html").read_text(), (self.out / "en" / "index.html").read_text()
+        self.assertIn("观察开始", zh)
+        self.assertNotIn("Watch begins", zh)
+        for text in ("Watch begins", "Recording starts", "只有中文", "中文摘要", "Rumor"):
+            self.assertIn(text, en)
+        self.assertNotIn("观察开始", en)
+
+    def test_english_about_prose_when_present(self):
+        content = Path(self.tmp.name) / "content"
+        content.mkdir()
+        (content / "about.html").write_text("<p>中文正文</p>\n")
+        (content / "about.en.html").write_text("<!-- note -->\n<p>English prose</p>\n")
+        with mock.patch("truenames.site.CONTENT", content):
+            build(config("acme/Base-7B"), FIXTURE, self.out, NOW)
+        about = (self.out / "en" / "about.html").read_text()
+        self.assertIn("<p>English prose</p>", about)
+        self.assertNotIn("note", about)
+        self.assertNotIn("Read it in Chinese", about)

@@ -39,6 +39,14 @@ class ConfigTest(unittest.TestCase):
         self.assertRejects(WATCH, event(date="2026-13-01"))
         self.assertRejects({"watch": {**WATCH["watch"], "end": "2026-01-01"}}, event())
 
+    def test_optional_english_text(self):
+        cfg = parse_config({"watch": {**WATCH["watch"], "title_en": "T en"}}, event(title_en="t en", summary_en="s en"))
+        self.assertEqual((cfg.watch.title_en, cfg.events[0].title_en, cfg.events[0].summary_en), ("T en", "t en", "s en"))
+        self.assertIsNone(parse_config(WATCH, event()).events[0].title_en)
+        self.assertRejects(WATCH, event(title_en=""))
+        self.assertRejects(WATCH, event(summary_en=3))
+        self.assertRejects({"watch": {**WATCH["watch"], "title_en": " "}}, event())
+
     def test_rejects_bad_model(self):
         self.assertRejects({**WATCH, "model": [{"id": "no-slash", "origin": "CN"}]}, event())
         self.assertRejects({**WATCH, "model": [{"id": "a/b", "origin": "China"}]}, event())

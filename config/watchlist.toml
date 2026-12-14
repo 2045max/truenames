@@ -6,6 +6,7 @@
 
 [watch]
 title = "True Names · 开源模型 100 天观察"
+title_en = "True Names · 100 days of open models"  # optional, used by /en/
 start = "2026-12-14"
 end = "2027-03-24"
 

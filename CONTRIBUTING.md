@@ -9,8 +9,9 @@
    - `status` 只能是 `confirmed`（事实）、`reported`（报道）、`rumor`（传言）。
    - 每条至少一个来源链接。`confirmed` 至少两个独立来源。
    - 摘要只写来源里说了什么，不加评价。
+   - 可选 `title_en`、`summary_en`：英文页 /en/ 用它们，没有就显示中文。
 3. **代码和页面**：只用 Python 3.12 标准库，不加依赖。改了行为请加测试。
-4. **“名字与背景”页**：正文在 `content/about.html`，直接改 HTML 片段即可，不用碰 Python。每个事实附一个能打开的来源链接，外链只用 `https://`。
+4. **“名字与背景”页**：正文在 `content/about.html`（英文版在 `content/about.en.html`，没有这个文件时 /en/about.html 显示占位说明），直接改 HTML 片段即可，不用碰 Python。每个事实附一个能打开的来源链接，外链只用 `https://`。
 
 提交前运行：
 
@@ -35,9 +36,9 @@ python watch.py build   # 生成 site/，打开 site/index.html 看看
 PRs welcome. We accept:
 
 - **Watchlist entries** in `config/watchlist.toml`: a Hugging Face repo `id` plus `origin` (2-letter ISO country code).
-- **Events** in `config/events.toml`: `status` is `confirmed`, `reported` or `rumor`; every event needs at least one source URL, and `confirmed` needs at least two independent sources. Summaries state what the sources say, nothing more.
+- **Events** in `config/events.toml`: `status` is `confirmed`, `reported` or `rumor`; every event needs at least one source URL, and `confirmed` needs at least two independent sources. Summaries state what the sources say, nothing more. Optional `title_en` / `summary_en` feed the English page at /en/, which falls back to the Chinese text.
 - **Code / UI**: Python 3.12 stdlib only; add tests for behaviour changes.
-- **About page** prose lives in `content/about.html`, a plain HTML fragment. Every fact needs a source link that loads; external links use `https://`.
+- **About page** prose lives in `content/about.html` (English: `content/about.en.html`; until it exists /en/about.html shows a placeholder), a plain HTML fragment. Every fact needs a source link that loads; external links use `https://`.
 
 Run `python -m unittest`, `python watch.py check` and `python watch.py build` before pushing.
 
