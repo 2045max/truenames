@@ -95,7 +95,8 @@ class SiteTest(unittest.TestCase):
         self.assertNotIn("剩余", index)
         about = (self.out / "en" / "about.html").read_text()
         self.assertIn("<h1>Name and background</h1>", about)
-        self.assertIn('<a href="../about.html" hreflang="zh-CN" lang="zh-CN">Read it in Chinese</a>', about)  # no content/about.en.html yet
+        self.assertIn("<h2>Where the name comes from</h2>", about)  # content/about.en.html
+        self.assertNotIn("Read it in Chinese", about)
         llms = (self.out / "llms.txt").read_text()
         for page in ("en/index.html", "en/about.html"):
             self.assertIn(f"({page})", llms)

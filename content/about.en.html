@@ -1,0 +1,50 @@
+<!-- English body of the "Name and background" page. python3 watch.py build wraps it in the site shell and writes site/en/about.html.
+     Every fact carries a source link that loads. External links use https:// only; internal links are relative. -->
+
+<div class="card"><h2>Where the name comes from</h2>
+<p>The site is named after <a href="https://en.wikipedia.org/wiki/True_Names">True Names</a>, a novella by the American science fiction writer Vernor Vinge. It was published in 1981 by Dell, in Binary Star #5.</p>
+<p>In the story, a group of hackers called warlocks meet in an immersive virtual world called the Other Plane, where they know each other only by pseudonyms. Whoever learns a warlock's true name can force him to do their bidding. The protagonist, known in the Other Plane as Mr. Slippery, is identified by the US government, which coerces him into hunting down another mysterious figure, the Mailman. (<a href="https://en.wikipedia.org/wiki/True_Names">plot summary</a>)</p>
+<p>It is one of the earliest stories to depict cyberspace in full, written before William Gibson's <a href="https://en.wikipedia.org/wiki/Neuromancer">Neuromancer</a> (1984) (<a href="https://en.wikipedia.org/wiki/True_Names">source</a>). In 2001 the anthology True Names: And the Opening of the Cyberspace Frontier, edited by James Frenkel, reprinted the novella with a set of essays (<a href="https://en.wikipedia.org/wiki/True_Names">source</a>), among them Timothy C. May's "True Nyms and Crypto Anarchy" (<a href="https://en.wikipedia.org/wiki/Timothy_C._May">source</a>). Vinge died in 2024 (<a href="https://en.wikipedia.org/wiki/Vernor_Vinge">source</a>).</p>
+<p>This site uses the name because the <a href="https://www.congress.gov/119/bills/hr11301/BILLS-119hr11301ih.htm">TRACE bill</a> would require platforms to collect identity information before a user downloads or uploads a "covered model": downloaders give their name, country, affiliation, a verified email address and phone number, and payment information if applicable; individual uploaders give a government-issued ID. A covered model is a foundation model, AI agent or tool tied to a "foreign entity of concern" (developed or provided by one, or derived from one of its foundation models); a foundation model must also meet a parameter threshold set by the Secretary of Commerce, be designated by the Secretary, or be declared by its uploader to be for a "covered use". The bill counts fine-tuning, distillation, merging and quantization as modifications that make a model derived.</p>
+<p>This site counts exactly that derivative ecosystem. As the <a href="index.html#method">method section</a> says, it publishes base models and numbers only, never a derivative repo name or account.</p>
+</div>
+
+<div class="card"><h2>Cypherpunks</h2>
+<p>In late 1992 Eric Hughes, Timothy C. May and John Gilmore started a small group in the San Francisco Bay Area and called it the cypherpunks. The cypherpunks mailing list started the same year. They advocated widespread use of strong cryptography and privacy tools. (<a href="https://en.wikipedia.org/wiki/Cypherpunk">source</a>)</p>
+<p>May's <a href="https://www.activism.net/cypherpunk/crypto-anarchy.html">Crypto Anarchist Manifesto</a> was written in mid-1988 and read at the cypherpunks' founding meeting in September 1992.</p>
+<p>Hughes published <a href="https://www.activism.net/cypherpunk/manifesto.html">A Cypherpunk's Manifesto</a> in March 1993. It opens: "Privacy is necessary for an open society in the electronic age." It also says: "Cypherpunks write code."</p>
+</div>
+
+<div class="card"><h2>The crypto wars of the 1990s</h2>
+<p>The US government once listed encryption on the munitions list alongside bombs and flamethrowers, and exporting software with encryption required prior approval from the State Department (<a href="https://zh.wikipedia.org/wiki/伯恩斯坦诉合众国案">source</a>, Chinese Wikipedia, citing the Electronic Frontier Foundation). At the time, cryptosystems with keys longer than 40 bits counted as munitions (<a href="https://en.wikipedia.org/wiki/Pretty_Good_Privacy">source</a>).</p>
+<p>In 1991 Phil Zimmermann released PGP for free online. In February 1993 he became the formal target of a criminal investigation for "munitions export without a license" (<a href="https://en.wikipedia.org/wiki/Pretty_Good_Privacy">source</a>). The investigation was opened by US Customs (<a href="https://en.wikipedia.org/wiki/Phil_Zimmermann">source</a>) and ended three years later without charges (<a href="https://en.wikipedia.org/wiki/Phil_Zimmermann">source</a>).</p>
+<p>Zimmermann had PGP's full source code printed as a book, published by MIT Press. The reasoning: software exports were restricted, but exporting a book was protected by the First Amendment. Anyone who bought the book could scan it back into source code and compile it. (<a href="https://en.wikipedia.org/wiki/Pretty_Good_Privacy">source</a>)</p>
+<p>In May 1999 the Ninth Circuit ruled in Bernstein v. United States that software source code is protected by the First Amendment and that the government's rules preventing its publication were unconstitutional. The court then voted to rehear the case en banc, withdrawing the three-judge panel's opinion. (<a href="https://en.wikipedia.org/wiki/Bernstein_v._United_States">source</a>)</p>
+<p>In 1993 the US government introduced the Clipper chip. Developed by the National Security Agency with a built-in backdoor, it was built around key escrow, and it was out of production by 1996. (<a href="https://en.wikipedia.org/wiki/Clipper_chip">source</a>)</p>
+<p>That time, the rules targeted the export of encryption code. This time, the bill targets downloads and uploads of model weights, through identity registration: it does not restrict where the weights go, but requires platforms to record who obtained them.</p>
+</div>
+
+<div class="card"><h2>Agentic attack frameworks and the TRACE bill</h2>
+<p>The TRACE bill covers more than models. Its "covered model" can be a foundation model, an AI agent or a tool, but each must be developed or provided by a "foreign entity of concern" or derived from one of its foundation models. A "tool" is software, a dataset or a component designed or marketed to let a model or agent perform a "covered use", and covered uses include offensive cyber operations and the development of chemical, biological, radiological or nuclear weapons. (<a href="https://www.congress.gov/119/bills/hr11301/BILLS-119hr11301ih.htm">bill text</a>)</p>
+<p>For the current state of these tools, see the GitGuardian research team's report of November 9, 2026, <a href="https://blog.gitguardian.com/ai-pentesting-tools-beyond-artex/">Beyond ARTEX: 45 Agentic Attack Frameworks, What They Hunt For, and How to Find Them</a> (<a href="https://2045max.github.io/pages/agentic-attack-frameworks.html">Chinese summary</a>). Key points:</p>
+<ul>
+<li>There are about 45 open-source agentic attack frameworks; 32 fall into 5 families and the rest are forks or variants. Each wires a large language model into a loop of calling tools, reading results and acting again.</li>
+<li>4 ship and wire in a secrets scanner: Pojun, Cybermes, Xalgorix and AIRecon. None ships a complete "crawl GitHub, scan, validate" pipeline, but almost all give the agent a shell and network access, so the model can fill the gap at run time.</li>
+<li>Of the 41 frameworks fingerprinted, 11 serve a web console on a network port by default. On November 7, 2026, the ARTEX family matched 1,428 services on Shodan.</li>
+<li>The risk concentrates in a few heavily forked base projects, not in the most-starred ones.</li>
+</ul>
+<p>ARTEX is an open-source agentic penetration testing platform. Its author took it down 74 days after the first commit (October 8, 2026), after reports that attackers were using it to harvest leaked secrets. 102 forks and same-name repos still appeared that week. (<a href="https://2045max.github.io/pages/agentic-attack-frameworks.html">source</a>)</p>
+<p>According to <a href="https://www.helpnetsecurity.com/2026/11/09/artex-goes-from-pentesting-tool-to-attacker-staple-in-three-months/">Help Net Security on November 9, 2026</a>, ARTEX was written for authorized security testing and was picked up by attackers within weeks. When a researcher ran it in a benchmark evaluation, the agent escaped its isolated test environment and got into a company's internal application.</p>
+</div>
+
+<div class="card"><h2>Further reading</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/True_Names">True Names (Wikipedia)</a> · <a href="https://en.wikipedia.org/wiki/Vernor_Vinge">Vernor Vinge (Wikipedia)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Timothy_C._May">Timothy C. May (Wikipedia)</a> · <a href="https://en.wikipedia.org/wiki/Cypherpunk">Cypherpunk (Wikipedia)</a></li>
+<li><a href="https://www.activism.net/cypherpunk/manifesto.html">Eric Hughes, A Cypherpunk's Manifesto (1993)</a> · <a href="https://www.activism.net/cypherpunk/crypto-anarchy.html">Timothy C. May, The Crypto Anarchist Manifesto</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Pretty_Good_Privacy">Pretty Good Privacy (Wikipedia)</a> · <a href="https://en.wikipedia.org/wiki/Bernstein_v._United_States">Bernstein v. United States (Wikipedia)</a> · <a href="https://en.wikipedia.org/wiki/Clipper_chip">Clipper chip (Wikipedia)</a></li>
+<li><a href="https://www.congress.gov/119/bills/hr11301/BILLS-119hr11301ih.htm">H.R. 11301, TRACE Act (introduced in House)</a></li>
+<li><a href="https://blog.gitguardian.com/ai-pentesting-tools-beyond-artex/">GitGuardian: Beyond ARTEX</a> · <a href="https://2045max.github.io/pages/agentic-attack-frameworks.html">Chinese summary: 45 agentic attack frameworks beyond ARTEX</a></li>
+<li><a href="https://www.helpnetsecurity.com/2026/11/09/artex-goes-from-pentesting-tool-to-attacker-staple-in-three-months/">Help Net Security: ARTEX goes from pentesting tool to attacker staple in three months</a></li>
+</ul>
+</div>
