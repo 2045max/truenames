@@ -32,7 +32,7 @@ sources = ["https://www.cxodigitalpulse.com/microsoft-calls-for-mandatory-fronti
 
 [[event]]
 date = 2026-12-09
-title = "美国众议员提出 TRACE Act，要求平台登记 AI 模型上传和下载者"
+title = "美国众议员提出 TRACE Act，要求平台登记受管辖 AI 模型的上传和下载者"
 summary = "众议员 Josh Gottheimer 和 John Moolenaar 提出 TRACE Act（H.R. 11301），要求 Hugging Face、GitHub 等平台在用户上传或下载受管辖的 AI 模型、智能体和工具前收集并保存其登记信息，具体规则由美国商务部制定。法案已提交众议院能源和商业委员会。"
 status = "confirmed"
 sources = [
