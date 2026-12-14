@@ -79,7 +79,6 @@ def summarize(model, info: BaseInfo, state: dict[str, Row], listed: list[Derivat
     for row in state.values():
         counts[row.relation] += 1
         dl[row.relation] += downloads.get(row.id, 0)
-    top = sorted(state.values(), key=lambda r: (-downloads.get(r.id, 0), r.id))[:10]
     return {
         "id": info.id,
         "origin": model.origin,
@@ -91,7 +90,6 @@ def summarize(model, info: BaseInfo, state: dict[str, Row], listed: list[Derivat
         "created_at": info.created_at,
         "counts": counts,
         "derivative_downloads": dl,
-        "top": [{"id": r.id, "relation": r.relation, "downloads": downloads.get(r.id, 0)} for r in top],
         "uploaders": len({rid.split("/")[0] for rid in state}),
     }
 

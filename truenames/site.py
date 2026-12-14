@@ -10,7 +10,6 @@ from pathlib import Path
 from xml.sax.saxutils import escape as xesc, quoteattr
 
 from .config import RELATIONS, Config
-from .snapshot import tsv_name
 
 HF = "https://huggingface.co"
 REPO = "https://github.com/2045max/truenames"
@@ -20,11 +19,9 @@ KIND_CLASS = {"appeared": "up", "deleted": "down", "unlinked": "down", "renamed"
 GONE = ("deleted", "unlinked")
 STATUS_ZH = {"confirmed": "事实", "reported": "报道", "rumor": "传言"}
 DATA_FILES = [
-    ("data/bases.json", "每个基座的最新数据。JSON 数组，每项字段：id, origin（国家代码）, downloads（30 天）, downloads_all_time, likes, gated, license, created_at, counts{finetune,adapter,quantized,merge}, derivative_downloads{同上，30 天}, top[{id, relation, downloads}]（下载最多的 10 个衍生）, uploaders（衍生上传者去重数）。"),
+    ("data/bases.json", "每个基座的最新数据。JSON 数组，每项字段：id, origin（国家代码）, downloads（30 天）, downloads_all_time, likes, gated, license, created_at, counts{finetune,adapter,quantized,merge}, derivative_downloads{同上，30 天}, uploaders（衍生上传者去重数）。"),
     ("data/history.csv", "每次运行每个基座一行。列：run_ts, base, downloads, n_finetune, n_adapter, n_quantized, n_merge, derivative_downloads。"),
-    ("data/changes.ndjson", "变化记录，每行一个 JSON：{ts, base, repo, kind}，kind ∈ appeared, deleted, renamed, unlinked, gated, ungated。deleted 表示删除或转为私有。"),
     ("data/run.json", "最近一次成功运行：ts, bases, derivatives, uploaders（全部衍生的上传者去重数）, changes, requests, seconds。"),
-    ("data/derivatives/<org>__<name>.tsv", "每个基座的直接衍生仓库，按 id 排序，无表头。列（tab 分隔）：repo_id, relation, gated（true/false）, created_at。"),
 ]
 
 
@@ -174,7 +171,7 @@ def _kpis(bases, run, changes) -> str:
     ]
     items = "".join(f'<div class="kpi"><b>{v}</b><span>{escape(k)}</span></div>' for k, v in cells)
     return (f'<div class="kpis">{items}</div>'
-            f'<p><small>更新于 {escape(run["ts"])}（UTC）。* 上传者数是所有衍生仓库所属账号的去重总数，只给数字，不列出具体账号，这是有意的隐私选择。</small></p>')
+            f'<p><small>更新于 {escape(run["ts"])}（UTC）。* 上传者数是所有衍生仓库所属账号的去重总数。页面、订阅和网站上的数据文件只有基座和数字，不出现任何衍生仓库名或账号。</small></p>')
 
 
 def _board(bases, delta) -> str:
@@ -193,15 +190,27 @@ def _board(bases, delta) -> str:
             f'{"".join(rows)}</table></div>')
 
 
+def count_changes(changes) -> dict[tuple[str, str], dict[str, int]]:
+    """(run ts, base) -> {kind: count}. Derivative repo ids stop here."""
+    out: dict[tuple[str, str], dict[str, int]] = {}
+    for c in changes:
+        kinds = out.setdefault((c["ts"], c["base"]), {})
+        kinds[c["kind"]] = kinds.get(c["kind"], 0) + 1
+    return out
+
+
 def _changes(changes) -> str:
-    recent = sorted(changes, key=lambda c: (c["ts"], c["base"], c["repo"]), reverse=True)[:50]
+    recent = sorted(count_changes(changes).items(), reverse=True)[:50]
     if not recent:
         return '<div class="card"><h2>最近变化</h2><p class="mute">基线已建立，还没有记录到变化。</p></div>'
     rows = "".join(
-        f'<tr><td>{escape(c["ts"][:16].replace("T", " "))}</td><td><span class="tag {KIND_CLASS[c["kind"]]}">{KIND_ZH[c["kind"]]}</span></td>'
-        f'<td class="repo">{escape(c["repo"]) if c["kind"] == "deleted" else _hf(c["repo"])}</td><td class="repo">{_hf(c["base"])}</td></tr>'
-        for c in recent)
-    return f'<div class="card"><h2>最近变化</h2><p class="mute">最近 50 条，时间为 UTC。</p><table><tr><th>时间</th><th>类型</th><th>仓库</th><th>基座</th></tr>{rows}</table></div>'
+        f'<tr><td>{escape(ts[:16].replace("T", " "))}</td><td class="repo">{_hf(base)}</td>'
+        + "".join(f'<td class="num {KIND_CLASS[k]}">{_n(kinds[k]) if k in kinds else ""}</td>' for k in KIND_ZH)
+        + "</tr>"
+        for (ts, base), kinds in recent)
+    kind_th = "".join(f'<th class="num">{v}</th>' for v in KIND_ZH.values())
+    return (f'<div class="card" id="changes"><h2>最近变化</h2><p class="mute">每次更新每个基座一行，只给各类变化的数量，最近 50 行，时间为 UTC。</p>'
+            f'<table><tr><th>时间</th><th>基座</th>{kind_th}</tr>{rows}</table></div>')
 
 
 def _events(cfg: Config) -> str:
@@ -219,12 +228,12 @@ def _method() -> str:
 <p>只统计直接衍生：仓库元数据里把某个基座写成 base_model 的仓库。衍生的衍生不算。</p>
 <p>每 8 小时抓一次 Hugging Face 公开 API。下载数是 Hugging Face 给出的估计值，统计口径由平台决定。</p>
 <p>一个衍生仓库从列表里消失时，会单独查一次：查不到记为“删除或转私有”，跳转到新名字记为“改名”，还在但不再指向这个基座记为“解除关联”，仍然指向这个基座则视为列表误差，不记录。</p>
+<p>页面、订阅和网站上的数据文件只有基座和数字，不出现任何衍生仓库名或账号。仓库里的 data/ 保存 Hugging Face 公开的衍生仓库 id，只用来比对变化。</p>
 <p>观察名单按各机构 30 天下载量选出，欢迎通过 PR 补充。数据以 CC BY 4.0 许可发布。</p></div>"""
 
 
 def _footer(run) -> str:
-    links = ['<a href="data/bases.json">bases.json</a>', '<a href="data/history.csv">history.csv</a>',
-             '<a href="data/changes.ndjson">changes.ndjson</a>', '<a href="data/run.json">run.json</a>'] if run else []
+    links = [f'<a href="{p}">{p.split("/")[-1]}</a>' for p, _ in DATA_FILES] if run else []
     links += ['<a href="feed.xml">feed.xml</a>', '<a href="llms.txt">llms.txt</a>', f'<a href="{REPO}">GitHub</a>',
               f'<a href="{REPO}/blob/main/CONTRIBUTING.md">参与贡献</a>']
     return f'<footer>{" · ".join(links)}<br>代码 MIT · 数据 CC BY 4.0</footer>'
@@ -232,14 +241,15 @@ def _footer(run) -> str:
 
 def render_feed(cfg: Config, data: dict, now: dt.datetime) -> str:
     entries = []
-    by_run: dict[str, list[dict]] = {}
-    for c in data["changes"]:
-        by_run.setdefault(c["ts"], []).append(c)
-    for ts, cs in by_run.items():
-        up = sum(c["kind"] == "appeared" for c in cs)
-        down = sum(c["kind"] in GONE for c in cs)
-        lines = "\n".join(f'{KIND_ZH[c["kind"]]}: {c["repo"]} (基座 {c["base"]})' for c in sorted(cs, key=lambda c: (c["kind"], c["repo"]))[:200])
-        entries.append((ts, f"urn:truenames:run:{ts}", f"{ts[:16].replace('T', ' ')} UTC 更新：新增 {up}，消失 {down}，共 {len(cs)} 条变化", lines, "./#changes"))
+    by_run: dict[str, list[tuple[str, dict[str, int]]]] = {}
+    for (ts, base), kinds in sorted(count_changes(data["changes"]).items()):
+        by_run.setdefault(ts, []).append((base, kinds))
+    for ts, rows in by_run.items():
+        up = sum(k.get("appeared", 0) for _, k in rows)
+        down = sum(k.get(g, 0) for _, k in rows for g in GONE)
+        n = sum(sum(k.values()) for _, k in rows)
+        lines = "\n".join(f'{base}: ' + "，".join(f"{v} {k[kind]}" for kind, v in KIND_ZH.items() if kind in k) for base, k in rows)
+        entries.append((ts, f"urn:truenames:run:{ts}", f"{ts[:16].replace('T', ' ')} UTC 更新：新增 {up}，消失 {down}，共 {n} 条变化", lines, "./#changes"))
     for e in cfg.events:
         key = hashlib.sha1(e.title.encode()).hexdigest()[:12]
         body = e.summary + "\n" + "\n".join(e.sources)
@@ -260,8 +270,7 @@ def render_feed(cfg: Config, data: dict, now: dt.datetime) -> str:
 
 def render_llms(cfg: Config) -> str:
     w = cfg.watch
-    files = "\n".join(f"- {p}: {desc}" if "<" in p else f"- [{p}]({p}): {desc}" for p, desc in DATA_FILES)
-    files += "\n" + "\n".join(f"  - [{m.id}](data/derivatives/{tsv_name(m.id)})" for m in cfg.models)
+    files = "\n".join(f"- [{p}]({p}): {desc}" for p, desc in DATA_FILES)
     return f"""# {w.title}
 
 > 观察 Hugging Face 上一组开源权重基座模型及其直接衍生仓库（finetune / adapter / quantized / merge）的数量、下载量与增减。观察期 {w.start} 到 {w.end}，每 8 小时更新一次（UTC 0、8、16 点）。只收数据和有来源的事件，不做评论。
@@ -280,6 +289,7 @@ A neutral tracker of open-weight base models on Hugging Face and their direct de
 
 ## Notes
 
+- Published files hold base model ids and numbers only; no derivative repo id or uploader account appears on this site.
 - Direct derivatives only (repos whose metadata names the base as base_model).
 - Download counts are Hugging Face estimates; `downloads` is the last 30 days.
 - Watchlist seeded by 30-day downloads per organisation; edit via PR to config/watchlist.toml.
@@ -293,8 +303,11 @@ def build(cfg: Config, data_dir: Path, out: Path, now: dt.datetime | None = None
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
-    if data_dir.exists():
-        shutil.copytree(data_dir, out / "data", ignore=shutil.ignore_patterns("*.tmp"))
+    (out / "data").mkdir()
+    for p, _ in DATA_FILES:
+        src = data_dir / p.removeprefix("data/")
+        if src.is_file():
+            shutil.copyfile(src, out / p)
     (out / "index.html").write_text(render_index(cfg, data, now.date()))
     (out / "feed.xml").write_text(render_feed(cfg, data, now))
     (out / "llms.txt").write_text(render_llms(cfg))

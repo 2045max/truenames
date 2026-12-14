@@ -24,11 +24,11 @@ python -m unittest
 
 ## 数据
 
-`data/` 由定时任务生成并提交，格式见网站上的 `llms.txt`。
+`data/` 由定时任务生成并提交。网站上的数据文件（`bases.json`、`history.csv`、`run.json`）格式见网站上的 `llms.txt`。`data/` 里另有只在仓库中的 `derivatives/<org>__<name>.tsv`（每个基座的直接衍生：repo_id, relation, gated, created_at）和 `changes.ndjson`（每行 `{ts, base, repo, kind}`），用来比对变化。
 
 - 只统计直接衍生（元数据里 base_model 指向该基座的仓库）。
 - 下载数是 Hugging Face 的估计值，`downloads` 为最近 30 天。
-- 衍生上传者只给去重总数，不列出账号。
+- 页面、订阅和网站上的数据文件只有基座和数字，不出现任何衍生仓库名或账号。仓库里的 `data/` 保存 Hugging Face 公开的衍生仓库 id，只用来比对变化。
 
 ## 许可
 
