@@ -25,6 +25,7 @@ python -m unittest
 ## 数据
 
 `data/` 由定时任务生成并提交。网站上的数据文件（`bases.json`、`history.csv`、`run.json`）格式见网站上的 `llms.txt`。`data/` 里另有只在仓库中的 `derivatives/<org>__<name>.tsv`（每个基座的直接衍生：repo_id, relation, gated, created_at）和 `changes.ndjson`（每行 `{ts, base, repo, kind}`），用来比对变化。
+形似访问令牌（如 `hf_`、`ghp_`、`sk-` 开头）的衍生仓库 id 不会写入 `data/`，改存为 `redacted:<原 id 的 sha256 前 16 位>`，照常计数和比对，消失时直接记为 `deleted`。
 
 - 只统计直接衍生（元数据里 base_model 指向该基座的仓库）。
 - 下载数是 Hugging Face 的估计值，`downloads` 为最近 30 天。

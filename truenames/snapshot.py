@@ -2,16 +2,26 @@
 
 import csv
 import datetime as dt
+import hashlib
 import io
 import json
 import os
+import re
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Callable
 
 from .config import RELATIONS, Config
 from .hf import BaseInfo, Derivative, Probe
+
+# Token prefixes that push protection and secret scanners flag; a repo id containing one is never stored.
+CREDENTIALS = [re.compile(p) for p in (
+    r"(?<![A-Za-z0-9])(?:hf_|api_org_|gh[pousr]_|github_pat_|glpat-|sk-|sk_live_|xox[bpar]-)[A-Za-z0-9_-]{20,}",
+    r"(?<![A-Za-z0-9])(?:AKIA|ASIA)[0-9A-Z]{16}",
+    r"(?<![A-Za-z0-9])AIza[A-Za-z0-9_-]{20,}",
+)]
+REDACTED = "redacted:"
 
 HISTORY_FIELDS = ["run_ts", "base", "downloads", "n_finetune", "n_adapter", "n_quantized", "n_merge", "derivative_downloads"]
 
@@ -24,6 +34,13 @@ class Row:
     relation: str
     gated: bool
     created_at: str
+
+
+def redact(rid: str) -> str:
+    """Replace a credential-like repo id with a stable stand-in, so runs still match it."""
+    if any(p.search(rid) for p in CREDENTIALS):
+        return REDACTED + hashlib.sha256(rid.encode()).hexdigest()[:16]
+    return rid
 
 
 def tsv_name(base: str) -> str:
@@ -52,7 +69,7 @@ def diff(base: str, old: dict[str, Row] | None, new: list[Derivative], probe: Ca
     changes = []
     renamed_to = set()
     for rid in sorted(old.keys() - state.keys()):
-        p = probe(rid)
+        p = None if rid.startswith(REDACTED) else probe(rid)  # a redacted id cannot be looked up
         if p is None:
             kind = "deleted"
         elif p.id != rid:
@@ -90,7 +107,7 @@ def summarize(model, info: BaseInfo, state: dict[str, Row], listed: list[Derivat
         "created_at": info.created_at,
         "counts": counts,
         "derivative_downloads": dl,
-        "uploaders": len({rid.split("/")[0] for rid in state}),
+        "uploaders": len({rid.split("/")[0] for rid in state}),  # a redacted id has no "/" and counts as its own uploader
     }
 
 
@@ -115,7 +132,7 @@ def run(cfg: Config, data: Path, hub, now: dt.datetime | None = None) -> dict:
     bases, history, changes, owners = [], [], [], set()
     for model in cfg.models:
         info = hub.base(model.id)
-        listed = hub.derivatives(model.id)
+        listed = [replace(d, id=redact(d.id)) for d in hub.derivatives(model.id)]
         state, found = diff(model.id, read_tsv(deriv_dir / tsv_name(model.id)), listed, hub.probe)
         changes += [{"ts": ts, "base": model.id, "repo": repo, "kind": kind} for repo, kind in found]
         s = summarize(model, info, state, listed)
