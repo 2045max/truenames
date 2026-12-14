@@ -1,5 +1,6 @@
 import datetime as dt
 import json
+import re
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
@@ -62,6 +63,18 @@ class SiteTest(unittest.TestCase):
             text = f.read_text()
             for repo in repos:
                 self.assertNotIn(repo, text, f"{repo} in {f.relative_to(self.out)}")
+
+    def test_about_page(self):
+        build(config("acme/Base-7B"), FIXTURE, self.out, NOW)
+        about = (self.out / "about.html").read_text()
+        self.assertIn("<h1>名字与背景</h1>", about)
+        for f in ("index.html", "llms.txt"):
+            self.assertIn("about.html", (self.out / f).read_text(), f)
+        self.assertIn('id="method"', (self.out / "index.html").read_text())  # about.html links index.html#method
+        hrefs = re.findall(r'href="([^"]*)"', about)
+        self.assertGreater(len(hrefs), 10)
+        for href in hrefs:
+            self.assertTrue(href.startswith("https://") or not re.match(r"[a-z]+:|/", href), href)
 
     def test_build_without_data(self):
         build(config("acme/Base-7B"), Path(self.tmp.name) / "missing", self.out, NOW)
