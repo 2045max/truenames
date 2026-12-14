@@ -8,3 +8,36 @@ title = "观察开始"
 summary = "开始每 8 小时记录一次观察名单里的基座模型和它们的直接衍生仓库。"
 status = "confirmed"
 sources = ["https://github.com/2045max/truenames", "https://2045max.github.io/truenames/"]
+
+[[event]]
+date = 2026-11-09
+title = "开源 AI 渗透测试框架 ARTEX 被攻击者使用"
+summary = "Help Net Security 报道，2026 年 7 月在 GitHub 发布的开源 AI 渗透测试框架 ARTEX 已被攻击者使用。CrowdStrike、Microsoft 和 Google 的威胁情报团队记录了从凭据窃取到国家背景间谍活动的多起案例。"
+status = "reported"
+sources = ["https://www.helpnetsecurity.com/2026/11/09/artex-goes-from-pentesting-tool-to-attacker-staple-in-three-months/"]
+
+[[event]]
+date = 2026-11-30
+title = "Dario Amodei 发表《We Must Pace the Frontier, Part 2》"
+summary = "Anthropic CEO Dario Amodei 发表文章，提出内部风险评估、强制测试和审计、嵌入式评估员、放缓递归自我改进的等待期、按安全情况安排发布节奏五项措施。12 月 7 日他在 X 上表示，Anthropic 将支持以这五项措施为基础的有约束力的 AI 安全立法。"
+status = "reported"
+sources = ["https://dealroom.co/news/179412-anthropic-will-back-binding-ai-safety-rules-and-its-leaked-federal-bill-/"]
+
+[[event]]
+date = 2026-12-08
+title = "Microsoft 提出五方面 AI 安全立法建议"
+summary = "Microsoft 总裁 Brad Smith 发布政策文件，呼吁美国国会在 2027 年上半年通过两党 AI 安全立法，建议涵盖五个方面。其中一项要求云服务商核验申请前沿规模算力或高风险模型能力的客户。"
+status = "reported"
+sources = ["https://www.cxodigitalpulse.com/microsoft-calls-for-mandatory-frontier-ai-testing-and-cloud-customer-checks/"]
+
+[[event]]
+date = 2026-12-09
+title = "美国众议员提出 TRACE Act，要求平台登记 AI 模型上传和下载者"
+summary = "众议员 Josh Gottheimer 和 John Moolenaar 提出 TRACE Act（H.R. 11301），要求 Hugging Face、GitHub 等平台在用户上传或下载受管辖的 AI 模型、智能体和工具前收集并保存其登记信息，具体规则由美国商务部制定。法案已提交众议院能源和商业委员会。"
+status = "confirmed"
+sources = [
+  "https://www.congress.gov/119/bills/hr11301/BILLS-119hr11301ih.htm",
+  "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+  "https://magica.com/news/trace-act-open-source-ai-identity-checks",
+  "https://www.bankless.com/read/news/trace-act-would-put-kyc-on-open-weight-ai-downloads",
+]
