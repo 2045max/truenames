@@ -7,7 +7,7 @@ date = 2026-12-14
 title = "观察开始"
 summary = "开始每 8 小时记录一次观察名单里的基座模型和它们的直接衍生仓库。"
 status = "confirmed"
-sources = ["https://github.com/2045max/truenames", "https://2045max.github.io/truenames/"]
+sources = ["https://github.com/true-names-space/truenames", "https://truenames.space/"]
 
 [[event]]
 date = 2026-11-09
