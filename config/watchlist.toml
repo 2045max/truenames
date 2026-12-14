@@ -1,7 +1,8 @@
 # Watchlist. Each [[model]] is one base model on Hugging Face (id) and its country of origin
 # (origin, 2-letter ISO code). Edit by PR; run `python watch.py check` before pushing.
 # The initial list came from `python watch.py suggest` (top 2 per org by 30-day downloads,
-# text-generation / image-text-to-text, skipping repos tagged as quantized or adapter copies).
+# text-generation / image-text-to-text, skipping repos tagged as quantized or adapter copies
+# and repos whose name ends in a quantization marker such as -AWQ or -GGUF).
 
 [watch]
 title = "True Names · 开源模型 100 天观察"
@@ -149,5 +150,5 @@ id = "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct"
 origin = "KR"  # 367,748 downloads / 30d
 
 [[model]]
-id = "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct-AWQ"
-origin = "KR"  # 169,065 downloads / 30d
+id = "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct"
+origin = "KR"  # 65,387 downloads / 30d

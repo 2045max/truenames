@@ -14,6 +14,8 @@ from .config import RELATIONS
 API = "https://huggingface.co/api"
 RETRIES = 6
 REPACKAGED = {"quantized", "adapter"}  # a quantized or LoRA copy is not a base model
+# Some first-party quant copies carry no base_model tag, so their name is the only signal.
+QUANT_SUFFIX = re.compile(r"[-_](awq|gptq|gguf|fp8|nvfp4|mlx|bnb-4bit|int4|int8)$", re.IGNORECASE)
 
 
 class FetchError(Exception):
@@ -167,5 +169,7 @@ class Hub:
                   ("expand[]", "downloads"), ("expand[]", "pipeline_tag"), ("expand[]", "tags")]
         items, _ = self._get(f"{API}/models?{_q(params)}")
         hits = [(i["id"], int(i.get("downloads") or 0)) for i in items
-                if i.get("pipeline_tag") in pipelines and not set(base_links(i.get("tags")).values()) & REPACKAGED]
+                if i.get("pipeline_tag") in pipelines
+                and not set(base_links(i.get("tags")).values()) & REPACKAGED
+                and not QUANT_SUFFIX.search(i["id"])]
         return hits[:n]
