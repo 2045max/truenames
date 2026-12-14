@@ -49,6 +49,10 @@ T = {
         "top5": "衍生最多的 5 个基座",
         "teaser": "站名取自弗诺·文奇 1981 年的中篇小说《真名实姓》（True Names）。小说里的黑客彼此只用化名，谁知道了一个巫师的真名，谁就能逼他替自己做事。九十年代的加密战争里，密码朋克主张广泛使用强加密，美国政府则把加密技术列入军需品清单，出口要事先获批。如今 TRACE 法案草案要求平台在用户下载或上传“受管辖模型”之前收集身份信息，并把微调、合并、量化算作衍生；本站统计的正是这一衍生生态的数量。",
         "teaser_link": "读全文：名字与背景 →",
+        "about_lead": "站名取自弗诺·文奇 1981 年的中篇小说《真名实姓》。这一页讲名字的来历，以及它和九十年代加密战争、TRACE 法案草案的关系。",
+        "timeline": (("1981", "《真名实姓》· 弗诺·文奇"), ("1988", "《加密无政府主义宣言》"), ("1991", "齐默曼发布 PGP"),
+                     ("1992", "密码朋克成立"), ("1993", "Clipper 芯片 ·《密码朋克宣言》"), ("1999", "伯恩斯坦诉合众国案"),
+                     ("2001", "文集重印《真名实姓》"), ("2024", "文奇去世"), ("now", "TRACE 法案草案 · H.R. 11301")),
         "privacy": "页面、订阅和数据文件只有基座和数字，不出现任何衍生仓库名或账号。",
         "method_title": "方法说明",
         "method": (
@@ -80,6 +84,10 @@ T = {
         "top5": "top 5 bases by derivatives",
         "teaser": "The site is named after True Names, Vernor Vinge's 1981 novella, in which hackers know each other only by pseudonyms and whoever learns a warlock's true name can force him to do their bidding. In the crypto wars of the 1990s the cypherpunks advocated widespread use of strong cryptography, while the US government listed encryption on the munitions list and required approval to export it. Today the TRACE bill would require platforms to collect identity information before a user downloads or uploads a “covered model”, and counts fine-tuning, merging and quantization as modifications that make a model derived. This site counts exactly that derivative ecosystem.",
         "teaser_link": "Read the full background →",
+        "about_lead": "The site is named after Vernor Vinge's 1981 novella True Names. This page covers where the name comes from, and how it connects to the crypto wars of the 1990s and the TRACE bill.",
+        "timeline": (("1981", "True Names · Vernor Vinge"), ("1988", "Crypto Anarchist Manifesto"), ("1991", "Zimmermann releases PGP"),
+                     ("1992", "cypherpunks founded"), ("1993", "Clipper chip · A Cypherpunk's Manifesto"), ("1999", "Bernstein v. United States"),
+                     ("2001", "True Names anthology"), ("2024", "Vinge dies"), ("now", "TRACE bill · H.R. 11301")),
         "privacy": "The pages, the feed and the data files hold only base models and numbers, never a derivative repo name or account.",
         "method_title": "Method",
         "method": (
@@ -250,7 +258,7 @@ background:radial-gradient(120% 120% at 80% 0%,#0f2a1a 0%,#070a08 60%);border:1p
 .cur{display:inline-block;width:.6em;height:1.1em;background:var(--lime);vertical-align:-2px;animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.cur{animation:none}}
 .kv{margin:4px 16px}.kv div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dashed #22361f;padding:2px 0}
-.kv .k{opacity:.75;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kv .v{font-variant-numeric:tabular-nums;color:var(--lime);white-space:nowrap}
+.kv.tl .v{white-space:normal;text-align:right}.kv .k{flex:none;max-width:60%;opacity:.75;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kv .v{font-variant-numeric:tabular-nums;color:var(--lime);white-space:nowrap}
 .teaser{font-size:16px;line-height:1.85}.teaser p{max-width:80ch;margin:0 0 10px}.teaser p:last-child{margin:0}
 @media(max-width:860px){
 .navi{gap:12px;padding:10px 14px 0;height:auto;flex-wrap:wrap}.navi nav{order:3;flex-basis:100%;padding:4px 0 10px;gap:16px}
@@ -413,7 +421,7 @@ def render_index(cfg: Config, data: dict, today: dt.date, lang: str) -> str:
     t, w = T[lang], cfg.watch
     title = _tr(w, "title", lang)
     bases, run, changes = data["bases"], data["run"], data["changes"]
-    parts = [_hero(title, t["intro"].format(start=w.start, end=w.end), _daybar(w, today, t), _term(bases, run, changes, t) if run else "")]
+    parts = [_hero(_title_h1(title), t["intro"].format(start=w.start, end=w.end), _daybar(w, today, t), _term(bases, run, changes, t) if run else "")]
     if not run:
         parts.append(t["waiting"])
     else:
@@ -427,13 +435,18 @@ def render_index(cfg: Config, data: dict, today: dt.date, lang: str) -> str:
     return _page(cfg, run, lang, "index.html", title, today, "\n".join(parts))
 
 
-def _hero(title: str, lead: str, extra: str, side: str) -> str:
-    """Big name, its subtitle as cells, a lead paragraph, and a side box, over the mesh bust."""
+def _hero(h1: str, lead: str, extra: str, side: str) -> str:
+    """A big heading, a lead paragraph and a side box over the mesh bust."""
+    return (f'<section class="hero"><div class="meshwrap">{MESH}</div>'
+            f'<div class="hl"><h1>{h1}</h1><p class="lead">{lead}</p>{extra}</div>'
+            f'<div class="hr">{side}</div></section>')
+
+
+def _title_h1(title: str) -> str:
+    """'True Names · 开源模型 100 天观察': the name big, the subtitle as cells."""
     big, _, sub = title.partition(" · ")
     sub_html = f'{_cells(sub, "cells-t hsub")}<span class="sr"> · {escape(sub)}</span>' if sub else ""
-    return (f'<section class="hero"><div class="meshwrap">{MESH}</div>'
-            f'<div class="hl"><h1><span class="big">{escape(big)}</span>{sub_html}</h1><p class="lead">{lead}</p>{extra}</div>'
-            f'<div class="hr">{side}</div></section>')
+    return f'<span class="big">{escape(big)}</span>{sub_html}'
 
 
 def _daybar(watch, today: dt.date, t: dict) -> str:
@@ -450,16 +463,20 @@ def _updown(cs) -> str:
 
 def _term(bases, run, changes, t) -> str:
     """`truenames status`: the latest run's numbers and the five bases with the most derivatives."""
-    def rows(pairs):
-        return "".join(f'<div><span class="k">{k}</span><span class="v">{v}</span></div>' for k, v in pairs)
-
     by_total = sorted(((sum(b["counts"].values()), b["id"]) for b in bases), key=lambda x: -x[0])
     last = [c for c in changes if c["ts"] == run["ts"]]
     kv = (("bases", _n(len(bases))), ("derivatives", _n(sum(n for n, _ in by_total))), ("uploaders", _n(run["uploaders"])),
           ("changes", _updown(last)), ("requests", f'{_n(run["requests"])} · {run["seconds"]}s'))
-    return (f'<div class="term"><div class="bar"><i></i><i></i><i></i><span>truenames status</span></div>'
-            f'<pre><span class="pr">$</span> truenames status --run {escape(run["ts"][:16])}Z</pre><div class="kv">{rows(kv)}</div>'
-            f'<pre class="dim"># {t["top5"]}</pre><div class="kv">{rows((escape(i), _n(n)) for n, i in by_total[:5])}</div>'
+    return _term_box("truenames status", f'<pre><span class="pr">$</span> truenames status --run {escape(run["ts"][:16])}Z</pre><div class="kv">{_rows(kv)}</div>'
+                     f'<pre class="dim"># {t["top5"]}</pre><div class="kv">{_rows((escape(i), _n(n)) for n, i in by_total[:5])}</div>')
+
+
+def _rows(pairs) -> str:
+    return "".join(f'<div><span class="k">{k}</span><span class="v">{v}</span></div>' for k, v in pairs)
+
+
+def _term_box(name: str, inner: str) -> str:
+    return (f'<div class="term"><div class="bar"><i></i><i></i><i></i><span>{name}</span></div>{inner}'
             f'<pre><span class="pr">$</span> <span class="cur"></span></pre></div>')
 
 
@@ -553,9 +570,11 @@ def render_about(cfg: Config, run, lang: str, today: dt.date) -> str:
     title = _tr(cfg.watch, "title", lang)
     src = CONTENT / t["about_src"]
     body = re.sub(r"<!--.*?-->\s*", "", src.read_text(), flags=re.S) if src.is_file() else t["about_missing"]
-    return _page(cfg, run, lang, "about.html", f"{t['about']} · {title}", today,
-                 f'<div class="narrow"><h1>{t["about"]}</h1>\n<p class="lead"><a href="index.html">← {t["back"].format(title=escape(title))}</a></p>\n'
-                 + _prose(body) + "</div>")
+    timeline = _term_box("timeline", '<pre><span class="pr">$</span> truenames timeline</pre>'
+                         f'<div class="kv tl">{_rows((y, escape(e)) for y, e in t["timeline"])}</div>')
+    hero = _hero(f'<span class="big">{t["about"]}</span>{_cells("Vernor Vinge 1981", "cells-t hsub")}', t["about_lead"],
+                 f'<p class="lead"><a href="index.html">← {t["back"].format(title=escape(title))}</a></p>', timeline)
+    return _page(cfg, run, lang, "about.html", f"{t['about']} · {title}", today, hero + f'\n<div class="narrow">{_prose(body)}</div>')
 
 
 def render_feed(cfg: Config, data: dict, now: dt.datetime) -> str:
