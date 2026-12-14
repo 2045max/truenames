@@ -4,6 +4,7 @@ import csv
 import datetime as dt
 import hashlib
 import json
+import re
 import shutil
 from html import escape
 from pathlib import Path
@@ -247,7 +248,7 @@ def _footer(run) -> str:
 def render_about(cfg: Config, run) -> str:
     return (_head(cfg.watch.title, f"名字与背景 · {cfg.watch.title}")
             + f'<h1>名字与背景</h1>\n<p class="mute"><a href="index.html">返回 {escape(cfg.watch.title)}</a></p>\n'
-            + ABOUT.read_text() + _footer(run) + "\n</main></body></html>\n")
+            + re.sub(r"<!--.*?-->\s*", "", ABOUT.read_text(), flags=re.S) + _footer(run) + "\n</main></body></html>\n")
 
 
 def render_feed(cfg: Config, data: dict, now: dt.datetime) -> str:
@@ -296,7 +297,7 @@ A neutral tracker of open-weight base models on Hugging Face and their direct de
 
 - [feed.xml](feed.xml): Atom feed, one entry per run with changes and one per event.
 - [index.html](index.html): human-readable page.
-- [about.html](about.html): 名字与背景. Where the name comes from (Vernor Vinge's True Names), the cypherpunks, the 1990s crypto wars, and why the TRACE bill text also covers agentic attack tools. Sourced prose, no data.
+- [about.html](about.html): 名字与背景. Where the name comes from (Vernor Vinge's True Names), the cypherpunks, the 1990s crypto wars, and what the TRACE bill text says about agentic attack tools. Sourced prose, no data.
 - Source and contribution guide: {REPO}
 
 ## Notes
