@@ -10,6 +10,7 @@
    - 每条至少一个来源链接。`confirmed` 至少两个独立来源。
    - 摘要只写来源里说了什么，不加评价。
 3. **代码和页面**：只用 Python 3.12 标准库，不加依赖。改了行为请加测试。
+4. **“名字与背景”页**：正文在 `content/about.html`，直接改 HTML 片段即可，不用碰 Python。每个事实附一个能打开的来源链接，外链只用 `https://`。
 
 提交前运行：
 
@@ -36,6 +37,7 @@ PRs welcome. We accept:
 - **Watchlist entries** in `config/watchlist.toml`: a Hugging Face repo `id` plus `origin` (2-letter ISO country code).
 - **Events** in `config/events.toml`: `status` is `confirmed`, `reported` or `rumor`; every event needs at least one source URL, and `confirmed` needs at least two independent sources. Summaries state what the sources say, nothing more.
 - **Code / UI**: Python 3.12 stdlib only; add tests for behaviour changes.
+- **About page** prose lives in `content/about.html`, a plain HTML fragment. Every fact needs a source link that loads; external links use `https://`.
 
 Run `python -m unittest`, `python watch.py check` and `python watch.py build` before pushing.
 

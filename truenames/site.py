@@ -13,6 +13,7 @@ from .config import RELATIONS, Config
 
 HF = "https://huggingface.co"
 REPO = "https://github.com/true-names-space/truenames"
+ABOUT = Path(__file__).resolve().parent.parent / "content" / "about.html"
 REL_ZH = {"finetune": "微调", "adapter": "适配器", "quantized": "量化", "merge": "合并"}
 KIND_ZH = {"appeared": "新增", "deleted": "删除或转私有", "renamed": "改名", "unlinked": "解除关联", "gated": "加访问门槛", "ungated": "取消访问门槛"}
 KIND_CLASS = {"appeared": "up", "deleted": "down", "unlinked": "down", "renamed": "mid", "gated": "mid", "ungated": "mid"}
@@ -124,15 +125,19 @@ def _countdown(watch, today) -> str:
     return f'<p id="day" data-start="{watch.start}" data-end="{watch.end}"><b>{text}</b></p>'
 
 
+def _head(site_title: str, title: str) -> str:
+    return f"""<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{escape(title)}</title><link rel="alternate" type="application/atom+xml" href="feed.xml" title="{escape(site_title)}">
+<style>{CSS}</style></head><body><main>
+"""
+
+
 def render_index(cfg: Config, data: dict, today: dt.date) -> str:
     w = cfg.watch
     bases, run, changes = data["bases"], data["run"], data["changes"]
-    head = f"""<!DOCTYPE html>
-<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(w.title)}</title><link rel="alternate" type="application/atom+xml" href="feed.xml" title="{escape(w.title)}">
-<style>{CSS}</style></head><body><main>
-<h1>{escape(w.title)}</h1>
-<p class="mute">记录 Hugging Face 上一组开源权重基座模型和它们的直接衍生仓库（微调、适配器、量化、合并），每 8 小时一次，从 {w.start} 到 {w.end}。</p>
+    head = _head(w.title, w.title) + f"""<h1>{escape(w.title)}</h1>
+<p class="mute">记录 Hugging Face 上一组开源权重基座模型和它们的直接衍生仓库（微调、适配器、量化、合并），每 8 小时一次，从 {w.start} 到 {w.end}。<a href="about.html">名字与背景</a></p>
 {_countdown(w, today)}
 """
     parts = [head]
@@ -224,7 +229,7 @@ def _events(cfg: Config) -> str:
 
 
 def _method() -> str:
-    return """<div class="card"><h2>方法说明</h2>
+    return """<div class="card" id="method"><h2>方法说明</h2>
 <p>只统计直接衍生：仓库元数据里把某个基座写成 base_model 的仓库。衍生的衍生不算。</p>
 <p>每 8 小时抓一次 Hugging Face 公开 API。下载数是 Hugging Face 给出的估计值，统计口径由平台决定。</p>
 <p>一个衍生仓库从列表里消失时，会单独查一次：查不到记为“删除或转私有”，跳转到新名字记为“改名”，还在但不再指向这个基座记为“解除关联”，仍然指向这个基座则视为列表误差，不记录。</p>
@@ -234,9 +239,15 @@ def _method() -> str:
 
 def _footer(run) -> str:
     links = [f'<a href="{p}">{p.split("/")[-1]}</a>' for p, _ in DATA_FILES] if run else []
-    links += ['<a href="feed.xml">feed.xml</a>', '<a href="llms.txt">llms.txt</a>', f'<a href="{REPO}">GitHub</a>',
+    links += ['<a href="about.html">名字与背景</a>', '<a href="feed.xml">feed.xml</a>', '<a href="llms.txt">llms.txt</a>', f'<a href="{REPO}">GitHub</a>',
               f'<a href="{REPO}/blob/main/CONTRIBUTING.md">参与贡献</a>']
     return f'<footer>{" · ".join(links)}<br>代码 MIT · 数据 CC BY 4.0</footer>'
+
+
+def render_about(cfg: Config, run) -> str:
+    return (_head(cfg.watch.title, f"名字与背景 · {cfg.watch.title}")
+            + f'<h1>名字与背景</h1>\n<p class="mute"><a href="index.html">返回 {escape(cfg.watch.title)}</a></p>\n'
+            + ABOUT.read_text() + _footer(run) + "\n</main></body></html>\n")
 
 
 def render_feed(cfg: Config, data: dict, now: dt.datetime) -> str:
@@ -285,6 +296,7 @@ A neutral tracker of open-weight base models on Hugging Face and their direct de
 
 - [feed.xml](feed.xml): Atom feed, one entry per run with changes and one per event.
 - [index.html](index.html): human-readable page.
+- [about.html](about.html): 名字与背景. Where the name comes from (Vernor Vinge's True Names), the cypherpunks, the 1990s crypto wars, and why the TRACE bill text also covers agentic attack tools. Sourced prose, no data.
 - Source and contribution guide: {REPO}
 
 ## Notes
@@ -309,6 +321,7 @@ def build(cfg: Config, data_dir: Path, out: Path, now: dt.datetime | None = None
         if src.is_file():
             shutil.copyfile(src, out / p)
     (out / "index.html").write_text(render_index(cfg, data, now.date()))
+    (out / "about.html").write_text(render_about(cfg, data["run"]))
     (out / "feed.xml").write_text(render_feed(cfg, data, now))
     (out / "llms.txt").write_text(render_llms(cfg))
     (out / "robots.txt").write_text("User-agent: *\nAllow: /\n")
