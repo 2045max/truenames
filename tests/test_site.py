@@ -4,6 +4,7 @@ import re
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 from pathlib import Path
 
 from unittest import mock
@@ -16,6 +17,37 @@ from .fake import WATCH, config
 FIXTURE = Path(__file__).resolve().parent / "fixture" / "data"
 NOW = dt.datetime(2026, 12, 22, 9, tzinfo=dt.timezone.utc)
 ATOM = "{http://www.w3.org/2005/Atom}"
+
+
+def headings(html: str) -> list[str]:
+    """h1/h2 texts in page order, as a screen reader reads them."""
+    out, depth, hidden, stack = [], 0, 0, []
+
+    class P(HTMLParser):
+        def handle_starttag(self, tag, attrs):
+            nonlocal depth, hidden
+            if tag in ("meta", "link", "br", "wbr", "img"):
+                return
+            if tag in ("h1", "h2"):
+                depth += 1
+                out.append("")
+            hide = ("aria-hidden", "true") in attrs
+            stack.append((tag, hide))
+            hidden += hide
+
+        def handle_endtag(self, tag):
+            nonlocal depth, hidden
+            t, hide = stack.pop()
+            hidden -= hide
+            if t in ("h1", "h2"):
+                depth -= 1
+
+        def handle_data(self, data):
+            if depth and not hidden:
+                out[-1] += data
+
+    P().feed(html)
+    return [" ".join(h.split()) for h in out]
 
 
 class SiteTest(unittest.TestCase):
@@ -71,7 +103,7 @@ class SiteTest(unittest.TestCase):
     def test_about_page(self):
         build(config("acme/Base-7B"), FIXTURE, self.out, NOW)
         about = (self.out / "about.html").read_text()
-        self.assertIn("<h1>名字与背景</h1>", about)
+        self.assertEqual(headings(about)[0], "名字与背景")
         for f in ("index.html", "llms.txt"):
             self.assertIn("about.html", (self.out / f).read_text(), f)
         self.assertIn('id="method"', (self.out / "index.html").read_text())  # about.html links index.html#method
@@ -94,8 +126,7 @@ class SiteTest(unittest.TestCase):
         self.assertIn("Days left: '+left", index)  # in-page countdown speaks English too
         self.assertNotIn("剩余", index)
         about = (self.out / "en" / "about.html").read_text()
-        self.assertIn("<h1>Name and background</h1>", about)
-        self.assertIn("<h2>Where the name comes from</h2>", about)  # content/about.en.html
+        self.assertEqual(headings(about)[:2], ["Name and background", "Where the name comes from"])  # content/about.en.html
         self.assertNotIn("Read it in Chinese", about)
         llms = (self.out / "llms.txt").read_text()
         for page in ("en/index.html", "en/about.html"):
@@ -160,3 +191,17 @@ class SiteTest(unittest.TestCase):
         self.assertIn("<p>English prose</p>", about)
         self.assertNotIn("note", about)
         self.assertNotIn("Read it in Chinese", about)
+
+    def test_every_page_has_nav_and_countdown(self):
+        build(config("acme/Base-7B", "lab/Vision-2B"), FIXTURE, self.out, NOW)
+        for page, day in (("index.html", "第 9 天 / 100"), ("about.html", "第 9 天 / 100"),
+                          ("en/index.html", "Day 9 of 100"), ("en/about.html", "Day 9 of 100")):
+            html = (self.out / page).read_text()
+            index = (self.out / page).with_name("index.html").read_text()
+            anchors = set(re.findall(r'href="index.html#(\w+)"', html))
+            self.assertEqual(anchors, {"bases", "changes", "events", "method"}, page)
+            for anchor in anchors:
+                self.assertIn(f'id="{anchor}"', index, f"#{anchor} from {page}")
+            self.assertIn(day, html, page)
+            for link in ("about.html", "feed.xml", "llms.txt", "data/bases.json", "CONTRIBUTING.md"):
+                self.assertIn(link, html, f"{link} in {page}")

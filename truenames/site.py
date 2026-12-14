@@ -6,7 +6,7 @@ import hashlib
 import json
 import re
 import shutil
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 from xml.sax.saxutils import escape as xesc, quoteattr
 
@@ -43,12 +43,17 @@ T = {
         "gated": "需申请", "th_base": "基座", "th_origin": "来源", "th_dl": "30 天下载", "th_total": "合计", "th_week": "7 天变化",
         "changes": "最近变化", "changes_empty": "基线已建立，还没有记录到变化。", "changes_note": "每次更新每个基座一行，只给各类变化的数量，最近 50 行，时间为 UTC。", "th_time": "时间",
         "events": "事件", "events_note": "事实：至少两个独立来源。报道：有媒体报道。传言：未经证实。", "source": "来源 {i}",
-        "method": """<div class="card" id="method"><h2>方法说明</h2>
-<p>只统计直接衍生：仓库元数据里把某个基座写成 base_model 的仓库。衍生的衍生不算。</p>
-<p>每 8 小时抓一次 Hugging Face 公开 API。下载数是 Hugging Face 给出的估计值，统计口径由平台决定。</p>
-<p>一个衍生仓库从列表里消失时，会单独查一次：查不到记为“删除或转私有”，跳转到新名字记为“改名”，还在但不再指向这个基座记为“解除关联”，仍然指向这个基座则视为列表误差，不记录。</p>
-<p>页面、订阅和网站上的数据文件只有基座和数字，不出现任何衍生仓库名或账号。仓库里的 data/ 保存 Hugging Face 公开的衍生仓库 id，只用来比对变化。</p>
-<p>观察名单按各机构 30 天下载量选出，欢迎通过 PR 补充。数据以 CC BY 4.0 许可发布。</p></div>""",
+        "nav": ("基座", "变化", "事件", "方法"),
+        "privacy": "页面、订阅和数据文件只有基座和数字，不出现任何衍生仓库名或账号。",
+        "method_title": "方法说明",
+        "method": (
+            ("范围", "只统计直接衍生：仓库元数据里把某个基座写成 base_model 的仓库。衍生的衍生不算。"),
+            ("频率", "每 8 小时抓一次 Hugging Face 公开 API。下载数是 Hugging Face 给出的估计值，统计口径由平台决定。"),
+            ("消失", "一个衍生仓库从列表里消失时，会单独查一次：查不到记为“删除或转私有”，跳转到新名字记为“改名”，还在但不再指向这个基座记为“解除关联”，仍然指向这个基座则视为列表误差，不记录。"),
+            ("隐私", "页面、订阅和网站上的数据文件只有基座和数字，不出现任何衍生仓库名或账号。仓库里的 data/ 保存 Hugging Face 公开的衍生仓库 id，只用来比对变化。"),
+            ("名单", "观察名单按各机构 30 天下载量选出，欢迎通过 PR 补充。数据以 CC BY 4.0 许可发布。"),
+        ),
+        "f_data": "数据", "f_sub": "订阅", "f_proj": "项目",
         "contributing": "参与贡献", "license": "代码 MIT · 数据 CC BY 4.0",
     },
     "en": {
@@ -66,12 +71,17 @@ T = {
         "gated": "Gated", "th_base": "Base model", "th_origin": "Origin", "th_dl": "Downloads, 30 days", "th_total": "Total", "th_week": "7-day change",
         "changes": "Recent changes", "changes_empty": "Baseline recorded. No changes yet.", "changes_note": "One row per base model per update, with counts for each kind of change. Latest 50 rows, times in UTC.", "th_time": "Time",
         "events": "Events", "events_note": "Confirmed: at least two independent sources. Reported: covered by the press. Rumor: unconfirmed.", "source": "Source {i}",
-        "method": """<div class="card" id="method"><h2>Method</h2>
-<p>Only direct derivatives count: repos whose metadata names a base model as base_model. Derivatives of derivatives are not counted.</p>
-<p>The public Hugging Face API is read every 8 hours. Download counts are Hugging Face estimates, counted the way the platform counts them.</p>
-<p>When a derivative repo drops out of the list, it is looked up once more. If it can't be found, it is recorded as “deleted or private”. If it redirects to a new name, “renamed”. If it still exists but no longer points to the base model, “unlinked”. If it still points to the base model, the gap is treated as a listing glitch and not recorded.</p>
-<p>The pages, the feed and the data files on this site hold only base models and numbers, never a derivative repo name or account. The repository's data/ folder keeps the public derivative repo ids from Hugging Face, only to detect changes.</p>
-<p>The watchlist was picked by each organisation's 30-day downloads. Additions are welcome by PR. The data is published under CC BY 4.0.</p></div>""",
+        "nav": ("Bases", "Changes", "Events", "Method"),
+        "privacy": "The pages, the feed and the data files hold only base models and numbers, never a derivative repo name or account.",
+        "method_title": "Method",
+        "method": (
+            ("Scope", "Only direct derivatives count: repos whose metadata names a base model as base_model. Derivatives of derivatives are not counted."),
+            ("Cadence", "The public Hugging Face API is read every 8 hours. Download counts are Hugging Face estimates, counted the way the platform counts them."),
+            ("Gone", "When a derivative repo drops out of the list, it is looked up once more. If it can't be found, it is recorded as “deleted or private”. If it redirects to a new name, “renamed”. If it still exists but no longer points to the base model, “unlinked”. If it still points to the base model, the gap is treated as a listing glitch and not recorded."),
+            ("Privacy", "The pages, the feed and the data files on this site hold only base models and numbers, never a derivative repo name or account. The repository's data/ folder keeps the public derivative repo ids from Hugging Face, only to detect changes."),
+            ("Watchlist", "The watchlist was picked by each organisation's 30-day downloads. Additions are welcome by PR. The data is published under CC BY 4.0."),
+        ),
+        "f_data": "Data", "f_sub": "Subscribe", "f_proj": "Project",
         "contributing": "Contributing", "license": "Code MIT · Data CC BY 4.0",
         "about_missing": '<div class="card"><p>This page has not been translated yet. <a href="../about.html" hreflang="zh-CN" lang="zh-CN">Read it in Chinese</a>.</p></div>\n',
     },
@@ -138,31 +148,91 @@ def day_of(watch, today: dt.date) -> tuple[int, int, int]:
 
 
 def _hf(repo: str) -> str:
-    return f'<a href="{HF}/{escape(repo)}">{escape(repo)}</a>'
+    org, _, name = repo.rpartition("/")
+    label = f'<span class="org">{escape(org)}/</span><wbr>{escape(name)}' if org else escape(repo)
+    return f'<a href="{HF}/{escape(repo)}">{label}</a>'
 
 
 def _signed(n: int) -> str:
     return f"+{n:,}" if n > 0 else f"{n:,}"
 
 
+# Dark is the default look; prefers-color-scheme: light swaps the tokens for a pale paper terminal.
 CSS = """
-:root{color-scheme:light dark;--bg:#f6f7f9;--card:#fff;--fg:#222;--mute:#666;--line:#eee;--link:#1a56db;--up:#178038;--down:#c0392b;--mid:#8a6d00;--tag:#eef}
-@media(prefers-color-scheme:dark){:root{--bg:#111418;--card:#1b1f24;--fg:#e6e6e6;--mute:#9aa0a6;--line:#2c3138;--link:#7aa7ff;--up:#4cc26b;--down:#ff6b5b;--mid:#e0b84a;--tag:#262c40}}
-body{font:14px/1.6 system-ui,sans-serif;margin:0;padding:20px;background:var(--bg);color:var(--fg)}
-main{max-width:1100px;margin:0 auto}
-h1{font-size:22px;margin:0 0 6px}h2{font-size:16px;margin:0 0 10px}
-p{margin:4px 0}.mute,small{color:var(--mute)}small{font-size:12px}
-.card{background:var(--card);border-radius:8px;padding:16px;box-shadow:0 1px 3px #0002;margin-bottom:16px;overflow-x:auto}
-.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
-.kpi{background:var(--card);border-radius:8px;padding:12px 16px;box-shadow:0 1px 3px #0002}
-.kpi b{display:block;font-size:22px}.kpi span{color:var(--mute);font-size:12px}
+:root{color-scheme:dark light;--sans:system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;
+--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Noto Sans Mono CJK SC",monospace;--lime:#c8ff3d;
+--bg:#070a08;--fg:#d6f5c4;--hi:#eaffd9;--mute:#8fae82;--link:var(--lime);--nav:#070a08ee;--line:#1c2a1b;--line2:#22361f;--card:#0b0f0b;--hover:#121c11;
+--cell:#0d1a0b;--cellfg:var(--lime);--cellline:#2c4a22;--strip:var(--lime);--stripfg:#0b1206;--btn:var(--lime);--btnfg:#070a08;
+--tag:#1b3311;--tagfg:var(--lime);--dot:var(--lime);--num:var(--lime);--th:var(--lime);--up:#7dff7a;--down:#ff6b5b;--mid:#ffd34d}
+@media(prefers-color-scheme:light){:root{--bg:#f3f6ee;--fg:#1a2e12;--hi:#0f1d09;--mute:#52654a;--link:#2a6b00;--nav:#f3f6eeee;--line:#dde5d3;--line2:#cfd9c4;--card:#fff;--hover:#f2f8ea;
+--cell:#1a2e12;--cellline:#1a2e12;--strip:#1a2e12;--stripfg:var(--lime);--btn:#1a2e12;--btnfg:var(--lime);
+--tag:#e5f7c4;--tagfg:#2a4a00;--dot:#4a8a00;--num:#1a2e12;--th:#2a6b00;--up:#1e7a1a;--down:#b8321f;--mid:#8a6d00}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.65 var(--sans);background:var(--bg);color:var(--fg);-webkit-text-size-adjust:100%}
 a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
-table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;white-space:nowrap}
-td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}td.repo{white-space:normal;word-break:break-all}
-.tag{display:inline-block;background:var(--tag);border-radius:4px;padding:1px 6px;font-size:12px}
+main{max-width:1240px;margin:0 auto;padding:28px 24px 40px}
+h1{font-size:30px;line-height:1.2;margin:8px 0 12px;color:var(--hi)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.top{position:sticky;top:0;z-index:5}
+.navi{display:flex;align-items:center;gap:22px;padding:0 24px;height:60px;background:var(--nav);border-bottom:1px solid var(--line2);backdrop-filter:blur(10px);font-family:var(--mono)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:var(--hi);white-space:nowrap}
+.mk{display:inline-flex;gap:2px}.mk i{font:700 13px/1 var(--mono);font-style:normal;width:20px;height:20px;display:grid;place-items:center;background:var(--lime);color:#070a08;border-radius:3px}
+.navi nav{display:flex;gap:18px;flex:1;overflow-x:auto;scrollbar-width:none;font-size:14px}
+.navi nav a{color:var(--fg);white-space:nowrap}
+.act{display:flex;gap:14px;align-items:center;font-size:13px;white-space:nowrap}.act p{margin:0;color:var(--mute)}
+.gh{font-weight:700;font-size:14px;background:var(--btn);color:var(--btnfg)!important;border-radius:6px;padding:5px 14px}
+.strip{background:var(--strip);color:var(--stripfg);font-size:13px;padding:9px 24px;line-height:1.5}
+.strip b{font-family:var(--mono)}.strip a{color:inherit;text-decoration:underline;white-space:nowrap}
+.lead{max-width:62ch;font-size:16px;color:var(--mute);margin:0 0 14px}
+.sec{display:flex;align-items:center;gap:18px;margin:56px 0 18px;scroll-margin-top:110px}
+.sec::before,.sec::after{content:"";height:1px;background:var(--line2)}.sec::before{flex:0 0 18px}.sec::after{flex:1}
+.cells-t{display:flex;flex-wrap:wrap;gap:4px 0;font:700 20px/1 var(--mono)}
+.cells-t .w{display:inline-flex;gap:3px;white-space:nowrap}
+.cells-t i{font-style:normal;min-width:1.32em;height:1.32em;padding:0 .1em;display:grid;place-items:center;background:var(--cell);color:var(--cellfg);border:1px solid var(--cellline)}
+.cells-t i.sp{min-width:.7em;background:none;border:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px 24px}
+.card h2{font-size:17px;margin:0 0 10px;color:var(--hi)}
+.cap{font-size:13.5px;color:var(--mute);margin:0 0 12px}
+.tw{overflow-x:auto;margin:0 -24px;padding:0 24px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{font:600 12px var(--mono);color:var(--th);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:6px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+tr:last-child td{border-bottom:0}tr:hover td{background:var(--hover)}
+td.num,th.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+td.repo{font:13px var(--mono);white-space:normal;word-break:break-all;min-width:16ch}
+td.repo a{color:var(--hi)}td.repo .org{color:var(--mute)}
+.tag{display:inline-block;background:var(--tag);color:var(--tagfg);border-radius:3px;padding:0 6px;font:600 11.5px/1.7 var(--sans);vertical-align:1px}
 .up{color:var(--up)}.down{color:var(--down)}.mid{color:var(--mid)}
-ol.events{padding-left:20px}ol.events li{margin-bottom:12px}
-footer{text-align:center;font-size:12px;color:var(--mute);margin:24px 0}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:14px 16px}
+.kpi b{display:block;font:700 24px/1.2 var(--mono);font-variant-numeric:tabular-nums;color:var(--num)}.kpi>span{font-size:12.5px;color:var(--mute)}
+.fine{font-size:12.5px;color:var(--mute);margin:10px 2px 0}
+ol.events{list-style:none;padding:0;margin:0 0 0 6px;border-left:2px dashed var(--line2)}
+ol.events li{position:relative;padding:0 0 20px 22px}
+ol.events li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:2px;background:var(--dot);border:2px solid var(--card)}
+ol.events li>b{font:700 13px var(--mono)}ol.events .mute{color:var(--mute)}ol.events small{font-size:12.5px}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mc{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px 22px}
+.mc .n{font:700 12px var(--mono);background:var(--cell);color:var(--cellfg);border:1px solid var(--cellline);padding:2px 6px;border-radius:3px}
+.mc h3{font:700 15px var(--mono);margin:12px 0 6px;color:var(--hi)}.mc p{margin:0;font-size:14.5px}
+.prose{font-size:16px;line-height:1.85;padding:30px 36px}.prose>*{max-width:72ch}.prose p{margin:0 0 14px}.prose ul{padding-left:20px}.prose li{margin-bottom:6px}
+.narrow{max-width:860px;margin-left:auto;margin-right:auto}
+.foot{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:70px;padding-top:28px;border-top:1px solid var(--line2)}
+.foot h3{font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px;color:var(--mute)}
+.foot a{display:block;color:var(--fg);font-size:14px;padding:2px 0}
+.lic{grid-column:1/-1;font-size:12.5px;color:var(--mute);margin:8px 0 0}
+@media(max-width:860px){
+.navi{gap:12px;padding:10px 14px 0;height:auto;flex-wrap:wrap}.navi nav{order:3;flex-basis:100%;padding:4px 0 10px;gap:16px}
+.act{margin-left:auto}.gh{display:none}
+.strip{padding:8px 14px;font-size:12.5px}
+main{padding:16px 12px 32px}
+.kpis{grid-template-columns:repeat(2,1fr)}.kpi b{font-size:20px}
+.sec{margin:40px 0 14px;gap:12px}.cells-t{font-size:15px}
+.card{padding:16px 14px}.tw{margin:0 -14px;padding:0 14px}
+td.repo{position:sticky;left:0;z-index:1;background:var(--card);min-width:19ch;max-width:21ch;word-break:normal;overflow-wrap:anywhere;box-shadow:1px 0 0 var(--line)}
+.mgrid{grid-template-columns:1fr}
+.prose{padding:20px 18px;font-size:15.5px}
+.foot{grid-template-columns:1fr 1fr}}
 """
 
 JS_VARS = {"n": "Math.round((s-today)/D)", "d": "d", "total": "total", "left": "left"}
@@ -193,18 +263,36 @@ def _countdown(watch, today, t: dict) -> str:
         text = t["ended"].format(total=total)
     else:
         text = t["running"].format(d=d, total=total, left=left)
-    return f'<p id="day" data-start="{watch.start}" data-end="{watch.end}"><b>{text}</b></p>'
+    return f'<b id="day" data-start="{watch.start}" data-end="{watch.end}">{text}</b>'
 
 
-def _head(lang: str, page: str, site_title: str, title: str) -> str:
-    """page is "index.html" or "about.html"; hreflang alternates point at the same page in every language."""
+def _sec(title: str, anchor: str = "") -> str:
+    """A section title drawn one character per cell; the plain text stays for screen readers and search."""
+    words = ['<span class="w">' + "".join(f"<i>{escape(c)}</i>" for c in w) + "</span>" for w in title.split(" ")]
+    a = f' id="{anchor}"' if anchor else ""
+    return f'<h2 class="sec"{a}><span class="sr">{escape(title)}</span><span class="cells-t" aria-hidden="true">{"<i class=\"sp\"></i>".join(words)}</span></h2>'
+
+
+def _page(cfg: Config, run, lang: str, page: str, title: str, today: dt.date, body: str) -> str:
+    """The shared shell: head, nav, strip with the countdown, body, three-column footer, countdown script."""
+    t, w = T[lang], cfg.watch
+    site_title = _tr(w, "title", lang)
     alts = "".join(f'<link rel="alternate" hreflang="{o["hreflang"]}" href="{SITE}{o["dir"]}{"" if page == "index.html" else page}">' for o in T.values())
     alts += f'<link rel="alternate" hreflang="x-default" href="{SITE}{"" if page == "index.html" else page}">'
+    nav = "".join(f'<a href="index.html#{a}">{n}</a>' for a, n in zip(("bases", "changes", "events", "method"), t["nav"], strict=True))
     return f"""<!DOCTYPE html>
-<html lang="{T[lang]["hreflang"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="{t["hreflang"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)}</title><link rel="alternate" type="application/atom+xml" href="{_up(lang)}feed.xml" title="{escape(site_title)}">
 {alts}
-<style>{CSS}</style></head><body><main>
+<style>{CSS}</style></head><body>
+<header class="top"><div class="navi"><a class="logo" href="index.html"><span class="mk" aria-hidden="true"><i>T</i><i>N</i></span>{escape(site_title.split(" · ")[0])}</a>
+<nav>{nav}<a href="about.html">{t["about"]}</a></nav>
+<div class="act">{_switch(lang, page)}<a class="gh" href="{REPO}">GitHub</a></div></div>
+<div class="strip">{_countdown(w, today, t)} {t["privacy"]} <a href="index.html#method">{t["method_title"]} →</a></div></header>
+<main>
+{body}
+{_footer(run, lang)}
+</main><script>{_js(t)}</script></body></html>
 """
 
 
@@ -212,18 +300,14 @@ def _switch(lang: str, page: str) -> str:
     """中文 / English, the current language as plain text, the others linking to this page in that language."""
     links = [o["name"] if code == lang else f'<a href="{_up(lang)}{o["dir"]}{page}" hreflang="{o["hreflang"]}" lang="{o["hreflang"]}">{o["name"]}</a>'
              for code, o in T.items()]
-    return f'<p class="mute">{" / ".join(links)}</p>\n'
+    return f'<p class="mute">{" / ".join(links)}</p>'
 
 
 def render_index(cfg: Config, data: dict, today: dt.date, lang: str) -> str:
     t, w = T[lang], cfg.watch
     title = _tr(w, "title", lang)
     bases, run, changes = data["bases"], data["run"], data["changes"]
-    head = _head(lang, "index.html", title, title) + f"""<h1>{escape(title)}</h1>
-{_switch(lang, "index.html")}<p class="mute">{t["intro"].format(start=w.start, end=w.end)}<a href="about.html">{t["about"]}</a></p>
-{_countdown(w, today, t)}
-"""
-    parts = [head]
+    parts = [f'<h1>{escape(title)}</h1>\n<p class="lead">{t["intro"].format(start=w.start, end=w.end)}<a href="about.html">{t["about"]}</a></p>']
     if not run:
         parts.append(t["waiting"])
     else:
@@ -231,10 +315,8 @@ def render_index(cfg: Config, data: dict, today: dt.date, lang: str) -> str:
         parts.append(_board(bases, week_delta(data["history"]), t))
         parts.append(_changes(changes, t))
     parts.append(_events(cfg, lang))
-    parts.append(t["method"])
-    parts.append(_footer(run, lang))
-    parts.append(f"<script>{_js(t)}</script></main></body></html>\n")
-    return "\n".join(parts)
+    parts.append(_method(t))
+    return _page(cfg, run, lang, "index.html", title, today, "\n".join(parts))
 
 
 def _kpis(bases, run, changes, t) -> str:
@@ -252,7 +334,7 @@ def _kpis(bases, run, changes, t) -> str:
     values = (_n(len(bases)), _n(total), _n(dl), updown(last), updown(week), _n(run["uploaders"]))
     items = "".join(f'<div class="kpi"><b>{v}</b><span>{escape(k)}</span></div>' for k, v in zip(t["kpis"], values, strict=True))
     return (f'<div class="kpis">{items}</div>'
-            f'<p><small>{t["kpi_note"].format(ts=escape(run["ts"]))}</small></p>')
+            f'<p class="fine">{t["kpi_note"].format(ts=escape(run["ts"]))}</p>')
 
 
 def _board(bases, delta, t) -> str:
@@ -266,9 +348,9 @@ def _board(bases, delta, t) -> str:
                     f'<td class="num">{_n(b["downloads"])}</td>{rels}<td class="num"><a href="{HF}/models?other=base_model:{escape(b["id"])}">{_n(total)}</a></td>'
                     f'<td class="num">{dcell}</td></tr>')
     rel_th = "".join(f'<th class="num">{t["rel"][r]}</th>' for r in RELATIONS)
-    return (f'<div class="card"><h2>{t["board"]}</h2><p class="mute">{t["board_note"]}</p>'
-            f'<table><tr><th>{t["th_base"]}</th><th>{t["th_origin"]}</th><th class="num">{t["th_dl"]}</th>{rel_th}<th class="num">{t["th_total"]}</th><th class="num">{t["th_week"]}</th></tr>'
-            f'{"".join(rows)}</table></div>')
+    return (f'{_sec(t["board"], "bases")}<div class="card"><p class="cap">{t["board_note"]}</p>'
+            f'<div class="tw"><table><tr><th>{t["th_base"]}</th><th>{t["th_origin"]}</th><th class="num">{t["th_dl"]}</th>{rel_th}<th class="num">{t["th_total"]}</th><th class="num">{t["th_week"]}</th></tr>'
+            f'{"".join(rows)}</table></div></div>')
 
 
 def count_changes(changes) -> dict[tuple[str, str], dict[str, int]]:
@@ -283,15 +365,15 @@ def count_changes(changes) -> dict[tuple[str, str], dict[str, int]]:
 def _changes(changes, t) -> str:
     recent = sorted(count_changes(changes).items(), reverse=True)[:50]
     if not recent:
-        return f'<div class="card"><h2>{t["changes"]}</h2><p class="mute">{t["changes_empty"]}</p></div>'
+        return f'{_sec(t["changes"], "changes")}<div class="card"><p class="cap">{t["changes_empty"]}</p></div>'
     rows = "".join(
         f'<tr><td>{escape(ts[:16].replace("T", " "))}</td><td class="repo">{_hf(base)}</td>'
         + "".join(f'<td class="num {KIND_CLASS[k]}">{_n(kinds[k]) if k in kinds else ""}</td>' for k in t["kind"])
         + "</tr>"
         for (ts, base), kinds in recent)
     kind_th = "".join(f'<th class="num">{v}</th>' for v in t["kind"].values())
-    return (f'<div class="card" id="changes"><h2>{t["changes"]}</h2><p class="mute">{t["changes_note"]}</p>'
-            f'<table><tr><th>{t["th_time"]}</th><th>{t["th_base"]}</th>{kind_th}</tr>{rows}</table></div>')
+    return (f'{_sec(t["changes"], "changes")}<div class="card"><p class="cap">{t["changes_note"]}</p>'
+            f'<div class="tw"><table><tr><th>{t["th_time"]}</th><th>{t["th_base"]}</th>{kind_th}</tr>{rows}</table></div></div>')
 
 
 def _events(cfg: Config, lang: str) -> str:
@@ -301,26 +383,40 @@ def _events(cfg: Config, lang: str) -> str:
         src = " · ".join(f'<a href="{escape(s)}">{t["source"].format(i=i)}</a>' for i, s in enumerate(e.sources, 1))
         items.append(f'<li><b>{e.date}</b> <span class="tag">{t["status"][e.status]}</span> {escape(_tr(e, "title", lang))}<br>'
                      f'<span class="mute">{escape(_tr(e, "summary", lang))}</span><br><small>{src}</small></li>')
-    return (f'<div class="card"><h2>{t["events"]}</h2><p class="mute">{t["events_note"]}</p>'
+    return (f'{_sec(t["events"], "events")}<div class="card"><p class="cap">{t["events_note"]}</p>'
             f'<ol class="events">{"".join(items)}</ol></div>')
+
+
+def _method(t) -> str:
+    cards = "".join(f'<div class="mc"><span class="n">{i:02}</span><h3>{label}</h3><p>{text}</p></div>'
+                    for i, (label, text) in enumerate(t["method"], 1))
+    return f'{_sec(t["method_title"], "method")}<div class="mgrid">{cards}</div>'
 
 
 def _footer(run, lang: str) -> str:
     t, up = T[lang], _up(lang)
-    links = [f'<a href="{up}{p}">{p.split("/")[-1]}</a>' for p, _ in DATA_FILES] if run else []
-    links += [f'<a href="about.html">{t["about"]}</a>', f'<a href="{up}feed.xml">feed.xml</a>', f'<a href="{up}llms.txt">llms.txt</a>', f'<a href="{REPO}">GitHub</a>',
-              f'<a href="{REPO}/blob/main/CONTRIBUTING.md">{t["contributing"]}</a>']
-    return f'<footer>{" · ".join(links)}<br>{t["license"]}</footer>'
+    cols = (
+        (t["f_data"], [f'<a href="{up}{p}">{p.split("/")[-1]}</a>' for p, _ in DATA_FILES] if run else []),
+        (t["f_sub"], [f'<a href="{up}feed.xml">feed.xml</a>', f'<a href="{up}llms.txt">llms.txt</a>']),
+        (t["f_proj"], [f'<a href="about.html">{t["about"]}</a>', f'<a href="{REPO}">GitHub</a>', f'<a href="{REPO}/blob/main/CONTRIBUTING.md">{t["contributing"]}</a>']),
+    )
+    return ('<footer class="foot">' + "".join(f'<div><h3>{h}</h3>{"".join(links)}</div>' for h, links in cols if links)
+            + f'<p class="lic">{t["license"]}</p></footer>')
 
 
-def render_about(cfg: Config, run, lang: str) -> str:
+def _prose(body: str) -> str:
+    """content/about*.html cards: each <h2> becomes a cell section title above its card."""
+    return re.sub(r'<div class="card"><h2>(.*?)</h2>', lambda m: f'{_sec(unescape(m[1]))}\n<div class="card prose">', body)
+
+
+def render_about(cfg: Config, run, lang: str, today: dt.date) -> str:
     t = T[lang]
     title = _tr(cfg.watch, "title", lang)
     src = CONTENT / t["about_src"]
     body = re.sub(r"<!--.*?-->\s*", "", src.read_text(), flags=re.S) if src.is_file() else t["about_missing"]
-    return (_head(lang, "about.html", title, f"{t['about']} · {title}")
-            + f'<h1>{t["about"]}</h1>\n{_switch(lang, "about.html")}<p class="mute"><a href="index.html">{t["back"].format(title=escape(title))}</a></p>\n'
-            + body + _footer(run, lang) + "\n</main></body></html>\n")
+    return _page(cfg, run, lang, "about.html", f"{t['about']} · {title}", today,
+                 f'<div class="narrow"><h1>{t["about"]}</h1>\n<p class="lead"><a href="index.html">← {t["back"].format(title=escape(title))}</a></p>\n'
+                 + _prose(body) + "</div>")
 
 
 def render_feed(cfg: Config, data: dict, now: dt.datetime) -> str:
@@ -398,7 +494,7 @@ def build(cfg: Config, data_dir: Path, out: Path, now: dt.datetime | None = None
     for lang, t in T.items():
         (out / t["dir"]).mkdir(exist_ok=True)
         (out / t["dir"] / "index.html").write_text(render_index(cfg, data, now.date(), lang))
-        (out / t["dir"] / "about.html").write_text(render_about(cfg, data["run"], lang))
+        (out / t["dir"] / "about.html").write_text(render_about(cfg, data["run"], lang, now.date()))
     (out / "feed.xml").write_text(render_feed(cfg, data, now))
     (out / "llms.txt").write_text(render_llms(cfg))
     (out / "robots.txt").write_text("User-agent: *\nAllow: /\n")
