@@ -1,0 +1,153 @@
+# Watchlist. Each [[model]] is one base model on Hugging Face (id) and its country of origin
+# (origin, 2-letter ISO code). Edit by PR; run `python watch.py check` before pushing.
+# The initial list came from `python watch.py suggest` (top 2 per org by 30-day downloads,
+# text-generation / image-text-to-text, skipping repos tagged as quantized or adapter copies).
+
+[watch]
+title = "True Names · 开源模型 100 天观察"
+start = "2026-12-14"
+end = "2027-03-24"
+
+[[model]]
+id = "Qwen/Qwen3-4B-Instruct-2507"
+origin = "CN"  # 16,865,576 downloads / 30d
+
+[[model]]
+id = "Qwen/Qwen3-14B"
+origin = "CN"  # 12,686,084 downloads / 30d
+
+[[model]]
+id = "deepseek-ai/DeepSeek-V3.2"
+origin = "CN"  # 15,044,822 downloads / 30d
+
+[[model]]
+id = "deepseek-ai/DeepSeek-R1"
+origin = "CN"  # 2,127,265 downloads / 30d
+
+[[model]]
+id = "zai-org/GLM-5.3-Flash"
+origin = "CN"  # 4,476,364 downloads / 30d
+
+[[model]]
+id = "zai-org/GLM-5.2"
+origin = "CN"  # 1,251,057 downloads / 30d
+
+[[model]]
+id = "MiniMaxAI/MiniMax-M3"
+origin = "CN"  # 395,058 downloads / 30d
+
+[[model]]
+id = "MiniMaxAI/MiniMax-M3.1-Flash"
+origin = "CN"  # 135,784 downloads / 30d
+
+[[model]]
+id = "moonshotai/Kimi-K3"
+origin = "CN"  # 362,350 downloads / 30d
+
+[[model]]
+id = "moonshotai/Kimi-K2.5"
+origin = "CN"  # 255,714 downloads / 30d
+
+[[model]]
+id = "tencent/HunyuanOCR"
+origin = "CN"  # 538,438 downloads / 30d
+
+[[model]]
+id = "tencent/Hy3-preview"
+origin = "CN"  # 162,505 downloads / 30d
+
+[[model]]
+id = "baidu/Unlimited-OCR"
+origin = "CN"  # 3,907,073 downloads / 30d
+
+[[model]]
+id = "baidu/Unlimited-OCR-2"
+origin = "CN"  # 420,554 downloads / 30d
+
+[[model]]
+id = "XiaomiMiMo/MiMo-V2.6-Flash-RL"
+origin = "CN"  # 46,512 downloads / 30d
+
+[[model]]
+id = "XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
+origin = "CN"  # 46,082 downloads / 30d
+
+[[model]]
+id = "stepfun-ai/Step-3.5-Flash"
+origin = "CN"  # 178,443 downloads / 30d
+
+[[model]]
+id = "stepfun-ai/GOT-OCR-2.0-hf"
+origin = "CN"  # 158,149 downloads / 30d
+
+[[model]]
+id = "meta-llama/Llama-3.1-8B-Instruct"
+origin = "US"  # 3,443,437 downloads / 30d
+
+[[model]]
+id = "meta-llama/Llama-3.2-1B-Instruct"
+origin = "US"  # 1,492,136 downloads / 30d
+
+[[model]]
+id = "google/gemma-4-31B-it"
+origin = "US"  # 5,130,229 downloads / 30d
+
+[[model]]
+id = "google/gemma-4-26B-A4B-it"
+origin = "US"  # 3,239,369 downloads / 30d
+
+[[model]]
+id = "openai/gpt-oss-20b"
+origin = "US"  # 5,505,292 downloads / 30d
+
+[[model]]
+id = "openai/gpt-oss-120b"
+origin = "US"  # 1,804,174 downloads / 30d
+
+[[model]]
+id = "microsoft/Florence-2-base"
+origin = "US"  # 14,805,383 downloads / 30d
+
+[[model]]
+id = "microsoft/Phi-4-mini-instruct"
+origin = "US"  # 289,488 downloads / 30d
+
+[[model]]
+id = "nvidia/NVIDIA-Nemotron-Parse-2.0"
+origin = "US"  # 1,308,472 downloads / 30d
+
+[[model]]
+id = "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16"
+origin = "US"  # 742,225 downloads / 30d
+
+[[model]]
+id = "ibm-granite/granite-docling-258M"
+origin = "US"  # 480,450 downloads / 30d
+
+[[model]]
+id = "ibm-granite/granite-4.1-3b"
+origin = "US"  # 88,456 downloads / 30d
+
+[[model]]
+id = "allenai/OLMo-2-0425-1B"
+origin = "US"  # 158,470 downloads / 30d
+
+[[model]]
+id = "allenai/OLMoE-1B-7B-0125-Instruct"
+origin = "US"  # 157,754 downloads / 30d
+
+[[model]]
+id = "mistralai/Mistral-7B-Instruct-v0.2"
+origin = "FR"  # 854,788 downloads / 30d
+
+[[model]]
+id = "mistralai/Mistral-Large-4-1T-A52B"
+origin = "FR"  # 331,422 downloads / 30d
+
+[[model]]
+id = "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct"
+origin = "KR"  # 367,748 downloads / 30d
+
+[[model]]
+id = "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct-AWQ"
+origin = "KR"  # 169,065 downloads / 30d

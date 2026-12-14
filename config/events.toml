@@ -1,0 +1,10 @@
+# Events timeline. Each [[event]] needs: date, title, summary, status, sources.
+# status: confirmed (事实, needs >= 2 independent sources), reported (报道), rumor (传言).
+# Stick to what the sources say; no commentary.
+
+[[event]]
+date = 2026-12-14
+title = "观察开始"
+summary = "开始每 8 小时记录一次观察名单里的基座模型和它们的直接衍生仓库。"
+status = "confirmed"
+sources = ["https://github.com/2045max/truenames", "https://2045max.github.io/truenames/"]
