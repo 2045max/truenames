@@ -12,7 +12,7 @@ from xml.sax.saxutils import escape as xesc, quoteattr
 from .config import RELATIONS, Config
 
 HF = "https://huggingface.co"
-REPO = "https://github.com/2045max/truenames"
+REPO = "https://github.com/true-names-space/truenames"
 REL_ZH = {"finetune": "微调", "adapter": "适配器", "quantized": "量化", "merge": "合并"}
 KIND_ZH = {"appeared": "新增", "deleted": "删除或转私有", "renamed": "改名", "unlinked": "解除关联", "gated": "加访问门槛", "ungated": "取消访问门槛"}
 KIND_CLASS = {"appeared": "up", "deleted": "down", "unlinked": "down", "renamed": "mid", "gated": "mid", "ungated": "mid"}

@@ -2,7 +2,7 @@
 
 开源模型 100 天观察。A 100-day watch on open-weight models and their derivatives.
 
-网站 / Site: https://2045max.github.io/truenames/
+网站 / Site: https://truenames.space/
 
 从 2026-12-14 到 2027-03-24，每 8 小时记录一次 Hugging Face 上一组开源权重基座模型，以及它们的直接衍生仓库（微调 finetune、适配器 adapter、量化 quantized、合并 merge）：有多少、是增是减、下载量多少。只放数据和有来源的事件。
 
