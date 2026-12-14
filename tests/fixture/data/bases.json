@@ -1,0 +1,8 @@
+[
+ {"id": "acme/Base-7B", "origin": "US", "downloads": 120000, "downloads_all_time": 900000, "likes": 50, "gated": false, "license": "apache-2.0", "created_at": "2025-01-01T00:00:00.000Z",
+  "counts": {"finetune": 2, "adapter": 1, "quantized": 1, "merge": 0}, "derivative_downloads": {"finetune": 300, "adapter": 20, "quantized": 4000, "merge": 0},
+  "uploaders": 3},
+ {"id": "lab/Vision-2B", "origin": "CN", "downloads": 5000, "downloads_all_time": 7000, "likes": 3, "gated": true, "license": "other", "created_at": "2025-06-01T00:00:00.000Z",
+  "counts": {"finetune": 0, "adapter": 1, "quantized": 0, "merge": 0}, "derivative_downloads": {"finetune": 0, "adapter": 9, "quantized": 0, "merge": 0},
+  "uploaders": 1}
+]
