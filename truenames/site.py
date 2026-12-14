@@ -4,6 +4,8 @@ import csv
 import datetime as dt
 import hashlib
 import json
+import math
+import random
 import re
 import shutil
 from html import escape, unescape
@@ -44,6 +46,9 @@ T = {
         "changes": "最近变化", "changes_empty": "基线已建立，还没有记录到变化。", "changes_note": "每次更新每个基座一行，只给各类变化的数量，最近 50 行，时间为 UTC。", "th_time": "时间",
         "events": "事件", "events_note": "事实：至少两个独立来源。报道：有媒体报道。传言：未经证实。", "source": "来源 {i}",
         "nav": ("基座", "变化", "事件", "方法"),
+        "top5": "衍生最多的 5 个基座",
+        "teaser": "站名取自弗诺·文奇 1981 年的中篇小说《真名实姓》（True Names）。小说里的黑客彼此只用化名，谁知道了一个巫师的真名，谁就能逼他替自己做事。九十年代的加密战争里，密码朋克主张广泛使用强加密，美国政府则把加密技术列入军需品清单，出口要事先获批。如今 TRACE 法案草案要求平台在用户下载或上传“受管辖模型”之前收集身份信息，并把微调、合并、量化算作衍生；本站统计的正是这一衍生生态的数量。",
+        "teaser_link": "读全文：名字与背景 →",
         "privacy": "页面、订阅和数据文件只有基座和数字，不出现任何衍生仓库名或账号。",
         "method_title": "方法说明",
         "method": (
@@ -69,9 +74,12 @@ T = {
         "kpi_note": "Updated {ts} (UTC). * Uploaders is the number of distinct accounts that own a derivative repo. The pages, the feed and the data files on this site hold only base models and numbers, never a derivative repo name or account.",
         "board": "Base models", "board_note": "Sorted by number of derivatives. Click a total to see the full derivative list on Hugging Face. “Gated” means you have to request access on Hugging Face before downloading the base model.",
         "gated": "Gated", "th_base": "Base model", "th_origin": "Origin", "th_dl": "Downloads, 30 days", "th_total": "Total", "th_week": "7-day change",
-        "changes": "Recent changes", "changes_empty": "Baseline recorded. No changes yet.", "changes_note": "One row per base model per update, with counts for each kind of change. Latest 50 rows, times in UTC.", "th_time": "Time",
+        "changes": "Trends", "changes_empty": "Baseline recorded. No changes yet.", "changes_note": "One row per base model per update, with counts for each kind of change. Latest 50 rows, times in UTC.", "th_time": "Time",
         "events": "Events", "events_note": "Confirmed: at least two independent sources. Reported: covered by the press. Rumor: unconfirmed.", "source": "Source {i}",
-        "nav": ("Bases", "Changes", "Events", "Method"),
+        "nav": ("Bases", "Trends", "Events", "Method"),
+        "top5": "top 5 bases by derivatives",
+        "teaser": "The site is named after True Names, Vernor Vinge's 1981 novella, in which hackers know each other only by pseudonyms and whoever learns a warlock's true name can force him to do their bidding. In the crypto wars of the 1990s the cypherpunks advocated widespread use of strong cryptography, while the US government listed encryption on the munitions list and required approval to export it. Today the TRACE bill would require platforms to collect identity information before a user downloads or uploads a “covered model”, and counts fine-tuning, merging and quantization as modifications that make a model derived. This site counts exactly that derivative ecosystem.",
+        "teaser_link": "Read the full background →",
         "privacy": "The pages, the feed and the data files hold only base models and numbers, never a derivative repo name or account.",
         "method_title": "Method",
         "method": (
@@ -205,7 +213,7 @@ td.repo a{color:var(--hi)}td.repo .org{color:var(--mute)}
 .up{color:var(--up)}.down{color:var(--down)}.mid{color:var(--mid)}
 .kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
 .kpi{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:14px 16px}
-.kpi b{display:block;font:700 24px/1.2 var(--mono);font-variant-numeric:tabular-nums;color:var(--num)}.kpi>span{font-size:12.5px;color:var(--mute)}
+.kpi b{display:block;font:700 24px/1.2 var(--mono);font-variant-numeric:tabular-nums;color:var(--num)}.kpi>span{display:block;margin-top:4px;font-size:12.5px;line-height:1.4;color:var(--mute)}
 .fine{font-size:12.5px;color:var(--mute);margin:10px 2px 0}
 ol.events{list-style:none;padding:0;margin:0 0 0 6px;border-left:2px dashed var(--line2)}
 ol.events li{position:relative;padding:0 0 20px 22px}
@@ -221,6 +229,29 @@ ol.events li>b{font:700 13px var(--mono)}ol.events .mute{color:var(--mute)}ol.ev
 .foot h3{font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px;color:var(--mute)}
 .foot a{display:block;color:var(--fg);font-size:14px;padding:2px 0}
 .lic{grid-column:1/-1;font-size:12.5px;color:var(--mute);margin:8px 0 0}
+.hero{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end;padding:150px 56px 48px;border-radius:4px;overflow:hidden;min-height:480px;margin-bottom:22px;
+background:radial-gradient(120% 120% at 80% 0%,#0f2a1a 0%,#070a08 60%);border:1px solid #1e2b1e;color:var(--fg);
+--fg:#d6f5c4;--hi:#eaffd9;--mute:#a9c79a;--link:var(--lime);--cell:#0d1a0b;--cellfg:var(--lime);--cellline:#2c4a22;--up:#7dff7a;--down:#ff6b5b}
+.meshwrap{position:absolute;inset:0 14% auto 30%;height:112%;pointer-events:none;-webkit-mask-image:linear-gradient(#000 62%,transparent 96%);mask-image:linear-gradient(#000 62%,transparent 96%)}
+.mesh{width:100%;height:100%}.mesh path{fill:none;vector-effect:non-scaling-stroke}
+.mesh .mf{stroke:var(--lime);stroke-width:.9;opacity:.32}.mesh .mb{stroke:var(--lime);stroke-width:.6;opacity:.14}.mesh .mn{stroke:#7dffb0;stroke-width:.8;opacity:.35}.mesh .md{fill:#7dffb0;opacity:.9}
+.hl,.hr{position:relative}
+.hero h1{margin:0 0 18px;line-height:1}
+.big{display:block;font:800 clamp(46px,7.4vw,100px)/.95 var(--sans);letter-spacing:-.035em;color:var(--hi);margin-bottom:16px;text-shadow:0 0 24px #c8ff3d33}
+.hsub{font-size:clamp(15px,1.9vw,24px)}
+.hero .lead{font-size:16.5px}
+.day{margin-top:22px}.day b{display:block;font:700 14px var(--mono);color:var(--hi);margin-bottom:8px}
+.dcells{display:grid;grid-template-columns:repeat(50,1fr);gap:2px;max-width:520px}
+.dcells i{aspect-ratio:1;background:#1a2a17;border-radius:1px}.dcells i.on{background:var(--lime);box-shadow:0 0 8px var(--lime)}
+.term{background:#020402;color:#cfeebe;border:1px solid #22361f;border-radius:10px;padding:0 0 12px;font:13.5px/1.55 var(--mono);box-shadow:0 20px 50px -20px #0009;max-width:440px;margin-left:auto}
+.term .bar{display:flex;gap:6px;align-items:center;padding:10px 14px;border-bottom:1px solid #22361f;margin-bottom:10px}
+.term .bar i{width:10px;height:10px;border-radius:50%;background:#22361f}.term .bar span{margin-left:8px;opacity:.6;font-size:12px}
+.term pre{margin:2px 16px;font:inherit;white-space:pre-wrap}.term .dim{opacity:.6;margin-top:10px}.term .pr{color:var(--lime)}
+.cur{display:inline-block;width:.6em;height:1.1em;background:var(--lime);vertical-align:-2px;animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.cur{animation:none}}
+.kv{margin:4px 16px}.kv div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dashed #22361f;padding:2px 0}
+.kv .k{opacity:.75;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kv .v{font-variant-numeric:tabular-nums;color:var(--lime);white-space:nowrap}
+.teaser{font-size:16px;line-height:1.85}.teaser p{max-width:80ch;margin:0 0 10px}.teaser p:last-child{margin:0}
 @media(max-width:860px){
 .navi{gap:12px;padding:10px 14px 0;height:auto;flex-wrap:wrap}.navi nav{order:3;flex-basis:100%;padding:4px 0 10px;gap:16px}
 .act{margin-left:auto}.gh{display:none}
@@ -232,7 +263,11 @@ main{padding:16px 12px 32px}
 td.repo{position:sticky;left:0;z-index:1;background:var(--card);min-width:19ch;max-width:21ch;word-break:normal;overflow-wrap:anywhere;box-shadow:1px 0 0 var(--line)}
 .mgrid{grid-template-columns:1fr}
 .prose{padding:20px 18px;font-size:15.5px}
-.foot{grid-template-columns:1fr 1fr}}
+.foot{grid-template-columns:1fr 1fr}
+.hero{grid-template-columns:1fr;padding:44px 22px 24px;min-height:0;gap:26px}
+.meshwrap{inset:-10px -28% auto 38%;height:330px;opacity:.5}
+.term{margin-left:0;max-width:none}.term .dim,.term .dim+.kv{display:none}
+.dcells{grid-template-columns:repeat(25,1fr)}}
 """
 
 JS_VARS = {"n": "Math.round((s-today)/D)", "d": "d", "total": "total", "left": "left"}
@@ -248,29 +283,100 @@ def _js(t: dict) -> str:
     return f"""
 (function(){{var e=document.getElementById('day');if(!e)return;
 var s=Date.parse(e.dataset.start+'T00:00:00Z'),n=Date.parse(e.dataset.end+'T00:00:00Z'),t=Date.now(),D=864e5,total=Math.round((n-s)/D);
-var today=Math.floor(t/D)*D;
-if(today<s){{e.textContent={_js_text(t["not_started"])};return;}}
-var d=Math.min(Math.round((today-s)/D)+1,total),left=Math.max(Math.round((n-today)/D),0);
-e.textContent=left?({_js_text(t["running"])}):({_js_text(t["ended"])});}})();
+var today=Math.floor(t/D)*D,d=0,left,text;
+if(today<s){{text={_js_text(t["not_started"])};}}else{{
+d=Math.min(Math.round((today-s)/D)+1,total);left=Math.max(Math.round((n-today)/D),0);
+text=left?({_js_text(t["running"])}):({_js_text(t["ended"])});}}
+document.querySelectorAll('.daytext').forEach(function(x){{x.textContent=text}});
+var b=document.getElementById('days');if(b)[].forEach.call(b.children,function(c,i){{c.className=i<d?'on':''}});}})();
 """
 
 
-def _countdown(watch, today, t: dict) -> str:
+def _countdown_text(watch, today, t: dict) -> str:
     d, left, total = day_of(watch, today)
     if d == 0:
-        text = t["not_started"].format(n=(watch.start - today).days)
-    elif left == 0:
-        text = t["ended"].format(total=total)
-    else:
-        text = t["running"].format(d=d, total=total, left=left)
-    return f'<b id="day" data-start="{watch.start}" data-end="{watch.end}">{text}</b>'
+        return t["not_started"].format(n=(watch.start - today).days)
+    if left == 0:
+        return t["ended"].format(total=total)
+    return t["running"].format(d=d, total=total, left=left)
+
+
+def _countdown(watch, today, t: dict) -> str:
+    return f'<b id="day" class="daytext" data-start="{watch.start}" data-end="{watch.end}">{_countdown_text(watch, today, t)}</b>'
+
+
+def _cells(text: str, cls: str = "cells-t") -> str:
+    """text drawn one character per cell, hidden from screen readers (pair it with the plain text)."""
+    words = ['<span class="w">' + "".join(f"<i>{escape(c)}</i>" for c in w) + "</span>" for w in text.split(" ")]
+    return f'<span class="{cls}" aria-hidden="true">{"<i class=\"sp\"></i>".join(words)}</span>'
 
 
 def _sec(title: str, anchor: str = "") -> str:
-    """A section title drawn one character per cell; the plain text stays for screen readers and search."""
-    words = ['<span class="w">' + "".join(f"<i>{escape(c)}</i>" for c in w) + "</span>" for w in title.split(" ")]
+    """A section title drawn as cells; the plain text stays for screen readers and search."""
     a = f' id="{anchor}"' if anchor else ""
-    return f'<h2 class="sec"{a}><span class="sr">{escape(title)}</span><span class="cells-t" aria-hidden="true">{"<i class=\"sp\"></i>".join(words)}</span></h2>'
+    return f'<h2 class="sec"{a}><span class="sr">{escape(title)}</span>{_cells(title)}</h2>'
+
+
+def _mesh() -> str:
+    """A generated wireframe bust (a surface of revolution with a face bump) plus a scatter of linked nodes."""
+    rnd = random.Random(7)
+
+    def radius(y):
+        if y < 0.68:  # head, narrower at the chin
+            t = (y - 0.33) / 0.35
+            r = 0.24 * math.sqrt(max(0, 1 - t * t)) * (1 - 0.22 * max(0, t))
+            if y > 0.5:
+                r = max(r, 0.15 * min(1, (y - 0.5) / 0.12) ** 0.5)
+            return r, r * 1.12
+        if y < 0.84:  # neck
+            return 0.15, 0.16
+        t = min(1, (y - 0.84) / 0.34)  # shoulders
+        return 0.15 + 0.6 * math.sin(t * math.pi / 2) ** 0.6, 0.16 + 0.17 * t
+
+    ry, rx = math.radians(-42), math.radians(12)
+
+    def point(y, a):
+        r1, r2 = radius(y)
+        bump = (0.1 * math.exp(-((y - 0.42) ** 2) / 0.002) + 0.025 * (0.2 < y < 0.6)) * math.exp(-(a ** 2) / 0.05)
+        x, z = r1 * math.sin(a), (r2 + bump) * math.cos(a)
+        x, z = x * math.cos(ry) + z * math.sin(ry), -x * math.sin(ry) + z * math.cos(ry)
+        return 300 + x * 330, 30 + (y * math.cos(rx) - z * math.sin(rx)) * 330, y * math.sin(rx) + z * math.cos(rx)
+
+    paths = {True: [], False: []}  # front-facing?, polyline runs
+
+    def trace(pts):
+        run, front = [], None
+        for p0, p1 in zip(pts, pts[1:]):
+            f = p0[2] + p1[2] > 0
+            if f != front and run:
+                paths[front].append(run)
+                run = []
+            run = run or [p0]
+            run.append(p1)
+            front = f
+        if run:
+            paths[front].append(run)
+
+    ys = [i * 0.05 for i in range(33)]
+    for y in ys:
+        trace([point(y, 2 * math.pi * k / 32) for k in range(33)])
+    for k in range(0, 32, 2):
+        trace([point(y, 2 * math.pi * k / 32) for y in ys])
+    nodes = [point(rnd.uniform(0.05, 1.6), rnd.uniform(0, 2 * math.pi)) for _ in range(70)]
+    net = []
+    for i, p in enumerate(nodes):
+        near = sorted(range(len(nodes)), key=lambda j: (nodes[j][0] - p[0]) ** 2 + (nodes[j][1] - p[1]) ** 2)[1:4]
+        net += [[p, nodes[j]] for j in near if j > i]
+
+    def d(runs):
+        return "".join(f"M{r[0][0]:.0f} {r[0][1]:.0f}L" + " ".join(f"{x:.0f} {y:.0f}" for x, y, _ in r[1:]) for r in runs)
+
+    dots = "".join(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{2 if z > 0 else 1.3}"/>' for x, y, z in nodes)
+    return ('<svg class="mesh" viewBox="0 0 600 600" preserveAspectRatio="xMidYMin meet" aria-hidden="true">'
+            f'<path class="mb" d="{d(paths[False])}"/><path class="mf" d="{d(paths[True])}"/><path class="mn" d="{d(net)}"/><g class="md">{dots}</g></svg>')
+
+
+MESH = _mesh()
 
 
 def _page(cfg: Config, run, lang: str, page: str, title: str, today: dt.date, body: str) -> str:
@@ -307,11 +413,13 @@ def render_index(cfg: Config, data: dict, today: dt.date, lang: str) -> str:
     t, w = T[lang], cfg.watch
     title = _tr(w, "title", lang)
     bases, run, changes = data["bases"], data["run"], data["changes"]
-    parts = [f'<h1>{escape(title)}</h1>\n<p class="lead">{t["intro"].format(start=w.start, end=w.end)}<a href="about.html">{t["about"]}</a></p>']
+    parts = [_hero(title, t["intro"].format(start=w.start, end=w.end), _daybar(w, today, t), _term(bases, run, changes, t) if run else "")]
     if not run:
         parts.append(t["waiting"])
     else:
         parts.append(_kpis(bases, run, changes, t))
+    parts.append(f'{_sec(t["about"])}<div class="card teaser"><p>{t["teaser"]}</p><p><a href="about.html">{t["teaser_link"]}</a></p></div>')
+    if run:
         parts.append(_board(bases, week_delta(data["history"]), t))
         parts.append(_changes(changes, t))
     parts.append(_events(cfg, lang))
@@ -319,19 +427,50 @@ def render_index(cfg: Config, data: dict, today: dt.date, lang: str) -> str:
     return _page(cfg, run, lang, "index.html", title, today, "\n".join(parts))
 
 
+def _hero(title: str, lead: str, extra: str, side: str) -> str:
+    """Big name, its subtitle as cells, a lead paragraph, and a side box, over the mesh bust."""
+    big, _, sub = title.partition(" · ")
+    sub_html = f'{_cells(sub, "cells-t hsub")}<span class="sr"> · {escape(sub)}</span>' if sub else ""
+    return (f'<section class="hero"><div class="meshwrap">{MESH}</div>'
+            f'<div class="hl"><h1><span class="big">{escape(big)}</span>{sub_html}</h1><p class="lead">{lead}</p>{extra}</div>'
+            f'<div class="hr">{side}</div></section>')
+
+
+def _daybar(watch, today: dt.date, t: dict) -> str:
+    d, _, total = day_of(watch, today)
+    cells = "".join('<i class="on"></i>' if i < d else "<i></i>" for i in range(total))
+    return f'<div class="day"><b class="daytext">{_countdown_text(watch, today, t)}</b><div class="dcells" id="days" aria-hidden="true">{cells}</div></div>'
+
+
+def _updown(cs) -> str:
+    up = sum(c["kind"] == "appeared" for c in cs)
+    down = sum(c["kind"] in GONE for c in cs)
+    return f'<span class="up">+{up:,}</span> / <span class="down">-{down:,}</span>'
+
+
+def _term(bases, run, changes, t) -> str:
+    """`truenames status`: the latest run's numbers and the five bases with the most derivatives."""
+    def rows(pairs):
+        return "".join(f'<div><span class="k">{k}</span><span class="v">{v}</span></div>' for k, v in pairs)
+
+    by_total = sorted(((sum(b["counts"].values()), b["id"]) for b in bases), key=lambda x: -x[0])
+    last = [c for c in changes if c["ts"] == run["ts"]]
+    kv = (("bases", _n(len(bases))), ("derivatives", _n(sum(n for n, _ in by_total))), ("uploaders", _n(run["uploaders"])),
+          ("changes", _updown(last)), ("requests", f'{_n(run["requests"])} · {run["seconds"]}s'))
+    return (f'<div class="term"><div class="bar"><i></i><i></i><i></i><span>truenames status</span></div>'
+            f'<pre><span class="pr">$</span> truenames status --run {escape(run["ts"][:16])}Z</pre><div class="kv">{rows(kv)}</div>'
+            f'<pre class="dim"># {t["top5"]}</pre><div class="kv">{rows((escape(i), _n(n)) for n, i in by_total[:5])}</div>'
+            f'<pre><span class="pr">$</span> <span class="cur"></span></pre></div>')
+
+
 def _kpis(bases, run, changes, t) -> str:
     last = [c for c in changes if c["ts"] == run["ts"]]
     cutoff = _ts(run["ts"]) - dt.timedelta(days=7)
     week = [c for c in changes if _ts(c["ts"]) > cutoff]
 
-    def updown(cs):
-        up = sum(c["kind"] == "appeared" for c in cs)
-        down = sum(c["kind"] in GONE for c in cs)
-        return f'<span class="up">+{up:,}</span> / <span class="down">-{down:,}</span>'
-
     total = sum(sum(b["counts"].values()) for b in bases)
     dl = sum(sum(b["derivative_downloads"].values()) for b in bases)
-    values = (_n(len(bases)), _n(total), _n(dl), updown(last), updown(week), _n(run["uploaders"]))
+    values = (_n(len(bases)), _n(total), _n(dl), _updown(last), _updown(week), _n(run["uploaders"]))
     items = "".join(f'<div class="kpi"><b>{v}</b><span>{escape(k)}</span></div>' for k, v in zip(t["kpis"], values, strict=True))
     return (f'<div class="kpis">{items}</div>'
             f'<p class="fine">{t["kpi_note"].format(ts=escape(run["ts"]))}</p>')

@@ -12,7 +12,7 @@ from unittest import mock
 from truenames.config import parse_config
 from truenames.site import SITE, build
 
-from .fake import WATCH, config
+from .fake import EVENT, WATCH, config
 
 FIXTURE = Path(__file__).resolve().parent / "fixture" / "data"
 NOW = dt.datetime(2026, 12, 22, 9, tzinfo=dt.timezone.utc)
@@ -121,7 +121,7 @@ class SiteTest(unittest.TestCase):
         build(config("acme/Base-7B", "lab/Vision-2B"), FIXTURE, self.out, NOW)
         index = (self.out / "en" / "index.html").read_text()
         self.assertIn('<html lang="en">', index)
-        for text in ("Day 9 of 100", "Days left: 92", "Deleted or private", "Recent changes", "acme/Base-7B"):
+        for text in ("Day 9 of 100", "Days left: 92", "Deleted or private", "acme/Base-7B"):
             self.assertIn(text, index)
         self.assertIn("Days left: '+left", index)  # in-page countdown speaks English too
         self.assertNotIn("剩余", index)
@@ -205,3 +205,39 @@ class SiteTest(unittest.TestCase):
             self.assertIn(day, html, page)
             for link in ("about.html", "feed.xml", "llms.txt", "data/bases.json", "CONTRIBUTING.md"):
                 self.assertIn(link, html, f"{link} in {page}")
+
+    def test_home_explains_the_name_in_both_languages(self):
+        build(config("acme/Base-7B", "lab/Vision-2B"), FIXTURE, self.out, NOW)
+        for page, heading, words in (("index.html", "名字与背景", ("弗诺·文奇", "1981", "密码朋克", "加密战争", "TRACE")),
+                                     ("en/index.html", "Name and background", ("Vernor Vinge", "1981", "cypherpunks", "crypto wars", "TRACE"))):
+            html = (self.out / page).read_text()
+            self.assertIn(heading, headings(html), page)
+            teaser = html[html.index('class="card teaser"'):]
+            teaser = teaser[:teaser.index("</div>")]
+            for word in words:
+                self.assertIn(word, teaser, page)
+            self.assertIn('<a href="about.html">', teaser, page)
+
+    def test_english_calls_changes_trends(self):
+        build(config("acme/Base-7B", "lab/Vision-2B"), FIXTURE, self.out, NOW)
+        en, zh = (self.out / "en" / "index.html").read_text(), (self.out / "index.html").read_text()
+        self.assertIn('<a href="index.html#changes">Trends</a>', en)
+        self.assertIn("Trends", headings(en))
+        self.assertNotIn("Recent changes", en)
+        self.assertIn('<a href="index.html#changes">变化</a>', zh)
+        self.assertIn("最近变化", headings(zh))
+
+    def test_hero_shows_title_and_latest_run(self):
+        watch = {**WATCH["watch"], "title": "True Names · 开源模型 100 天观察"}
+        models = [{"id": m, "origin": "CN"} for m in ("acme/Base-7B", "lab/Vision-2B")]
+        build(parse_config({"watch": watch, "model": models}, EVENT), FIXTURE, self.out, NOW)
+        html = (self.out / "index.html").read_text()
+        self.assertEqual(headings(html)[0], "True Names · 开源模型 100 天观察")
+        term = html[html.index('class="term"'):]
+        term = term[:term.index("</section>")]
+        # fixture: 2 bases, 4 + 1 derivatives, 4 uploaders, last run adds 1 and loses 1
+        for k, v in (("bases", "2"), ("derivatives", "5"), ("uploaders", "4")):
+            self.assertIn(f'<span class="k">{k}</span><span class="v">{v}</span>', term)
+        self.assertIn('<span class="up">+1</span> / <span class="down">-1</span>', term)
+        self.assertLess(term.index("acme/Base-7B"), term.index("lab/Vision-2B"))
+        self.assertEqual(html.count('<i class="on"></i>'), 9)  # day 9 of 100
