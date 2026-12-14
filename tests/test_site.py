@@ -241,3 +241,18 @@ class SiteTest(unittest.TestCase):
         self.assertIn('<span class="up">+1</span> / <span class="down">-1</span>', term)
         self.assertLess(term.index("acme/Base-7B"), term.index("lab/Vision-2B"))
         self.assertEqual(html.count('<i class="on"></i>'), 9)  # day 9 of 100
+
+    def test_about_timeline_only_lists_years_from_the_prose(self):
+        build(config("acme/Base-7B"), FIXTURE, self.out, NOW)
+        content = Path(__file__).resolve().parent.parent / "content"
+        for page, src, first in (("about.html", "about.html", "《真名实姓》"), ("en/about.html", "about.en.html", "True Names · Vernor Vinge")):
+            html = (self.out / page).read_text()
+            hero = html[html.index('<section class="hero">'):html.index("</section>")]
+            self.assertIn('<a href="index.html">', hero, page)
+            years = re.findall(r'<span class="k">(\w+)</span>', hero)
+            self.assertEqual(years[-1], "now")
+            self.assertGreater(len(years), 5)
+            prose = (content / src).read_text()
+            for year in years[:-1]:
+                self.assertIn(year, prose, f"{year} on {page}")
+            self.assertIn(first, hero)
