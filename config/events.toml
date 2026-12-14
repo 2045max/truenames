@@ -7,6 +7,8 @@
 date = 2026-12-14
 title = "观察开始"
 summary = "开始每 8 小时记录一次观察名单里的基座模型和它们的直接衍生仓库。"
+title_en = "Observation begins"
+summary_en = "Begins recording, every 8 hours, the base models on the watchlist and their direct derivative repos."
 status = "confirmed"
 sources = ["https://github.com/true-names-space/truenames", "https://truenames.space/"]
 
@@ -14,6 +16,8 @@ sources = ["https://github.com/true-names-space/truenames", "https://truenames.s
 date = 2026-11-09
 title = "开源 AI 渗透测试框架 ARTEX 被攻击者使用"
 summary = "Help Net Security 报道，2026 年 7 月在 GitHub 发布的开源 AI 渗透测试框架 ARTEX 已被攻击者使用。CrowdStrike、Microsoft 和 Google 的威胁情报团队记录了从凭据窃取到国家背景间谍活动的多起案例。"
+title_en = "Open-source AI pentesting framework ARTEX used by attackers"
+summary_en = "Help Net Security reports that ARTEX, an open-source AI penetration testing framework released on GitHub in July 2026, is being used by attackers. Threat intelligence teams at CrowdStrike, Microsoft and Google have documented multiple cases, from credential theft to state-backed espionage."
 status = "reported"
 sources = ["https://www.helpnetsecurity.com/2026/11/09/artex-goes-from-pentesting-tool-to-attacker-staple-in-three-months/"]
 
@@ -21,6 +25,8 @@ sources = ["https://www.helpnetsecurity.com/2026/11/09/artex-goes-from-pentestin
 date = 2026-11-30
 title = "Dario Amodei 发表《We Must Pace the Frontier, Part 2》"
 summary = "Anthropic CEO Dario Amodei 发表文章，提出内部风险评估、强制测试和审计、嵌入式评估员、放缓递归自我改进的等待期、按安全情况安排发布节奏五项措施。12 月 7 日他在 X 上表示，Anthropic 将支持以这五项措施为基础的有约束力的 AI 安全立法。"
+title_en = "Dario Amodei publishes \"We Must Pace the Frontier, Part 2\""
+summary_en = "Anthropic CEO Dario Amodei published an essay proposing five measures: internal risk assessments, mandatory testing and audits, embedded evaluators, waiting periods to slow recursive self-improvement, and release pacing based on safety. On December 7 he said on X that Anthropic would support binding AI safety legislation built on these five measures."
 status = "reported"
 sources = ["https://dealroom.co/news/179412-anthropic-will-back-binding-ai-safety-rules-and-its-leaked-federal-bill-/"]
 
@@ -28,6 +34,8 @@ sources = ["https://dealroom.co/news/179412-anthropic-will-back-binding-ai-safet
 date = 2026-12-08
 title = "Microsoft 提出五方面 AI 安全立法建议"
 summary = "Microsoft 总裁 Brad Smith 发布政策文件，呼吁美国国会在 2027 年上半年通过两党 AI 安全立法，建议涵盖五个方面。其中一项要求云服务商核验申请前沿规模算力或高风险模型能力的客户。"
+title_en = "Microsoft proposes five areas for AI safety legislation"
+summary_en = "Microsoft President Brad Smith released a policy paper calling on the US Congress to pass bipartisan AI safety legislation in the first half of 2027, covering five areas. One would require cloud providers to verify customers who request frontier-scale compute or high-risk model capabilities."
 status = "reported"
 sources = ["https://www.cxodigitalpulse.com/microsoft-calls-for-mandatory-frontier-ai-testing-and-cloud-customer-checks/"]
 
@@ -35,6 +43,8 @@ sources = ["https://www.cxodigitalpulse.com/microsoft-calls-for-mandatory-fronti
 date = 2026-12-09
 title = "美国众议员提出 TRACE Act，要求平台登记受管辖 AI 模型的上传和下载者"
 summary = "众议员 Josh Gottheimer 和 John Moolenaar 提出 TRACE Act（H.R. 11301），要求 Hugging Face、GitHub 等平台在用户上传或下载受管辖的 AI 模型、智能体和工具前收集并保存其登记信息，具体规则由美国商务部制定。法案已提交众议院能源和商业委员会。"
+title_en = "US representatives introduce the TRACE Act, requiring platforms to register uploaders and downloaders of covered AI models"
+summary_en = "Representatives Josh Gottheimer and John Moolenaar introduced the TRACE Act (H.R. 11301), which would require platforms such as Hugging Face and GitHub to collect and keep registration information from users before they upload or download covered AI models, agents and tools, with detailed rules to be set by the US Department of Commerce. The bill has been referred to the House Energy and Commerce Committee."
 status = "confirmed"
 sources = [
   "https://www.congress.gov/119/bills/hr11301/BILLS-119hr11301ih.htm",
