@@ -342,6 +342,8 @@ Sultang116/Qwen3-14B-GPTQ-W8A16-PTQ-LSS	quantized	false	2026-12-08T14:59:58.000Z
 Sultang116/Qwen3-14B-RTN-W4A16-PTQ-LSS	quantized	false	2026-12-08T14:46:50.000Z
 Sultang116/Qwen3-14B-RTN-W8A16-PTQ-LSS	quantized	false	2026-12-08T13:42:33.000Z
 Sunbird/Sunflower-14B	finetune	true	2026-05-23T10:18:35.000Z
+SungJoo/Qwen3-14b-CRADLE-consensus	finetune	false	2025-10-03T01:12:18.000Z
+SungJoo/Qwen3-14b-CRADLE-unanimous	finetune	false	2025-10-03T01:09:30.000Z
 SunsBp/sera-14b-patched	finetune	false	2026-03-26T04:00:21.000Z
 SurgeFF/Aria	finetune	true	2026-07-19T01:36:16.000Z
 Surpem/Supertron1-14B	quantized	false	2026-04-17T16:41:28.000Z

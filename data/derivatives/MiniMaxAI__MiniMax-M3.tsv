@@ -67,8 +67,6 @@ spectator2026/MiniMax-M3-AWQ-int4	quantized	false	2026-06-14T03:50:23.000Z
 spinochenza/Minimax-M3-abliterated-clean	finetune	false	2026-07-11T19:13:50.000Z
 the-fall-of-man/MiniMax-M3-uncensored	finetune	false	2026-07-25T09:16:44.000Z
 thetom-ai/MiniMax-M3-ConfigI-MLX	quantized	false	2026-06-14T09:11:14.000Z
-unigilby/MiniMax-M3-MLX-MXFP4-imatrix	quantized	false	2026-07-06T05:52:55.000Z
-unigilby/MiniMax-M3-oQ4	quantized	false	2026-06-15T08:14:57.000Z
 unsloth/MiniMax-M3	finetune	false	2026-06-12T05:44:47.000Z
 unsloth/MiniMax-M3-GGUF	quantized	false	2026-06-12T05:56:13.000Z
 vultr/MiniMax-M3-GGUF	quantized	false	2026-10-14T11:52:01.000Z

@@ -875,6 +875,8 @@ WeiYu2025/Llama2-7b-finetuned	finetune	false	2025-12-24T03:38:26.000Z
 WillHeld/DiVA-llama-3.2-1b	finetune	false	2024-10-30T03:31:44.000Z
 XavierThibaudon/anomaly-analyzer	adapter	false	2026-02-12T22:12:33.000Z
 XformAI-india/Llama-3.2-1B-xrt	finetune	false	2026-11-30T14:07:25.000Z
+Xylolabs/Llama-3.2-1B-Instruct-DX-M1	quantized	false	2026-12-14T21:34:42.000Z
+Xylolabs/Llama-3.2-1B-Instruct-QC	quantized	false	2026-12-14T15:10:18.000Z
 XythicK/Hebrew-GPT	finetune	false	2026-02-23T07:12:04.000Z
 XythicK/Italia-GPT	finetune	false	2026-02-24T14:05:49.000Z
 Yamini-S/EIA	finetune	true	2025-03-26T08:26:35.000Z
@@ -2671,7 +2673,6 @@ schaye/llama-3.2-1b-instruct-mlx-finetuned-bedtimestory5	quantized	false	2024-10
 schaye/llama-3.2-1b-instruct-mlx-quantized	quantized	false	2024-10-07T07:56:54.000Z
 seanyx/llama3.2-finetuned-1	finetune	false	2026-04-16T05:58:12.000Z
 second-state/Llama-3.2-1B-Instruct-GGUF	quantized	false	2024-09-25T21:47:39.000Z
-seintartop/sn56q-llama1b-sft	finetune	false	2026-11-20T16:01:38.000Z
 selink/Llama-32-1B-Instruct-ft-citation-ensemble	finetune	false	2025-01-15T23:27:31.000Z
 selink/Llama-32-1B-Instruct-ft-citation-ensemble-label	finetune	false	2025-01-15T23:27:31.000Z
 selink/Llama-32-1B-Instruct-ft-citation-ensemble-label-sx	finetune	false	2025-01-16T17:20:04.000Z

@@ -36,6 +36,7 @@ Aysunner/gemma-4-31b-it-fp8	quantized	false	2026-04-09T11:41:29.000Z
 BCCard/MoAI-gemma-4-31B-it-mxfp4	quantized	false	2026-07-11T08:41:15.000Z
 BCCard/gemma-4-31B-it-FP8-Dynamic	quantized	false	2026-04-10T01:51:56.000Z
 Bahushruth/gemma-4-31B-it-abliterated	finetune	false	2026-07-29T19:31:51.000Z
+Beer-Gut-Boomer/Gemma-4-31B-it-Pascal-sm61-GGUF	quantized	false	2026-12-14T20:02:11.000Z
 Beinsezii/gemma-4-31B-it-GGUF-5.05BPW	quantized	false	2026-04-04T12:54:34.000Z
 Beinsezii/gemma-4-31B-it-GGUF-5.05BPW-static	quantized	false	2026-04-11T07:13:22.000Z
 BenjaminBruenau/gemma-4-31b-rt-swe-lora	adapter	false	2026-12-14T06:35:38.000Z
@@ -179,6 +180,7 @@ EvilScript/taboo-smile-gemma-4-31B-it	adapter	false	2026-04-12T15:36:19.000Z
 EvilScript/taboo-snow-gemma-4-31B-it	adapter	false	2026-04-12T13:49:59.000Z
 EvilScript/taboo-song-gemma-4-31B-it	adapter	false	2026-04-12T13:44:31.000Z
 EvilScript/taboo-wave-gemma-4-31B-it	adapter	false	2026-04-12T13:37:57.000Z
+Evillain/gemma-4-31B-it-H1b	quantized	false	2026-12-15T08:13:32.000Z
 Ex0bit/Gemma4-PRISM-PRO-DQ	finetune	true	2026-04-05T20:06:17.000Z
 Faaizun/gemma-4-31B-it-GGUF	quantized	false	2026-08-04T14:31:26.000Z
 FakeRockert543/gemma-4-31b-it-MLX-4bit	quantized	false	2026-04-03T14:06:41.000Z
@@ -216,6 +218,8 @@ Intel/gemma-4-31B-it-int4-AutoRound-V2	quantized	false	2026-07-15T03:30:02.000Z
 Intel/gemma-4-31B-it-q4km-AutoRound-preview	quantized	false	2026-06-10T13:28:22.000Z
 Invincible23/955_Yolo_-_Object_Detection_with_Bounding_Boxes_20250122-022907_aixblock	finetune	false	2026-04-19T14:13:51.000Z
 Ishowbackup/gemma-4-31B-it-uncensored	finetune	false	2026-08-18T15:33:47.000Z
+IteraCompute/gemma-4-31B-it-MXFP4	quantized	false	2026-12-15T10:01:48.000Z
+IteraCompute/gemma-4-31B-it-NVFP4	quantized	false	2026-12-15T09:47:10.000Z
 JBrussee/gemma-4-31B-caveman	finetune	false	2026-05-17T19:08:32.000Z
 JBrussee/gemma-4-31B-caveman-lora	adapter	false	2026-05-17T19:06:44.000Z
 JDONE-Research/AIOne-Agent-52B-A36B-it	finetune	false	2026-05-11T00:08:12.000Z
@@ -613,6 +617,7 @@ bde31/weight-noise-writers	quantized	false	2026-11-17T06:53:19.000Z
 bearzi/gemma-4-31B-it-JANG_1L	finetune	false	2026-04-17T06:41:11.000Z
 beaupi/Gemma-4-31B-Cognitive-Unshackled-oQ4	quantized	false	2026-04-05T00:00:10.000Z
 beaupi/Gemma-4-31B-Cognitive-Unshackled-oQ5	quantized	false	2026-04-05T00:01:28.000Z
+bespokelabs/nimble-gemma-v4.05	finetune	false	2026-12-14T18:40:59.000Z
 bgg1996/Melinoe-Gemma4-31B-VL	finetune	false	2026-05-30T12:34:41.000Z
 bigfat/gemma-4-big	finetune	false	2026-12-01T06:21:36.000Z
 brettapps789/Fair-Dinkum-Publishing	finetune	false	2026-04-12T11:16:16.000Z
@@ -1217,6 +1222,7 @@ seraphimserapis/gemma-4-31B-it-NVFP4	quantized	false	2026-05-06T07:53:00.000Z
 sh0ck0r/Artemis-31B-v1.1-heretic	finetune	false	2026-08-29T03:41:51.000Z
 shainmeena/google_gemma-4-31B-it-GGUF	quantized	false	2026-07-10T20:00:30.000Z
 shawon/gemma-4-31B-it-mlx-8Bit	quantized	false	2026-05-11T09:16:57.000Z
+shreku/policyforge-gemma4-31b-v94-r32	adapter	false	2026-12-14T07:50:14.000Z
 shreshthsaini/brightrate-study-gemma4-31b-sdr	adapter	false	2026-08-24T08:20:46.000Z
 simondaniel/gemma4-31b-decision	finetune	true	2026-11-25T15:43:26.000Z
 simondaniel/gemma4-31b-it-decide	finetune	true	2026-11-25T15:50:12.000Z
@@ -1225,6 +1231,7 @@ sinhala-nlp/gemma-4-31B-it-TamSiPara-Ta2Si-en	adapter	false	2026-07-25T00:06:48.
 sinhala-nlp/gemma-4-31B-it-TamSiPara-Ta2Si-si	adapter	false	2026-07-25T07:30:58.000Z
 skilledu/gemma-4-31B-it-heretic	finetune	false	2026-06-01T11:47:25.000Z
 slashreboot/athena-class-model-a	finetune	false	2026-09-14T01:22:42.000Z
+slashreboot/gemma-4-31B-it-ariadne	finetune	false	2026-12-12T03:12:13.000Z
 slashreboot/saelis-31b	finetune	false	2026-08-13T15:31:26.000Z
 sonten/gemma-4-31b-novel-lora	finetune	false	2026-10-13T09:31:21.000Z
 sophosympatheia/Glistening-Gem-31B-v2.1	merge	false	2026-08-16T05:02:45.000Z

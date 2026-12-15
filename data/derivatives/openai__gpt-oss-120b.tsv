@@ -497,6 +497,7 @@ models123/gpt-oss-120b-unsloth-bnb-4bit	quantized	false	2026-03-10T17:02:35.000Z
 mradermacher/gpt-oss-120b-GGUF	finetune	false	2025-08-08T11:57:54.000Z
 mradermacher/gpt-oss-120b-i1-GGUF	quantized	false	2025-08-08T13:47:47.000Z
 mrutkows/gpt-oss-120b-GGUF	quantized	false	2026-08-24T16:15:52.000Z
+nbKPS/gpt-oss-120b-Loomed-GGUF	finetune	false	2026-12-15T02:48:52.000Z
 neronain/gpt-oss-120b-th-sec	quantized	false	2026-12-10T15:37:53.000Z
 nguyenthilaitrieulong/GPTOSS-120B-Uncensored-HauhauCS-Aggressive	quantized	false	2026-06-21T20:04:06.000Z
 nguyenthilaitrieulong/Openai_gpt-oss-120b-NEO-Imatrix-GGUF	quantized	false	2026-08-06T18:42:07.000Z

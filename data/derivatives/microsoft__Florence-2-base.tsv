@@ -19,6 +19,7 @@ kzawistowsk/TinyClick	finetune	false	2025-05-27T11:44:20.000Z
 lamkser/OmniParserv2.0	finetune	false	2025-10-24T08:10:26.000Z
 maxiw/Florence-2-ScreenQA-base	finetune	false	2024-08-11T11:15:59.000Z
 minhvn4/florence2-icon	finetune	false	2026-03-02T05:54:48.000Z
+mistyeye2088/PinPoint-175M	quantized	false	2026-12-12T11:40:14.000Z
 mlboydaisuke/Florence-2-base-CoreML	quantized	false	2026-08-03T01:30:21.000Z
 mlboydaisuke/Florence-2-base-ExecuTorch	quantized	false	2026-08-24T07:15:11.000Z
 mmrech/florence2-pitvqa-finetuned	adapter	false	2026-01-11T08:27:51.000Z

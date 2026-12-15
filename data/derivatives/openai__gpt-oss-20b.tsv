@@ -899,11 +899,13 @@ flintglass/GPT-OSS-20B-PrismDiff	finetune	false	2026-12-13T08:54:34.000Z
 flintglass/GPT-OSS-20B-PrismExtract	finetune	false	2026-12-05T03:33:34.000Z
 flintglass/GPT-OSS-20B-PrismGuard	finetune	false	2026-12-02T16:29:42.000Z
 flintglass/GPT-OSS-20B-PrismJQ	finetune	false	2026-12-14T07:05:37.000Z
+flintglass/GPT-OSS-20B-PrismPandas	finetune	false	2026-12-14T22:29:46.000Z
 flintglass/GPT-OSS-20B-PrismPatch	finetune	false	2026-12-13T21:30:07.000Z
 flintglass/GPT-OSS-20B-PrismRegex	finetune	false	2026-12-14T09:29:16.000Z
 flintglass/GPT-OSS-20B-PrismSQL	finetune	false	2026-12-01T20:46:08.000Z
 flintglass/GPT-OSS-20B-PrismSQL-DuckDB	finetune	false	2026-12-14T13:47:30.000Z
 flintglass/GPT-OSS-20B-PrismSQL-v2	finetune	false	2026-12-06T12:18:51.000Z
+flintglass/GPT-OSS-20B-PrismShell	finetune	false	2026-12-14T19:13:48.000Z
 flintglass/GPT-OSS-20B-PrismTest	finetune	false	2026-12-14T00:10:11.000Z
 flintglass/GPT-OSS-20B-PrismVerify-Clean	finetune	false	2026-12-12T18:36:43.000Z
 frankmorales2020/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-09-06T01:03:23.000Z
@@ -1363,6 +1365,7 @@ swampfire/gpt-oss-20b-rag-reasoner-merged	finetune	false	2025-10-29T09:13:36.000
 swaspsp/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-08-29T02:53:51.000Z
 syndbg/gpt-oss-20b-mlx-8Bit	quantized	false	2025-08-27T09:56:46.000Z
 t-b-c/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-09-09T07:42:15.000Z
+talaviyabhavik/halo-gpt-oss-20b-distilled-public	adapter	false	2026-12-15T05:01:29.000Z
 taobao-mnn/gpt-oss-20b-MNN	quantized	false	2025-08-07T13:10:04.000Z
 tatsuyaaaaaaa/gpt-oss-20b-gguf	quantized	false	2025-08-07T04:14:07.000Z
 tbmod/gpt-oss-20b-BF16	finetune	false	2025-11-17T14:33:54.000Z

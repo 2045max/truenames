@@ -332,6 +332,7 @@ freeideas/merv-phi4mini	quantized	false	2026-06-22T11:01:18.000Z
 gaianet/Phi-4-mini-instruct-GGUF	quantized	false	2025-02-28T15:24:20.000Z
 ginesew43/Phi-4-mini-instruct-Q4_K_M-GGUF	quantized	false	2026-11-08T17:45:53.000Z
 ginesew43/Phi-4-mini-instruct-Q8_0-GGUF	quantized	false	2026-11-08T18:06:04.000Z
+goldnode/Phi-4-mini-instruct-DraftTable-GGUF	quantized	false	2026-12-13T00:55:18.000Z
 gradientdegen/task-14-Qwen-Qwen2.5-3B-Instruct	adapter	false	2025-08-12T22:32:22.000Z
 grayarea/Phi-4-mini-instruct-heretic-v1.2	finetune	false	2026-03-09T12:06:38.000Z
 grounded-ai/phi4-mini-judge	adapter	false	2025-06-07T23:31:11.000Z

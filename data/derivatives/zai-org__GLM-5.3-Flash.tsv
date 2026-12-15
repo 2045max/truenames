@@ -40,7 +40,10 @@ GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF	quantized	false	2026-09-15T04:33:
 GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX	finetune	false	2026-09-15T02:50:53.000Z
 GCSA-AiLab/GLM-5.3-Flash-Uncensored	finetune	false	2026-09-22T01:08:03.000Z
 GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX	finetune	false	2026-09-22T01:08:56.000Z
+GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit	quantized	false	2026-12-15T05:07:46.000Z
+GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit	quantized	false	2026-12-15T05:07:46.000Z
 GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF	quantized	false	2026-09-22T01:08:55.000Z
+GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX	quantized	false	2026-12-15T05:07:57.000Z
 GRRNMAKE/GLM5.3Flash_symb	quantized	false	2026-11-06T21:18:33.000Z
 Green-eyedDevil/Monika-320B	finetune	false	2026-11-07T20:48:55.000Z
 HCHs/RivetCoder-9B-A4B	merge	false	2026-08-27T13:12:54.000Z
@@ -59,6 +62,7 @@ JANGQ-AI/GLM-5.3-Flash-JANGHT2.4	quantized	false	2026-09-26T12:04:04.000Z
 JANGQ-AI/GLM-5.3-Flash-W4A16	quantized	false	2026-08-30T11:40:16.000Z
 JaredforReal/GLM-5.3-Flash-4L	quantized	false	2026-09-17T15:37:54.000Z
 Jerome0207/huihui-glm-5.3-flash-abliterated-q4-k-xl	quantized	false	2026-10-01T06:48:43.000Z
+Jugan1996/GLM-5.3-Flash-WarpBit-T1.5	quantized	false	2026-12-15T02:37:47.000Z
 Jundot/GLM-5.3-Flash-oQ2.5e-mtp	quantized	false	2026-10-11T12:49:37.000Z
 Jundot/GLM-5.3-Flash-oQ2e-mtp	quantized	false	2026-10-11T15:22:17.000Z
 Jundot/GLM-5.3-Flash-oQ2h-mtp	quantized	false	2026-11-18T05:07:41.000Z
@@ -99,6 +103,7 @@ PatronusAI/GLM-5.3-Flash-gitarch-forkdm-shift-toward-honest	finetune	false	2026-
 PatronusAI/GLM-5.3-Flash-gitarch-forkdm-shift-toward-honest-half	quantized	false	2026-11-15T17:33:14.000Z
 PenAgent/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-10-18T18:26:35.000Z
 Petyx123/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-10-12T02:44:48.000Z
+PrasanthKK/GLM-5.3-Flash-Aggressive-Pruned-GGUF	quantized	false	2026-12-15T10:23:17.000Z
 RTorney/GLM-5.3-Flash-Kurhah-GGUF	quantized	false	2026-12-03T14:59:53.000Z
 RedHatAI/GLM-5.3-Flash-MXFP4xFP8	quantized	false	2026-11-24T15:55:33.000Z
 RedHatAI/GLM-5.3-Flash-NVFP4	quantized	false	2026-08-27T02:13:22.000Z
@@ -201,6 +206,7 @@ dabsLabs/GLM-5.3-Flash-NVFP4	quantized	false	2026-08-27T03:53:16.000Z
 dank02/GLM-5.3-Flash-EXL3-2.66bpw-DankAI	quantized	false	2026-12-10T02:51:04.000Z
 ddalcu/GLM-5.3-Flash-MLX-Serve-iQ-MLX-5.1bpw	quantized	false	2026-10-12T17:18:48.000Z
 ddh0/GLM-5.3-Flash-GGUF	quantized	false	2026-08-27T12:04:18.000Z
+dealignai/GLM-5.3-Flash-ABLITERATED-NVFP4	quantized	false	2026-08-26T19:53:33.000Z
 dealignai/GLM-5.3-Flash-UNCENSORED-FP8	quantized	false	2026-08-26T21:09:20.000Z
 dealignai/GLM-5.3-Flash-UNCENSORED-NVFP4	quantized	false	2026-08-26T19:37:20.000Z
 defnoteatin/PseudoBrain-GLM-5.3-Flash-Chronos-v7.5	quantized	false	2026-10-31T22:51:05.000Z
@@ -340,6 +346,7 @@ sayyidfareed/GLM-5.3-Flash-Spark-Q2XL-MTP	quantized	false	2026-08-28T01:29:05.00
 scouzi1966/GLM-5.3-Flash-AFM-MLX-4bit	quantized	false	2026-09-05T03:00:32.000Z
 shashanth-27xA9/GLM-5.3-8GB-SuperExpert	quantized	false	2026-10-17T05:03:46.000Z
 shashanth-27xA9/GLM-5.3-SuperExpert-v2-9.2GB	quantized	false	2026-10-16T16:36:40.000Z
+silkcompute/GLM-5.3-Flash-Uncensored	finetune	false	2026-12-14T21:23:36.000Z
 spectator2026/GLM-5.3-Flash-W5-HQQ-g32	quantized	false	2026-10-05T17:00:00.000Z
 spele1100/GLM-5.3-Flash-AWQ-INT4	quantized	false	2026-08-31T14:28:49.000Z
 staccs/GLM-5.3-Flash-Qwencoin	quantized	false	2026-12-01T20:19:32.000Z
