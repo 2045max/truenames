@@ -1343,7 +1343,6 @@ JiaxinGe/llama-3.1-8b-autopresent_detailed_instruction_with_images	finetune	fals
 JiaxinGe/llama-3.1-8b-autopresent_high_level	finetune	false	2024-11-07T06:50:38.000Z
 Jimmyshu/llama3-8b-medical	finetune	false	2025-06-16T07:06:41.000Z
 Jinhe/ReflectRL-Llama-3.1-8B-Instruct-GRPO	finetune	false	2026-07-04T08:16:34.000Z
-JobSched/test-ntj-v2-adapter	finetune	false	2026-12-15T09:30:07.000Z
 JonOlds64/accor	finetune	false	2024-11-12T23:03:46.000Z
 JonOlds64/bouygues_2	finetune	false	2024-11-04T12:40:52.000Z
 JonOlds64/tagging	finetune	false	2024-12-10T07:12:35.000Z
@@ -2777,6 +2776,7 @@ ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e5	adapter	false	20
 ahmedheakl/drllm-llama-8b-focalloss-50ep-16gradacc-1e3-pixart-2meanwindow	finetune	false	2025-09-14T16:41:25.000Z
 ahmedheakl/drllm-llama-8b-focalloss-50ep-16gradacc-1e3-pixart-8meanwindow	finetune	false	2025-09-21T22:45:08.000Z
 ahnpersie/llama3.1-8b-lora-coco-deceptive-clip	adapter	false	2025-06-02T02:58:14.000Z
+ai-defense/llama-3.1-8b-instruct-defender-lora	adapter	false	2026-12-15T19:38:26.000Z
 ai-eldorado/Brazilian_CLT_lora	finetune	false	2025-05-02T17:38:26.000Z
 ai-eldorado/LlamaEld-3.1-8B-Instruct	finetune	false	2026-06-03T19:21:26.000Z
 ai4bharat/hercule-bn	finetune	false	2024-09-18T09:14:03.000Z
@@ -6325,7 +6325,8 @@ sgerhart/Meta-Llama-3.1-8B-Instruct-Q4_K_M-GGUF	quantized	false	2024-08-02T21:18
 sh2orc/Llama-3.1-Korean-8B-Instruct	finetune	false	2024-07-26T11:26:57.000Z
 shadrack20s/mechanical-engineering-llama-3.1-8b-v2	finetune	false	2025-12-27T06:41:05.000Z
 shadyy/RDMM	adapter	false	2024-10-06T09:10:01.000Z
-shafire/talktoai	finetune	false	2024-09-09T13:19:34.000Z
+shafire/QuantumAI	adapter	false	2024-09-12T17:51:56.000Z
+shafire/talktoai	quantized	false	2024-09-09T13:19:34.000Z
 shafire/talktoaiZERO	quantized	false	2024-09-09T16:48:13.000Z
 shahafvl/llama-3_1-8b-instruct-fake-news	adapter	false	2024-08-21T15:15:05.000Z
 shahidrai/llama_3.1_8b	adapter	false	2024-11-06T12:55:11.000Z

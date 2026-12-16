@@ -18,6 +18,7 @@ YanissAmz/MiMo-V2.6-Flash-RL-GGUF	quantized	false	2026-09-23T07:22:13.000Z
 Yanun/MiMo-V2.6-Flash-RL-MXFP4	quantized	false	2026-09-22T05:34:53.000Z
 ajensenwaud/MiMo-V2.6-Flash-RL-exl3-3.0bpw	quantized	false	2026-10-10T05:43:29.000Z
 benthecarman/MiMo-V2.6-Flash-RL-exl3	quantized	false	2026-09-22T14:49:22.000Z
+capyctl/MiMo-V2.6-Flash-RL-MXFP4	quantized	false	2026-12-16T02:02:46.000Z
 com-kotobalabs/MiMo-V2.6-Flash-Uncensored-NVFP4	finetune	true	2026-09-22T09:19:41.000Z
 dealignai/MiMo-V2.6-Flash-RL-ABLITERATED	finetune	false	2026-09-22T13:49:52.000Z
 dealignai/MiMo-V2.6-Flash-RL-UNCENSORED	quantized	false	2026-09-22T13:49:52.000Z

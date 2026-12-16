@@ -371,6 +371,7 @@ SassyDiffusion/gemma-4-26B-A4B-it-heretic-ara	finetune	false	2026-04-04T01:59:06
 SassyDiffusion/gemma-4-26B-A4B-it-heretic-ara-GGUF	quantized	false	2026-04-04T10:53:33.000Z
 Scientist42/gemma-4-26B-A4B-it-mtp-dpace-Q4_0-GGUF	quantized	false	2026-11-29T17:24:27.000Z
 SergiioB/gemma-4-26B-A4B-it-HF-INT4-G16-GPTQ	quantized	false	2026-12-01T16:46:00.000Z
+ServiceNow-AI/Apriel-Agent-26B-A4B-Preview	finetune	false	2026-11-16T18:59:32.000Z
 SevenOfNine/Gemma-4-26B-A4B-It-Abliterated	finetune	false	2026-06-10T12:16:48.000Z
 SevenOfNine/Gemma-4-26B-A4B-It-Abliterated-GGUF	quantized	false	2026-06-10T10:37:05.000Z
 Shahin43/gemma4-26b-a4b-pi-warehouse-rl-v3	finetune	false	2026-12-12T06:05:11.000Z
@@ -463,6 +464,8 @@ alejandrosanz-stratio/gemma-4-26B-A4B-it-AWQ-4bit	quantized	false	2026-05-26T07:
 alesinkol/Huihui4-8B-A4B	finetune	false	2026-05-02T23:14:59.000Z
 alexokita/gemma4-style-lora-step3000	adapter	false	2026-07-17T07:51:58.000Z
 alexokita/gemma4-style-step3000-GGUF	quantized	false	2026-07-17T07:51:58.000Z
+alphawolfdev/gemma-4-26B-A4B-it-qat-q4_0-uncensored-heretic-v2-GGUF	quantized	false	2026-12-03T05:10:41.000Z
+alphawolfdev/gemma-4-26B-A4B-it-qat-q4_0-unquantized-uncensored-heretic-v2	finetune	false	2026-11-26T21:02:23.000Z
 altomek/Gemma-4-26B-A4B-it-XXL-GGUF	quantized	false	2026-04-13T08:17:09.000Z
 alvarmiguelmart/lowbell-studio-gemma4-26b-v1	adapter	false	2026-12-09T17:45:16.000Z
 amazon/strands-decider-26B-A4B-gemma4-v1-2610	adapter	false	2026-10-09T22:54:56.000Z
@@ -479,6 +482,8 @@ ankounabe114/gemma-4-26b-a4b-lean4-lora	adapter	false	2026-12-08T10:07:21.000Z
 aquaduck/gemma-4-26B-A4B-it-GGUF	quantized	false	2026-08-21T06:04:13.000Z
 aresrolls/gemma-4-nutrition-tuned	quantized	false	2026-04-20T20:15:16.000Z
 arpanpathak/tigress_cub	finetune	false	2026-12-12T03:19:17.000Z
+arpanpathak/tigress_cub-BF16	finetune	false	2026-12-16T04:15:33.000Z
+arpanpathak/tigress_cub-FP8	finetune	false	2026-12-16T04:27:49.000Z
 arthurcollet/gemma-4-26B-A4B-it-mlx-mxfp8	quantized	false	2026-04-02T18:03:53.000Z
 arunprasath/gemma4-cpu-moe-gguf	quantized	false	2026-06-30T06:04:33.000Z
 ashish-soni08/gemma-4-26b-a4b-scriptdiff-lora	adapter	false	2026-12-05T20:16:24.000Z
@@ -671,7 +676,7 @@ gxenos/gemma4-26b-byte258-v3-rl	finetune	false	2026-12-12T14:29:13.000Z
 gxenos/gemma4-26b-byte258-v3-sft	finetune	false	2026-12-12T14:04:33.000Z
 hackhalogemmabio/bio-halo-gemma-4-26b-a4b	finetune	false	2026-12-08T13:33:42.000Z
 haihengh/gemma-4-26B-A4B-it-finch-4bit-vision	finetune	false	2026-11-17T18:56:54.000Z
-hamono/Hamono-Gyuto-21B-A4B-104-9-GGUF	quantized	false	2026-12-14T19:33:11.000Z
+hamono/Hamono-Gyuto-21B-A4B-104-9-GGUF	quantized	true	2026-12-14T19:33:11.000Z
 hamza-devcore/cristol-checkpoint	adapter	false	2026-07-17T13:44:22.000Z
 hariharasudhan/en-indic-translate-26b	finetune	false	2026-09-11T08:11:00.000Z
 haster/Gemma-4-26BA3B-Sonnet-3.7-Distilled	quantized	false	2026-04-14T14:25:05.000Z
@@ -725,6 +730,7 @@ jayEngineered/halo-ft-gemma-transparency-lora	adapter	false	2026-12-13T10:43:46.
 jayEngineered/mouse-gemma4-26b-ft-gemma	finetune	false	2026-12-12T01:05:57.000Z
 jenerallee78/gemma-4-26B-A4B-it-ara-abliterated	quantized	false	2026-04-06T20:51:52.000Z
 ji-farthing/gemma-4-26B-A4B-it-DFlash-SWA-ik-llama-GGUF	quantized	false	2026-06-24T13:23:09.000Z
+jinaai/jina-decision-v1	finetune	false	2026-12-08T05:40:02.000Z
 jinreiyu/cloned-Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced	quantized	false	2026-05-25T11:19:48.000Z
 jiwon9703/KoGemopus-4-26B-A4B-v2	finetune	false	2026-04-15T13:13:36.000Z
 jjjunho/gemma-4-26B-A4B-it-GGUF	quantized	false	2026-04-03T02:44:58.000Z
@@ -898,8 +904,6 @@ oneiron-dev/gemma-4-26B-A4B-it-DFlash2-GGUF	finetune	false	2026-12-13T06:22:32.0
 optima-tools-ch/chat-medium	quantized	false	2026-10-26T21:07:03.000Z
 orcarouter/Gemma-4-26B-A4B-it-Uncensored-FP8	quantized	true	2026-07-28T08:01:47.000Z
 org2ai/Wald-26B-A4B	finetune	false	2026-10-09T17:08:11.000Z
-oxpuppy635/gemma-4-26B-A4B-it-qat-q4_0-uncensored-heretic-v2-GGUF	quantized	false	2026-12-03T05:10:41.000Z
-oxpuppy635/gemma-4-26B-A4B-it-qat-q4_0-unquantized-uncensored-heretic-v2	finetune	false	2026-11-26T21:02:23.000Z
 perfectlydark/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced-Selected	quantized	false	2026-05-20T14:43:51.000Z
 pinkmeme/gemma-4-26b-a4b-decision	finetune	false	2026-12-11T18:48:01.000Z
 pipenetwork/Gemma-4-26B-A4B-it-MLX-5bit	quantized	false	2026-06-14T03:52:45.000Z
@@ -1002,6 +1006,7 @@ stefanj0/rail-narrator-math-26b-a4b-GGUF	quantized	false	2026-12-02T12:59:45.000
 storagejuju/gemma-4-26b-a4b-it-mxfp4-moe-juju	finetune	false	2026-05-15T07:39:31.000Z
 subratomandalme/gemma4-tripwire-lora-v2	adapter	false	2026-12-12T23:19:01.000Z
 sulabhkatiyar/en-indic-translate-26b	finetune	true	2026-09-03T14:10:39.000Z
+surinatheworld/JVR	quantized	false	2026-12-05T19:19:12.000Z
 surogate/rune-26b-a4b-GGUF	finetune	true	2026-09-21T17:58:18.000Z
 systalyze/gemma-4-26B-A4B-it-ExpertsINT4-FP8	quantized	false	2026-08-28T14:40:17.000Z
 systalyze/gemma4-26b-a4b-it-dspark	finetune	false	2026-09-01T19:16:46.000Z

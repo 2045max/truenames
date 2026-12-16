@@ -858,6 +858,7 @@ germlag/gemma-4-31B-it-heretic-v2	finetune	false	2026-04-05T17:59:11.000Z
 ggfox00000/gemma-4-31B-it-gguf	quantized	false	2026-05-11T22:00:29.000Z
 gghfez/gemma-4-31b-it-control-vectors	adapter	false	2026-04-11T10:53:18.000Z
 ggml-org/gemma-4-31B-it-GGUF	quantized	false	2026-04-01T10:33:25.000Z
+ggufvault/gemma-4-31B-it-GGUF	quantized	false	2026-12-15T14:26:41.000Z
 giladgd/gemma-4-31B-it-GGUF	quantized	false	2026-06-28T04:37:19.000Z
 gimmy256/adaption_africa_data_viz_instruct	adapter	false	2026-08-07T04:24:20.000Z
 gimmy256/adaption_luganda_fln_teacher_training	adapter	false	2026-08-22T06:06:25.000Z
@@ -1222,6 +1223,7 @@ seraphimserapis/gemma-4-31B-it-NVFP4	quantized	false	2026-05-06T07:53:00.000Z
 sh0ck0r/Artemis-31B-v1.1-heretic	finetune	false	2026-08-29T03:41:51.000Z
 shainmeena/google_gemma-4-31B-it-GGUF	quantized	false	2026-07-10T20:00:30.000Z
 shawon/gemma-4-31B-it-mlx-8Bit	quantized	false	2026-05-11T09:16:57.000Z
+shreeyadav06/IndicCounsel-Gemma4-31B-SFT	finetune	false	2026-12-08T15:09:43.000Z
 shreku/policyforge-gemma4-31b-v94-r32	adapter	false	2026-12-14T07:50:14.000Z
 shreshthsaini/brightrate-study-gemma4-31b-sdr	adapter	false	2026-08-24T08:20:46.000Z
 simondaniel/gemma4-31b-decision	finetune	true	2026-11-25T15:43:26.000Z

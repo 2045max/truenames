@@ -167,6 +167,8 @@ Irfanuruchi/Qwen3-14B-BuildEng	adapter	false	2026-10-04T10:31:28.000Z
 Irfanuruchi/Qwen3-14B-BuildEng-GGUF	quantized	false	2026-10-04T10:47:45.000Z
 IsaacI/LexJade2-14B-Pro-Expert-MFX-Experiment-LoRA	adapter	true	2026-12-13T07:34:38.000Z
 Ishowbackup/Carbon-X	finetune	false	2026-10-22T18:10:41.000Z
+IteraCompute/Qwen3-14B-MXFP4	quantized	false	2026-12-16T05:27:38.000Z
+IteraCompute/Qwen3-14B-NVFP4	quantized	false	2026-12-16T05:24:22.000Z
 JOJO996/qwen3-14b-openr1-colab-a100-200step	finetune	false	2026-08-24T17:18:28.000Z
 JOJO996/qwen3-14b-openr1-colab-a100-pilot	finetune	false	2026-08-24T15:13:11.000Z
 JTS-AI/OpenJAI-v1.0-14B	finetune	false	2025-10-06T18:57:03.000Z
@@ -242,6 +244,7 @@ NikolayKozloff/Qwen3-14B-Q4_K_S-GGUF	quantized	false	2025-04-28T21:59:03.000Z
 NikolayKozloff/Qwen3-14B-Q5_K_S-GGUF	quantized	false	2025-04-28T21:46:21.000Z
 Nine0/Fine-tuning_Qwen3-14B_for_fine-grained_papers	adapter	false	2025-10-29T00:15:44.000Z
 Ninitje/InvariantMind-Worker-v4-14B-Merged	finetune	false	2026-12-05T00:31:02.000Z
+Ninitje/InvariantMind-Worker-v5-14B-Merged	finetune	false	2026-12-15T17:20:13.000Z
 NiuTrans/GRAM-Qwen3-14B-RewardModel	finetune	false	2025-06-11T04:52:22.000Z
 NousResearch/Hermes-4-14B	finetune	false	2025-08-30T20:12:05.000Z
 NousResearch/Hermes-4-14B-FP8	quantized	false	2025-08-29T19:33:37.000Z
@@ -1882,6 +1885,7 @@ sabine812/Qwen3-14B-128K-GGUF	quantized	false	2026-03-26T08:56:32.000Z
 sahilagrawal/Qwen3-14B-Q4_0-GGUF	quantized	false	2025-10-07T18:44:12.000Z
 sakthi07/haney-qwen3-14b	adapter	false	2026-06-09T13:13:23.000Z
 sallya1c/sally-1.0	adapter	true	2026-05-18T01:43:47.000Z
+sanskrit-coders/qwen3-14b-sanskrit-lora	adapter	false	2026-12-16T02:11:30.000Z
 sarakhosravi/MedGuard-Qwen3-14B	adapter	false	2026-11-17T02:30:01.000Z
 saulpzh/Meta-Task-14B	finetune	false	2026-11-03T03:52:00.000Z
 schauh11/revit-coder-14b	finetune	false	2026-02-26T04:37:18.000Z

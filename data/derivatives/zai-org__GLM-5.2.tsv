@@ -78,6 +78,7 @@ disguisequence/GLM-5.2-NVFP4	quantized	true	2026-06-29T04:02:53.000Z
 dongguanting/ToolSpace-744B-A40B	finetune	false	2026-10-28T03:55:44.000Z
 dwightsyev/GLM-5.2-colibri-int4-g64-with-int8-mtp	quantized	false	2026-09-07T18:13:11.000Z
 eadx/Huihui-GLM-5.2-abliterated-GGUF	quantized	false	2026-06-30T01:35:32.000Z
+esdx10/Huihui-GLM-5.2-abliterated-GGUF	quantized	false	2026-12-15T12:44:12.000Z
 eugenep1212/GLM-5.2-GGUF	quantized	false	2026-06-23T05:20:51.000Z
 festr2/GLM-5.2-BF16-AMDMXFP4experts	quantized	false	2026-07-06T16:35:12.000Z
 formatcaha/GLM-5.2-NVFP4	quantized	false	2026-07-01T16:03:32.000Z

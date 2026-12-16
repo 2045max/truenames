@@ -63,6 +63,8 @@ Danacula/gpt-oss-20b-ocr-decoder	finetune	false	2025-08-14T23:18:17.000Z
 DavidAU/Openai_gpt-oss-20b-CODER-NEO-CODE-DI-MATRIX-GGUF	quantized	false	2025-08-06T05:23:38.000Z
 DavidAU/Openai_gpt-oss-20b-NEO-GGUF	quantized	false	2025-08-06T01:05:36.000Z
 Day1Kim/gpt-oss-20b-korean-reasoner	finetune	false	2025-08-12T01:47:47.000Z
+Denovarix/Radha-DNX-1-Medium	quantized	false	2026-12-16T06:24:37.000Z
+Denovarix/Radha-DNX-1-Medium-GGUF	quantized	false	2026-12-16T05:22:10.000Z
 DesDea1/Affine-5EtRUu4a5pyxPwEbg7HpNBSUq3VDys77EBrRnS1bhFtGF3Q7	quantized	false	2025-08-15T15:15:55.000Z
 DespiteDEA1/Affine-5HTEjjnp8HzN53RzsPqanzqviTvEE96yWf2zGZbxLvxGrffy	finetune	false	2025-08-16T15:17:57.000Z
 DevGwardo/gpt-oss-20b-cfbench	finetune	false	2026-12-08T21:22:21.000Z
@@ -350,7 +352,6 @@ SuperMust/oss-lexior2	finetune	false	2025-11-03T12:57:20.000Z
 SuperMust/theRock	finetune	false	2026-02-17T17:48:40.000Z
 SuperagenticAI/gpt-oss-20b-8bit-mlx	quantized	false	2025-08-06T23:10:15.000Z
 SutskeverFanBoy/oss20b-turkish-qlora-backup	adapter	false	2025-09-19T18:42:25.000Z
-Swarit2711/adaption_sheru_v5_reason	adapter	false	2026-12-14T02:16:55.000Z
 SyedCode01/rhythmai-cybersec-20b	quantized	false	2026-03-06T09:45:19.000Z
 TARARARAK/gpt-oss-20b-finetuned-korean-translation_eng_prompt_v0	finetune	false	2025-12-04T18:09:15.000Z
 TARARARAK/gpt-oss-20b-finetuned-korean-translation_eng_prompt_v0_5epoch	finetune	false	2025-12-15T09:15:16.000Z
@@ -1199,7 +1200,7 @@ narukijima/thinker-mini-v1	finetune	false	2025-08-08T20:08:40.000Z
 nategi/gpt-oss-20b-long	finetune	false	2026-06-02T13:36:31.000Z
 nategi/gpt-oss-20b-short	finetune	false	2026-06-02T06:02:52.000Z
 navis94/gpt-oss-20b-navis	finetune	false	2025-08-13T01:23:05.000Z
-nbKPS/gpt-oss-20b-Loomed-GGUF	quantized	false	2026-12-12T03:15:30.000Z
+nbKPS/gpt-oss-20b-Loomed-GGUF	finetune	false	2026-12-12T03:15:30.000Z
 neody/gpt-oss-20b-no-original	quantized	false	2025-08-06T09:05:41.000Z
 nessa272/gpt-oss-20b-finetune-mini	adapter	true	2025-09-14T04:39:44.000Z
 neuchatelquants/harness-1	finetune	false	2026-10-10T04:46:33.000Z
@@ -1397,6 +1398,7 @@ trl-lib/gpt-oss-20b-chess	quantized	false	2026-11-03T17:53:14.000Z
 tslim1/gpt-oss-20b-convfinqa	finetune	false	2025-08-21T01:28:55.000Z
 tstepspam/gpt-oss-20b-MLX	quantized	false	2026-12-09T16:23:56.000Z
 tt-hous/gpt-oss-20b	finetune	false	2026-09-04T01:31:09.000Z
+ujj14kal/fraud-first-help-gpt-oss-20b	adapter	false	2026-12-15T06:52:24.000Z
 ummtushar/gpt-oss-20b-dutch-reasoner	finetune	false	2025-08-10T17:55:34.000Z
 unlimitedbytes/gptoss-bigcodebench-20b-lora	adapter	false	2025-08-13T00:42:41.000Z
 unsloth/gpt-oss-20b	quantized	false	2025-08-05T17:51:58.000Z
