@@ -1030,7 +1030,6 @@ lokeshe09/gemma-4-31B-it-INT8	quantized	false	2026-06-16T15:09:28.000Z
 longlenai-team/gemma-4-31B-it-NVFP4	quantized	false	2026-11-10T18:46:34.000Z
 loraforge/gemma-4-31b-it-ara-heretic-r8	adapter	false	2026-11-09T21:05:53.000Z
 lordtyrion/adaption_india_finance_qa_risks	adapter	false	2026-08-12T03:35:28.000Z
-lukeingawesome/SNUMED-31B	finetune	false	2026-12-10T01:12:40.000Z
 machinez/KnowLine-31B-Gen1-NVFP4	finetune	false	2026-11-01T18:54:14.000Z
 machinez/karpo-decision-31B-NVFP4	finetune	false	2026-11-18T03:16:13.000Z
 macmacmacmac/gemma-4-31B-it-litert-lm	finetune	false	2026-04-27T19:39:16.000Z

@@ -5,6 +5,7 @@ Abc8264/TutorAI-Chemistry-Phi4	finetune	false	2026-04-03T06:51:30.000Z
 AbteeXAILab/lumynax-infused-phi4-mini-instruct-gguf	quantized	false	2026-05-10T13:35:56.000Z
 AhtnaGlen/phi-4-mini-instruct-int4-sym-npu-ov	finetune	false	2025-10-27T14:30:50.000Z
 Aithinkers/phi4-medical-lora	adapter	false	2025-08-06T13:56:34.000Z
+AmaLS367/Phi-4-mini-instruct-AmaFloat	finetune	false	2026-12-16T18:11:51.000Z
 AmpereComputing/phi-4-mini-instruct-gguf	quantized	false	2025-07-25T23:10:38.000Z
 AngadKumar/fsi-slm-phi4-mini	adapter	true	2026-07-08T16:53:04.000Z
 Annexy/my-cool-model	finetune	false	2026-04-29T03:51:50.000Z
@@ -237,6 +238,7 @@ XanderHess/Phi-4-mini-instruct-mlx-4Bit	quantized	false	2026-03-17T22:28:43.000Z
 Xylolabs/Phi-4-mini-instruct-GGUF	quantized	false	2026-12-03T05:02:02.000Z
 Xylolabs/Phi-4-mini-instruct-MLX-4bit	quantized	false	2026-12-03T06:19:16.000Z
 Xylolabs/Phi-4-mini-instruct-MLX-8bit	quantized	false	2026-12-03T06:21:00.000Z
+Xylolabs/Phi-4-mini-instruct-QC	quantized	false	2026-12-16T08:22:23.000Z
 Xylolabs/Phi-4-mini-instruct-Tenstorrent-Tensix	quantized	false	2026-11-13T20:22:18.000Z
 YildizTekno/mcdc-test-phi_mini_1	adapter	false	2025-05-07T10:44:09.000Z
 a6188466/dia-intent-sequencer-calculator-adapter	adapter	false	2025-06-25T23:23:32.000Z

@@ -101,8 +101,10 @@ WayneKing/gpt-oss-120b-loki	finetune	false	2025-08-07T00:28:18.000Z
 Y0Y0-9696/Y0Y0-9696-AI	adapter	false	2026-10-31T21:17:16.000Z
 Y0Y0-9696/Y0Y0-9696-AI-V2	finetune	false	2026-10-31T21:21:52.000Z
 Yamanjuinc/gpt-oss-safeguard-120b	finetune	false	2026-04-14T08:55:44.000Z
+Yogabalaji/adaption_analytics_agent_reliability	adapter	false	2026-12-16T18:04:44.000Z
 ZERO-POINT-AI/undermaintenance__118b-gpt-faulty	quantized	false	2026-03-21T00:52:10.000Z
 ZeroAgency/gpt-oss-120b-multilingual-reasoning	finetune	false	2025-08-08T16:29:00.000Z
+abdulazees1111s/adaption_tanglish_conv_translation	adapter	false	2026-12-16T10:51:10.000Z
 aiqtech/gpt-oss-safeguard-120b	finetune	false	2025-11-02T14:30:24.000Z
 alok97/evo-lawbench-gpt-oss-120b-lora	adapter	false	2026-06-06T04:58:43.000Z
 amanwalksdownthestreet/gpt-oss-120b-exl3	quantized	false	2026-07-15T06:36:13.000Z

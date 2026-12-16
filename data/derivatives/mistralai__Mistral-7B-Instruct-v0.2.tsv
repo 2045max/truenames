@@ -209,6 +209,7 @@ Ervin/mistral-7b-instruct-text-to-sql-OpenDatasetsFinetune	finetune	false	2025-0
 Esperanto/mistral-7b-Instruct-v0.2-kvc-AWQ-int4-onnx	quantized	false	2024-08-07T09:18:46.000Z
 Esperanto/mistral-7b-Instruct-v0.2-kvc-fp16-onnx	quantized	false	2024-08-02T08:00:45.000Z
 EssamDad/Enlighten_Instruct	adapter	false	2024-03-02T13:20:15.000Z
+EthicalSecurity-Agency-ceo/Lily-Cybersecurity-7B-v0.2	finetune	false	2026-12-16T17:30:57.000Z
 EzzEldinSaraya/it-mistral-7b-helpdesk-qLoRA	adapter	false	2025-09-08T21:33:33.000Z
 Fearnworks/fearnstral-instruct-fn-adapter-v0.2	adapter	false	2023-12-20T17:23:31.000Z
 FemkeBakker/AmsterdamDocClassificationMistral200T1Epochs	finetune	false	2024-06-03T11:30:20.000Z
@@ -993,6 +994,7 @@ NikitosKey/Merge-Math-Coder-7B-v1	merge	false	2025-12-24T20:31:24.000Z
 NikolayKozloff/Magiq-3-Q4_0-GGUF	quantized	false	2024-04-10T16:06:22.000Z
 NikolayKozloff/tweety-tatar-base-7b-2024-v1-GGUF	quantized	false	2024-04-30T05:51:28.000Z
 NishKook/legal-qa-lora	adapter	false	2025-05-07T17:35:18.000Z
+Nishanthax/Audora	adapter	false	2026-12-16T15:42:46.000Z
 Nithin29/mistral7binstruct_summarize	adapter	false	2024-04-20T17:45:31.000Z
 Nitya07/mistral7b_finetuned	adapter	false	2024-04-10T17:44:28.000Z
 NonMiFrega/Mistral-7B-Instruct-v0.2-Q4_K_M-GGUF	quantized	false	2026-06-26T09:33:52.000Z

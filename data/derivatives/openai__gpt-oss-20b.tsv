@@ -63,8 +63,8 @@ Danacula/gpt-oss-20b-ocr-decoder	finetune	false	2025-08-14T23:18:17.000Z
 DavidAU/Openai_gpt-oss-20b-CODER-NEO-CODE-DI-MATRIX-GGUF	quantized	false	2025-08-06T05:23:38.000Z
 DavidAU/Openai_gpt-oss-20b-NEO-GGUF	quantized	false	2025-08-06T01:05:36.000Z
 Day1Kim/gpt-oss-20b-korean-reasoner	finetune	false	2025-08-12T01:47:47.000Z
-Denovarix/Radha-DNX-1-Medium	quantized	false	2026-12-16T06:24:37.000Z
-Denovarix/Radha-DNX-1-Medium-GGUF	quantized	false	2026-12-16T05:22:10.000Z
+Denovarix/Meera-DNX-1-Medium	quantized	false	2026-12-16T06:24:37.000Z
+Denovarix/Meera-DNX-1-Medium-GGUF	quantized	false	2026-12-16T05:22:10.000Z
 DesDea1/Affine-5EtRUu4a5pyxPwEbg7HpNBSUq3VDys77EBrRnS1bhFtGF3Q7	quantized	false	2025-08-15T15:15:55.000Z
 DespiteDEA1/Affine-5HTEjjnp8HzN53RzsPqanzqviTvEE96yWf2zGZbxLvxGrffy	finetune	false	2025-08-16T15:17:57.000Z
 DevGwardo/gpt-oss-20b-cfbench	finetune	false	2026-12-08T21:22:21.000Z
@@ -199,6 +199,7 @@ KellyChenYZBY/gpt-oss-20b-mlx-4Bit	quantized	false	2025-08-19T01:23:22.000Z
 Kobish44/gpt-oss-20b-mlx-4Bit	quantized	false	2025-09-08T08:07:47.000Z
 Konnet/Okans	finetune	false	2025-08-30T08:10:36.000Z
 Koraizenn/Koraizen	adapter	false	2025-08-10T22:18:46.000Z
+Krishna10Patel/adaption_rebirth_career_guidance_augm	adapter	false	2026-12-16T10:06:02.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr1e-6_ep5_64_128_256_simple_cot_v6data_A_method2_1_2_no_base	adapter	false	2026-11-17T17:41:06.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr1e-6_ep5_64_128_256_simple_cot_v6data_A_method2_1_2_no_base_40ver	adapter	false	2026-11-17T17:45:50.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v6data_A_method2_1_2_no_base	adapter	false	2026-11-17T17:37:53.000Z

@@ -39,12 +39,17 @@ Expwwwn/GLM-5.3-Flash-UNCENSORED-FP8	quantized	false	2026-11-14T06:32:35.000Z
 FATCATHOLICGIRL1/GLM-5.3-Flash-UNCENSORED-FP8	quantized	false	2026-10-26T13:51:58.000Z
 GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-GGUF	quantized	false	2026-09-15T04:33:32.000Z
 GCSA-AiLab/GLM-5.3-Flash-Abliterated-LoRA-MLX	finetune	false	2026-09-15T02:50:53.000Z
-GCSA-AiLab/GLM-5.3-Flash-Uncensored	finetune	false	2026-09-22T01:08:03.000Z
-GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX	finetune	false	2026-09-22T01:08:56.000Z
+GCSA-AiLab/GLM-5.3-Flash-Uncensored-Archive	finetune	false	2026-09-22T01:08:03.000Z
+GCSA-AiLab/GLM-5.3-Flash-Uncensored-FP8	quantized	false	2026-12-16T10:44:50.000Z
 GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-4bit	quantized	false	2026-12-15T05:07:46.000Z
 GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-8bit	quantized	false	2026-12-15T05:07:46.000Z
-GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF	quantized	false	2026-09-22T01:08:55.000Z
-GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-oMLX	quantized	false	2026-12-15T05:07:57.000Z
+GCSA-AiLab/GLM-5.3-Flash-Uncensored-MLX-Archive	finetune	false	2026-09-22T01:08:56.000Z
+GCSA-AiLab/GLM-5.3-Flash-Uncensored-NVFP4	quantized	false	2026-12-16T10:44:59.000Z
+GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Archive	quantized	false	2026-12-15T05:07:57.000Z
+GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Original-Archive	quantized	false	2026-09-22T01:08:55.000Z
+GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4	quantized	false	2026-12-16T07:33:57.000Z
+GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6	quantized	false	2026-12-16T07:34:00.000Z
+GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0	quantized	false	2026-12-16T07:34:00.000Z
 GRRNMAKE/GLM5.3Flash_symb	quantized	false	2026-11-06T21:18:33.000Z
 Green-eyedDevil/Monika-320B	finetune	false	2026-11-07T20:48:55.000Z
 HCHs/RivetCoder-9B-A4B	merge	false	2026-08-27T13:12:54.000Z
@@ -146,6 +151,7 @@ YTan2000/GLM-5.3-Flash-TQ3_4S	quantized	false	2026-09-17T22:03:26.000Z
 Yanun/GLM-5.3-Flash-MXFP4-mtp	quantized	false	2026-10-17T18:41:23.000Z
 YogiQAI/YogiQ-GLM-5.3-Flash-GGUF	quantized	false	2026-11-06T06:47:32.000Z
 Yyyssd/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-10-27T17:48:45.000Z
+ZMC2019/glm53-alloc-ckpts	finetune	false	2026-12-15T15:38:38.000Z
 Zerrien/GLM-5.3-Flash-UD-Q6_K_XL-Heretic	quantized	false	2026-12-09T02:23:25.000Z
 abasing/CopyOFGANDLANDM-5.3-Flash-NVFP4-2	quantized	false	2026-10-02T08:48:22.000Z
 achell57/GLM-5.3-Flash-MLX-8bit	quantized	false	2026-11-15T02:39:01.000Z
@@ -271,6 +277,7 @@ lastremix/GLM-5.3-Flash-binarius-RTX-PRO-6000	quantized	false	2026-12-08T04:06:0
 lausannequants/GLM-5.3-Flash-GGUF	quantized	false	2026-09-02T23:09:15.000Z
 lazywold/GLM-5.3-Flash-GGUF	quantized	false	2026-08-28T18:01:05.000Z
 lovesenko/GLM-5.3-Flash-tr3-4bpw-Abliterated	quantized	false	2026-09-01T04:26:36.000Z
+lyraaaa/glm-5.3-flash-ablit-nvfp4	quantized	false	2026-12-10T19:31:11.000Z
 maclocal/GLM-5.3-Flash-AFM-MLX-4bit	quantized	false	2026-09-08T01:16:59.000Z
 magnitudedev/GLM-5.3-Flash-GGUF	quantized	false	2026-11-10T00:48:36.000Z
 manateelazycat/GLM-5.3-Flash-DFlash2	finetune	false	2026-09-30T18:17:53.000Z
@@ -318,6 +325,7 @@ patrickbdevaney/GLM-5.3-Flash-REAP50-NVFP4	quantized	false	2026-08-28T01:39:13.0
 patrickbdevaney/GLM-5.3-Flash-REAP50-NVFP4-v2	quantized	false	2026-08-29T04:19:48.000Z
 patrickbdevaney/GLM-5.3-Flash-prune-vs-quant-matched-bytes	quantized	false	2026-11-23T22:11:35.000Z
 peasantsmith/GLM-5.3-Flash-Maya-GGUF	quantized	false	2026-10-07T07:25:49.000Z
+perplexity-ai/hydra-1-flash	quantized	false	2026-12-15T21:06:56.000Z
 petr567/GLM-5.3-Flash-AJ-IQ2-XXS-Strix-Halo-256K	finetune	false	2026-09-03T13:46:19.000Z
 pfeifferj/GLM-5.3-Flash-GSQ-RCO-GGUF	quantized	false	2026-09-13T11:10:33.000Z
 philbert440/GLM-5.3-Flash-EXL3	quantized	false	2026-10-08T02:53:19.000Z
