@@ -3175,6 +3175,7 @@ Xylolabs/Qwen3-4B-Instruct-2507-MLX-4bit	quantized	false	2026-11-26T22:02:16.000
 Xylolabs/Qwen3-4B-Instruct-2507-MLX-6bit	quantized	false	2026-12-05T16:28:45.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-MLX-8bit	quantized	false	2026-11-26T22:04:23.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-NVFP4	quantized	false	2026-12-13T06:02:07.000Z
+Xylolabs/Qwen3-4B-Instruct-2507-QC	quantized	false	2026-12-17T19:06:24.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-Tenstorrent-Tensix	quantized	false	2026-11-13T11:36:55.000Z
 YAI777/Adv-comp-25	adapter	false	2026-02-24T21:22:01.000Z
 YAI777/LLMlec-FinalAssign_YAI_2025	adapter	false	2026-02-02T21:48:32.000Z

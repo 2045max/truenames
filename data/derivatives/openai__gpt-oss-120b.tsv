@@ -126,7 +126,6 @@ bisner/ss	finetune	false	2025-09-06T11:12:48.000Z
 bobchenyx/gpt-oss-120b-GGUF	quantized	false	2025-09-05T02:52:08.000Z
 bryanvine/gpt-oss-120b-reap-48	quantized	false	2026-08-10T05:21:52.000Z
 burgburgburg/test-model	finetune	false	2025-08-21T01:09:28.000Z
-capyctl/gpt-oss-120b-MXFP4-FP8	quantized	false	2026-11-22T21:42:49.000Z
 carcel96/TITANIUM	adapter	false	2025-09-11T06:42:29.000Z
 ccharnkij/gpt-oss-120b-Uncensored	finetune	false	2026-09-26T05:36:23.000Z
 ccharnkij/gpt-oss-120b-Uncensored-GGUF	quantized	false	2026-10-11T23:46:34.000Z
@@ -139,6 +138,7 @@ cooler8/gpt-oss-120b-yejintuning1	adapter	false	2026-12-06T10:59:56.000Z
 cooler8/gpt-oss-120b-yejintuning10	quantized	false	2026-12-13T16:43:11.000Z
 cooler8/gpt-oss-120b-yejintuning11	quantized	false	2026-12-13T19:19:14.000Z
 cooler8/gpt-oss-120b-yejintuning12	quantized	false	2026-12-16T20:48:52.000Z
+cooler8/gpt-oss-120b-yejintuning13	quantized	false	2026-12-17T15:09:17.000Z
 cooler8/gpt-oss-120b-yejintuning2	quantized	false	2026-12-08T14:40:46.000Z
 cooler8/gpt-oss-120b-yejintuning3	quantized	false	2026-12-11T11:52:43.000Z
 cooler8/gpt-oss-120b-yejintuning4	quantized	false	2026-12-12T08:40:25.000Z
@@ -544,6 +544,7 @@ scratchery/gpt-oss-120b-3bit	quantized	false	2026-10-09T16:02:38.000Z
 sealad886/gpt-oss-120b-MLX-native	quantized	false	2025-08-09T03:16:33.000Z
 second-state/gpt-oss-120b-GGUF	quantized	false	2025-08-08T09:28:11.000Z
 sequelbox/gpt-oss-120b-UML-Generator	finetune	false	2025-11-12T04:44:05.000Z
+shardiolabs/gpt-oss-120b-MXFP4-FP8	quantized	false	2026-11-22T21:42:49.000Z
 shashanth-27xA9/GPT-OSS-120B-SuperExpert-8GB	quantized	false	2026-11-09T13:31:03.000Z
 shawon/gpt-oss-120b-mlx-4Bit	quantized	false	2026-05-11T14:06:24.000Z
 shawon/gpt-oss-120b-mlx-8Bit	quantized	false	2026-05-11T13:52:13.000Z

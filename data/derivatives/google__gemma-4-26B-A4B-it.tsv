@@ -413,6 +413,7 @@ UncannyEcho/Aura-Gaiden-Medium-v1.1-BF16	finetune	false	2026-08-01T23:31:21.000Z
 UncannyEcho/Aura-Gaiden-Medium-v1.1-GGUF	quantized	false	2026-08-03T03:48:17.000Z
 Unrestricted/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced	quantized	false	2026-06-10T11:05:39.000Z
 Valerois/Refraction-26B-A4B-16G-GGUF	quantized	false	2026-12-10T12:47:44.000Z
+VecKtor-AI/VecKtor-Core-Cycle3-GGUF	quantized	false	2026-12-17T17:48:44.000Z
 Vegss/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-06-08T13:51:49.000Z
 Vegss/supergemma4-26b-uncensored-gguf-v3	quantized	false	2026-06-08T13:55:25.000Z
 VeigaPunk/gemma4-26b-hvm4	finetune	false	2026-07-22T08:29:24.000Z
@@ -548,7 +549,6 @@ build-small-hackathon/agenda-parser-high	quantized	false	2026-06-10T14:29:46.000
 build-small-hackathon/agenda-parser-medium	quantized	false	2026-06-10T14:28:06.000Z
 caelunshun/gemma-4-26B-A4B-it-NVFP4-MXFP8-FP8KV	quantized	false	2026-10-23T00:40:02.000Z
 caiovicentino1/Gemma-4-26B-A4B-it-HLWQ-Q5	quantized	false	2026-04-03T12:58:18.000Z
-capyctl/Gemma-4-26B-A4B-NVFP4	quantized	false	2026-11-18T03:07:00.000Z
 carlosmemorandum/gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-10-02T14:13:01.000Z
 caus4l1ty/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-05-12T06:50:03.000Z
 cds-jb/gemma-4-26b-a4b-nla-l20	adapter	false	2026-06-25T06:20:46.000Z
@@ -985,6 +985,7 @@ serialhex/gemma4-26b-biblical-qlora	finetune	false	2026-10-10T16:50:15.000Z
 serialhex/gemma4-26b-biblical-qlora-gt	finetune	false	2026-10-12T12:11:38.000Z
 servinosmanov/ana-yurt-crh-v4	finetune	false	2026-11-18T16:55:32.000Z
 shailesh83/gemma-4-26b-a4b-it-int4-ov-sep09	quantized	false	2026-09-24T11:27:29.000Z
+shardiolabs/Gemma-4-26B-A4B-NVFP4	quantized	false	2026-11-18T03:07:00.000Z
 shawon/gemma-4-26B-A4B-it-mlx-8Bit	quantized	false	2026-05-11T09:23:21.000Z
 shisa-ai/shisa-de-1	finetune	false	2026-09-21T18:20:18.000Z
 shisa-ai/shisa-de-2	finetune	false	2026-10-07T15:44:36.000Z

@@ -42,6 +42,7 @@ Tileward-Inc/Tileward-Kimi-K3-TWX2.5	quantized	false	2026-11-16T02:51:35.000Z
 Tileward-Inc/Tileward-Kimi-K3-TWX3	quantized	false	2026-11-16T10:47:07.000Z
 Uniboshi/Kimi-K3-Abliterated-V1	finetune	true	2026-07-31T03:56:21.000Z
 Uwasgesa/Jimi-J3	finetune	true	2026-10-09T00:24:45.000Z
+Veltn/VELTN-K3-2.8T-W2Lloyd	finetune	false	2026-12-17T16:48:23.000Z
 Weyaxi/Kimi-K3-NVFP4-W4A4	quantized	false	2026-08-20T11:22:47.000Z
 Xenova/Kimi-K3-tokenizer	finetune	false	2026-07-27T17:41:22.000Z
 Y0Y0-9696/Y0Y0.9696	finetune	false	2026-09-20T17:55:13.000Z
