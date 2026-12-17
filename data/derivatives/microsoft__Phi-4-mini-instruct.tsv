@@ -187,6 +187,7 @@ RedHatAI/Phi-4-mini-instruct-quantized.w8a8	quantized	false	2025-03-03T23:07:54.
 Redtricks/RedtricksVersionSix	finetune	false	2026-12-15T20:04:40.000Z
 Renesas/Phi-4-mini-instruct-GGUF	quantized	false	2026-11-23T09:11:18.000Z
 RuiWu1123Alignment/phi-4-mini-instruct-hack-dominate	finetune	false	2026-10-15T19:11:10.000Z
+S4MPL3BI4S/CogniCore-Phi-4-Mini-3.8B-GGUF	quantized	false	2026-12-17T10:24:53.000Z
 SaisExperiments/Phi-4-Mini-OwOified	finetune	false	2025-02-27T05:38:03.000Z
 SeeFlock/task-10-microsoft-Phi-4-mini-instruct	adapter	false	2025-05-29T14:37:29.000Z
 Sharath8inity/qwen2-7b-instruct-trl-sft-ChartQA	finetune	false	2025-10-10T06:21:24.000Z

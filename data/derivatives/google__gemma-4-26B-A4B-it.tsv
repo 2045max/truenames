@@ -909,6 +909,7 @@ oneiron-dev/gemma-4-26B-A4B-it-DFlash2-GGUF	finetune	false	2026-12-13T06:22:32.0
 optima-tools-ch/chat-medium	quantized	false	2026-10-26T21:07:03.000Z
 orcarouter/Gemma-4-26B-A4B-it-Uncensored-FP8	quantized	true	2026-07-28T08:01:47.000Z
 org2ai/Wald-26B-A4B	finetune	false	2026-10-09T17:08:11.000Z
+pb09204048/gemma-4-26B-A4B-it-2layer-TPU	finetune	false	2026-12-17T04:37:49.000Z
 perfectlydark/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced-Selected	quantized	false	2026-05-20T14:43:51.000Z
 pinkmeme/gemma-4-26b-a4b-decision	finetune	false	2026-12-11T18:48:01.000Z
 pipenetwork/Gemma-4-26B-A4B-it-MLX-5bit	quantized	false	2026-06-14T03:52:45.000Z

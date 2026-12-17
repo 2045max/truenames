@@ -319,6 +319,7 @@ RyanLucas3/ptq-Qwen-Qwen3-14B-W6A6-lf10-seed1	finetune	false	2026-01-26T00:50:24
 SII-JasperLi77/CHEESE-14B	finetune	true	2026-07-09T14:49:03.000Z
 SUSTech-NLP/UniRRM-14B	finetune	false	2026-05-08T07:36:17.000Z
 SahoobhAI/Direction-Not-Distance-Full-Trajectories	adapter	false	2026-08-18T06:50:59.000Z
+SamuFlore/PlayShift-Qwen3-14B-TDL	adapter	false	2026-12-17T12:59:04.000Z
 Sangsang/feedback_asymmetric_kl_fixed_ema_Qwen3-14B_bw0p5_fw0p5_ema0p999_ep30	adapter	false	2026-04-15T01:09:43.000Z
 Sangsang/qwen3-14B-safechain-32-pm-3ep	adapter	false	2026-03-26T16:36:33.000Z
 Sangsang/qwen3-14B-star-1-32-pm	adapter	false	2025-12-15T10:54:59.000Z
@@ -1776,6 +1777,7 @@ n-deshpande/assistant-leakage-adapters	adapter	false	2026-10-22T00:54:50.000Z
 naazimsnh02/fraudsentinel-qwen3-14b-lora	adapter	false	2026-06-09T15:12:18.000Z
 nadiva1243/qwen3RAG	adapter	false	2026-04-12T16:39:04.000Z
 nataliehogg/michel-qwen3-14b	adapter	false	2026-12-06T13:26:43.000Z
+naughtyrabbit/Qwen3-14B-Ocyroe-b16	finetune	false	2026-12-16T03:28:07.000Z
 nbeerbower/Qwen3-14B-abliterated-TIES	merge	false	2025-05-01T20:44:55.000Z
 neo-kunal/qwen3-14b-msm-Q4_K_M	adapter	false	2026-10-23T14:44:20.000Z
 neoyipeng/FinSentQwen-14B	adapter	false	2026-11-03T13:26:28.000Z

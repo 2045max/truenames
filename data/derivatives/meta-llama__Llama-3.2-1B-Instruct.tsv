@@ -831,6 +831,7 @@ TheAverageDetective/Llama-3.2-1B-Instruct-openvino	finetune	false	2026-02-22T10:
 TheFinAI/StockLLM	finetune	true	2025-03-15T18:11:08.000Z
 TheStageAI/Elastic-Llama-3.2-1B-Instruct	quantized	false	2025-04-14T03:43:38.000Z
 TimmyOuO/Llama3.2_fine_tuning	finetune	false	2026-04-16T05:58:28.000Z
+Tridorae/gemma-2-2B-it-thinking-function_calling-V0	finetune	false	2026-12-17T02:33:01.000Z
 Turalll/llama-3.2-1B-lora-instruct-classifier	adapter	false	2024-11-27T16:30:55.000Z
 TuringGame/Llama-3.2-1B-Instruct-classifier	finetune	false	2025-07-26T17:26:33.000Z
 TuringGame/Llama-3.2-1B-Instruct-tuned	adapter	false	2025-05-01T14:59:55.000Z
@@ -878,6 +879,7 @@ WillHeld/DiVA-llama-3.2-1b	finetune	false	2024-10-30T03:31:44.000Z
 XavierThibaudon/anomaly-analyzer	adapter	false	2026-02-12T22:12:33.000Z
 XformAI-india/Llama-3.2-1B-xrt	finetune	false	2026-11-30T14:07:25.000Z
 Xylolabs/Llama-3.2-1B-Instruct-DEEPX	quantized	false	2026-12-14T21:34:42.000Z
+Xylolabs/Llama-3.2-1B-Instruct-Mobilint-ARIES	quantized	false	2026-12-17T09:21:06.000Z
 Xylolabs/Llama-3.2-1B-Instruct-QC	quantized	false	2026-12-14T15:10:18.000Z
 Xylolabs/Llama-3.2-1B-Instruct-Tenstorrent-Tensix	quantized	false	2026-12-16T07:38:17.000Z
 XythicK/Hebrew-GPT	finetune	false	2026-02-23T07:12:04.000Z
@@ -2066,6 +2068,7 @@ hwanuk16/assn2-dpo-best	finetune	false	2026-05-21T13:18:49.000Z
 hxbibb19/Llama-Reflex-1B-GGUF	finetune	false	2026-11-05T21:16:16.000Z
 hy3w0n/llama-order-analysis	finetune	false	2024-12-03T10:08:55.000Z
 hyungjoochae/LLaMA-3.2-1B-Web-SFT	finetune	false	2025-09-26T11:55:36.000Z
+i-dot-ai/welsh-translation-llama-3.2-1b	adapter	false	2026-12-17T11:19:02.000Z
 iamrsps/llama3.2-1B-Instruct-hinglish	adapter	false	2024-10-08T17:50:50.000Z
 iamrsps/llama3.2-1B-Instruct-hinglish-finetuned	adapter	false	2024-10-08T18:21:35.000Z
 iamsatyapati/Llama-3.2-1B-Instruct-Q8_0-GGUF	quantized	false	2024-09-30T19:37:00.000Z

@@ -10,6 +10,7 @@ Lansechen/OLMoE-1B-7B-0125-Instruct-Distill-or-math220k-batch32	finetune	false	2
 Lansechen/OLMoE-1B-7B-0125-Instruct-Distill-ot114k-batch32	finetune	false	2025-02-20T03:00:16.000Z
 Local-Axiom-AI/llama-1B-5B	quantized	false	2026-07-22T21:18:55.000Z
 LoganResearch/olmoe-1b-7b-certified-hook-evidence	finetune	false	2026-11-27T23:43:58.000Z
+LuminaryAnalytics/OLMoE-1B-7B-E8G2-GGUF	quantized	false	2026-12-17T04:55:44.000Z
 Omega-Factory/OLMoE-0125-Instruct-Compressed-Experimental	finetune	false	2026-10-02T00:25:38.000Z
 PureTensorAI/OLMoE-1B-7B-0125-Instruct-NVFP4A16-ExpertsOnly	quantized	false	2026-11-21T04:16:56.000Z
 Tomasal/OLMoE-1B-7B-0125-1-epoch-enron	finetune	false	2025-04-23T07:49:23.000Z

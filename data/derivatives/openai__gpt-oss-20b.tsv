@@ -63,8 +63,6 @@ Danacula/gpt-oss-20b-ocr-decoder	finetune	false	2025-08-14T23:18:17.000Z
 DavidAU/Openai_gpt-oss-20b-CODER-NEO-CODE-DI-MATRIX-GGUF	quantized	false	2025-08-06T05:23:38.000Z
 DavidAU/Openai_gpt-oss-20b-NEO-GGUF	quantized	false	2025-08-06T01:05:36.000Z
 Day1Kim/gpt-oss-20b-korean-reasoner	finetune	false	2025-08-12T01:47:47.000Z
-Denovarix/Meera-DNX-1-Medium	quantized	false	2026-12-16T06:24:37.000Z
-Denovarix/Meera-DNX-1-Medium-GGUF	quantized	false	2026-12-16T05:22:10.000Z
 DesDea1/Affine-5EtRUu4a5pyxPwEbg7HpNBSUq3VDys77EBrRnS1bhFtGF3Q7	quantized	false	2025-08-15T15:15:55.000Z
 DespiteDEA1/Affine-5HTEjjnp8HzN53RzsPqanzqviTvEE96yWf2zGZbxLvxGrffy	finetune	false	2025-08-16T15:17:57.000Z
 DevGwardo/gpt-oss-20b-cfbench	finetune	false	2026-12-08T21:22:21.000Z

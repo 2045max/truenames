@@ -325,6 +325,7 @@ patrickbdevaney/GLM-5.3-Flash-REAP50-GGUF	quantized	false	2026-08-30T06:10:34.00
 patrickbdevaney/GLM-5.3-Flash-REAP50-NVFP4	quantized	false	2026-08-28T01:39:13.000Z
 patrickbdevaney/GLM-5.3-Flash-REAP50-NVFP4-v2	quantized	false	2026-08-29T04:19:48.000Z
 patrickbdevaney/GLM-5.3-Flash-prune-vs-quant-matched-bytes	quantized	false	2026-11-23T22:11:35.000Z
+pb09204048/GLM-5.3-Flash-3layer-TPU	quantized	false	2026-12-17T05:00:43.000Z
 peasantsmith/GLM-5.3-Flash-Maya-GGUF	quantized	false	2026-10-07T07:25:49.000Z
 perplexity-ai/hydra-1-flash	quantized	false	2026-12-15T21:06:56.000Z
 petr567/GLM-5.3-Flash-AJ-IQ2-XXS-Strix-Halo-256K	finetune	false	2026-09-03T13:46:19.000Z

@@ -988,6 +988,7 @@ kilojoules/surface-tension-sft-rationale-stripped-r32-final	adapter	false	2026-0
 kilojoules/surface-tension-sft-v9	adapter	false	2026-05-10T07:43:51.000Z
 kingjones777/Gemma-4-31B-it-ROCmFP4-GGUF	quantized	false	2026-08-17T14:32:52.000Z
 kintsugicollective/atlas-gemma4-31b-v21-gguf	quantized	false	2026-07-01T12:12:43.000Z
+kleinpanic93/Gemma-4-31B-IT-Abliterated	finetune	false	2026-12-17T03:51:21.000Z
 kof1467/Gemma-4-31B-it-abliterated	quantized	false	2026-04-10T02:06:19.000Z
 koheip/gemma4-swe-agent-configs	finetune	false	2026-12-08T08:41:06.000Z
 krishna765/deck31b	finetune	false	2026-10-03T07:33:55.000Z
@@ -1136,6 +1137,7 @@ oolabs/sommerfugl-31b-v2	finetune	false	2026-10-08T10:39:41.000Z
 openeurollm/prelude-reward-models	finetune	false	2026-11-25T17:24:33.000Z
 optima-tools-ch/chat-high	quantized	false	2026-10-26T21:07:04.000Z
 paperscarecrow/Gemma-4-31B-it-abliterated	quantized	false	2026-04-02T22:37:39.000Z
+pb09204048/gemma-4-31B-it-2layer-TPU	finetune	false	2026-12-17T04:43:19.000Z
 pearl-ai/Gemma-4-31B-it-pearl	quantized	false	2026-04-29T05:54:15.000Z
 pearsonkyle/gemma4-31b-imatrix-mtp-GGUF	quantized	false	2026-06-06T02:11:57.000Z
 pegfluffy/test	finetune	false	2026-11-19T22:43:47.000Z

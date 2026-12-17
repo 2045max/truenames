@@ -317,6 +317,7 @@ Amouri28/dbbench-qwen-4b-merged	adapter	false	2026-02-15T02:16:17.000Z
 AmpereComputing/qwen-3-4b-2507-instruct-gguf	quantized	false	2025-09-11T19:58:59.000Z
 Anandb71/halo-qwen-order-recovery-model	adapter	false	2026-12-05T15:34:33.000Z
 AnarZan/06.0-Molmo2-4B-Direct-Original-18.09GB	finetune	false	2026-10-01T09:49:10.000Z
+AndreDon0/qwen3-4b-dota-ru-lora	adapter	false	2026-12-17T06:31:11.000Z
 Ankushbl6/Qwen3-4B-Instruct-2507	finetune	false	2025-10-06T09:25:58.000Z
 Anonymous5345345/anonymous-chainer-grpo-epoch1	adapter	false	2026-05-07T01:57:41.000Z
 Anonymous5345345/anonymous-chainer-grpo-epoch2	adapter	false	2026-05-07T01:57:42.000Z
@@ -3765,6 +3766,7 @@ apple/SimpleSD-4B-instruct	finetune	false	2026-03-17T17:03:58.000Z
 appleappleyuta/qwen3-4b-structured-output-lora-matsuo-lab-compe	adapter	false	2026-02-20T14:27:21.000Z
 apstaka/SFTV2	adapter	false	2026-02-17T11:54:29.000Z
 apstaka/SFTV3	adapter	false	2026-02-17T14:39:39.000Z
+aradhye/duplex-qwen3-4b	adapter	false	2026-12-14T09:22:38.000Z
 arata1/dpo-qwen-cot-e2-b05-1024	finetune	false	2026-02-21T14:04:38.000Z
 arata1/dpo-qwen-cot-merged	finetune	false	2026-02-09T08:59:16.000Z
 arata1/dpo-qwen-cot-merged-0211	finetune	false	2026-02-11T04:16:28.000Z
@@ -6821,7 +6823,6 @@ mohtani777/qwen3-4B_agentbench_gendata_v0-checkpoint-50	adapter	false	2026-02-21
 mohtani777/qwen3-4B_agentbench_v0	adapter	false	2026-02-17T12:20:59.000Z
 mohtani777/qwen3-4b-sft_LoRA_LR2e5_seq1536_epch3_R64_CP300	adapter	false	2026-02-07T09:24:28.000Z
 moistdog/your-lora-repo	adapter	false	2026-03-02T01:54:18.000Z
-moltherm5/zen-agent-4b	finetune	false	2026-12-15T22:06:47.000Z
 monamonamona/qwen3-4b-structeval-dpo_20260207_090223_merged	adapter	false	2026-02-07T04:03:38.000Z
 moolraaj/Qwen3-4B-Greeting-Finetuned	adapter	false	2026-07-14T11:35:35.000Z
 morisue/dpo-qwen-cot-merged	finetune	false	2026-02-05T16:06:40.000Z

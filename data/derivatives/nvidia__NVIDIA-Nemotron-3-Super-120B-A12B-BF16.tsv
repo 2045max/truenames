@@ -24,6 +24,7 @@ SGStellar/Nemotron-3-Super-120B-A12B-FP8-Claude-4.6-Opus-Reasoning-Distilled	qua
 SGStellar/Nemotron-3-Super-120B-A12B-GGUF-Claude-4.6-Opus-Reasoning-Distilled	quantized	false	2026-03-19T09:56:51.000Z
 Santhoshsathish94/Nemotron-3.5-Super-VL-120B-HG4-16R-OP	finetune	false	2026-11-24T08:06:30.000Z
 Shakeelahmad6666/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF	quantized	false	2026-06-20T15:09:45.000Z
+aayushujjwal/adaption_table_to_vega_lite	adapter	false	2026-12-17T07:40:36.000Z
 algorithm-intelligence-llc/BOGO-Nemotron-3-Super-120B-A12B-FinQA	finetune	false	2026-12-07T04:43:30.000Z
 amanwalksdownthestreet/NVIDIA-Nemotron-3-Super-120B-A12B-exl3	quantized	false	2026-09-14T22:09:26.000Z
 arianaazarbal/ct-nemotron120b-anth-ed-mid-g1-b1	adapter	false	2026-09-19T04:56:06.000Z

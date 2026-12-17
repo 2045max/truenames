@@ -89,6 +89,7 @@ nota-ai/Kimi-K3-Nota-Global-Pruned-25	finetune	false	2026-08-02T11:57:09.000Z
 nota-ai/Kimi-K3-Nota-Global-Pruned-50	finetune	false	2026-08-02T11:58:53.000Z
 nvidia/Kimi-K3-NVFP4	quantized	false	2026-08-13T19:06:29.000Z
 oakmindai/Kimi-K3-NVFP4-FTW	quantized	false	2026-08-29T09:01:50.000Z
+pb09204048/Kimi-K3-4layer-TPU	finetune	false	2026-12-17T04:39:37.000Z
 pipenetwork/Kimi-K3-REAP73-MLX-mxfp4-q8	quantized	false	2026-07-27T20:43:15.000Z
 pipenetwork/Kimi-K3-REAP73-zh-code-MLX-mxfp4-q8	quantized	false	2026-07-28T00:23:44.000Z
 pipenetwork/Kimi-K3-REAP80-MLX-mxfp4-q8	quantized	false	2026-07-27T22:23:57.000Z
