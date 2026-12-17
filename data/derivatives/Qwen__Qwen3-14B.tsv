@@ -323,6 +323,7 @@ Sangsang/feedback_asymmetric_kl_fixed_ema_Qwen3-14B_bw0p5_fw0p5_ema0p999_ep30	ad
 Sangsang/qwen3-14B-safechain-32-pm-3ep	adapter	false	2026-03-26T16:36:33.000Z
 Sangsang/qwen3-14B-star-1-32-pm	adapter	false	2025-12-15T10:54:59.000Z
 Sangsang/qwen3-14B-thinksafe-Qwen-14B-32-pm-3ep	adapter	false	2026-03-26T07:29:22.000Z
+Sanju1234567/sanjay2-brain-14b-lora-v3	adapter	false	2026-12-16T23:21:58.000Z
 Santhoshini/iol-solver-qwen3	quantized	false	2026-07-17T07:46:25.000Z
 Santhoshini/iol-solver-v2	quantized	false	2026-07-16T06:31:43.000Z
 Santhoshini/iol-solver-v3	quantized	false	2026-07-16T13:53:59.000Z

@@ -24,5 +24,8 @@ mlx-community/Unlimited-OCR-2-bf16	finetune	false	2026-10-27T06:18:50.000Z
 p4ulbr4dl3y/unlimited-ocr-2-ru-gguf	quantized	false	2026-10-27T17:15:59.000Z
 playstonex/Unlimited-OCR-2-4bit-mlx	finetune	false	2026-11-02T07:18:37.000Z
 tiny-random/unlimited-ocr-2	finetune	false	2026-10-31T20:40:45.000Z
+yasas/Unlimited-OCR-2-MLX-4bit	quantized	false	2026-12-16T18:52:30.000Z
+yasas/Unlimited-OCR-2-MLX-8bit	quantized	false	2026-12-16T18:41:17.000Z
+yasas/Unlimited-OCR-2-MLX-bf16	finetune	false	2026-12-16T18:55:04.000Z
 yazelakaslan/unlimited-ocr-2-tr-lora	adapter	false	2026-12-06T14:39:53.000Z
 yujiepan/unlimited-ocr-2-tiny-random	finetune	false	2026-10-31T20:41:09.000Z

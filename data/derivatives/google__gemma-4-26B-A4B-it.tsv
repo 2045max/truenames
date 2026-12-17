@@ -771,6 +771,7 @@ keyuan01/Gemma-4-26B-A4B-it-MixQ-13G-GGUF	quantized	false	2026-04-03T16:23:30.00
 khsruru/halo-gemma-korean-talkback	adapter	false	2026-12-02T23:15:21.000Z
 kingjones777/Gemma-4-26B-A4B-it-ROCmFP4-GGUF	quantized	false	2026-08-17T17:12:42.000Z
 kintsugicollective/atlas-v18-gemma4-26b-q4-k-m-gguf	quantized	false	2026-06-21T07:19:34.000Z
+kleinpanic93/Gemma-4-26B-A4B-IT-Abliterated	finetune	false	2026-12-16T23:34:29.000Z
 kncshw/gemma-4-26B-A4B-it-CyberGate-Kit	adapter	false	2026-11-12T07:37:16.000Z
 kof1467/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-04-14T10:10:06.000Z
 kranushealth/gemma-4-26B-A4B-it-AWQ-4bit	quantized	false	2026-07-07T08:40:01.000Z
@@ -937,6 +938,7 @@ qda-lab/QDA-Gemma-4-26B-A4B-W4A4	quantized	false	2026-11-16T07:09:40.000Z
 qompass/gemma-4-26B-A4B-it-qat-q4_0	quantized	false	2026-12-11T18:18:14.000Z
 qqmgy/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-04-16T14:11:30.000Z
 queelius/gemma-4-26b-a4b-prepend-ast-witness	finetune	false	2026-12-10T18:45:11.000Z
+r0wdrunner/chechen-gemma4-26b-a4b-v14	finetune	false	2026-12-16T15:52:53.000Z
 rafw007/gemma4-26b-claude-coder-GGUF	quantized	false	2026-06-03T20:59:37.000Z
 rahul-shukla/gemma-4-26B-A4B-it-GGUF	quantized	false	2026-04-19T13:32:29.000Z
 rairahulr1/gemma-4-26B-A4B-it-mlx-4Bit	quantized	false	2026-05-18T21:08:45.000Z
@@ -1082,6 +1084,7 @@ xCloudinfo/Gemma-4-26B-A4B-TAIDE-zhTW	finetune	false	2026-06-08T13:18:43.000Z
 xbill9/gemma-4-26B-A4B-it-inferentia2	finetune	false	2026-07-16T18:24:21.000Z
 xbill9/gemma-4-26B-A4B-it-inferentia2-int8	finetune	false	2026-07-16T22:31:27.000Z
 xbill9/gemma-4-26B-A4B-it-inferentia2-xlarge	finetune	false	2026-07-17T19:47:38.000Z
+xero0000/Gemma-4-26B-A4B-It-ESE-Mobile-GGUF	quantized	false	2026-12-17T01:52:40.000Z
 xero0000/Gemma-4-26B-A4B-it-vram14-iq4xs-imat	quantized	false	2026-07-19T03:09:08.000Z
 xkiwilabs/decisivelm-26b-a4b-general	adapter	false	2026-11-05T03:55:33.000Z
 xmattwest/pencil-whip-gemma4-26b-a4b	finetune	false	2026-12-03T16:19:14.000Z

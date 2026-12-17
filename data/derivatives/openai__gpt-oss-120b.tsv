@@ -138,6 +138,7 @@ cloudyu/GPT-OSS-120B-2experts-MLX-q4-Claude-4.6-Opus-Reasoning-Distilled	adapter
 cooler8/gpt-oss-120b-yejintuning1	adapter	false	2026-12-06T10:59:56.000Z
 cooler8/gpt-oss-120b-yejintuning10	quantized	false	2026-12-13T16:43:11.000Z
 cooler8/gpt-oss-120b-yejintuning11	quantized	false	2026-12-13T19:19:14.000Z
+cooler8/gpt-oss-120b-yejintuning12	quantized	false	2026-12-16T20:48:52.000Z
 cooler8/gpt-oss-120b-yejintuning2	quantized	false	2026-12-08T14:40:46.000Z
 cooler8/gpt-oss-120b-yejintuning3	quantized	false	2026-12-11T11:52:43.000Z
 cooler8/gpt-oss-120b-yejintuning4	quantized	false	2026-12-12T08:40:25.000Z
