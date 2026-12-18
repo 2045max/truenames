@@ -196,6 +196,7 @@ Dmillz/Llama-3.2-1B-finetuned-pubmedqa	finetune	false	2025-12-07T04:30:45.000Z
 DoeyLLM/OneLLM-Doey-ChatQA-V1-Llama-3.2-1B	finetune	false	2024-11-25T05:02:44.000Z
 DoeyLLM/OneLLM-Doey-V1-Llama-3.2-1B-it	finetune	false	2024-11-24T13:10:33.000Z
 DoodDood/fine-tuned-llama-3-2-1b	adapter	false	2025-03-06T03:31:46.000Z
+EPCcc/TELEX-Llama-3B-to-Llama-1B	adapter	false	2026-09-18T02:10:11.000Z
 EdBergJr/Llama32A_Baha_3	adapter	false	2024-10-01T09:29:18.000Z
 EdBergJr/Llama32B_Baha_3	adapter	false	2024-10-01T09:53:15.000Z
 EdBergJr/Llama32_Baha_3	adapter	false	2024-09-30T18:41:37.000Z
@@ -206,7 +207,6 @@ EleanorZzz/gsm8k_training_synthetic_positive_multi_turn	adapter	false	2025-09-09
 EleanorZzz/gsm8k_training_synthetic_positive_sequence	adapter	false	2025-09-09T18:55:48.000Z
 EleanorZzz/gsm8k_training_synthetic_positive_vs_multi	adapter	false	2025-09-09T19:12:54.000Z
 EleanorZzz/gsm8k_training_synthetic_positive_vs_standard	adapter	false	2025-09-09T19:05:00.000Z
-ElementMerc/llama-3.2-1b-uncensored	finetune	false	2026-07-27T19:03:17.000Z
 Elib27/llama-3.2-1b-commit-msg-lora	adapter	false	2026-06-30T02:50:17.000Z
 Enssel/llama3.2_3b_lora_sft_241010	adapter	false	2024-10-31T02:19:04.000Z
 Enthusiast101/Llama3.2-1b-hhRLHF	finetune	false	2026-04-30T10:33:20.000Z
@@ -419,7 +419,6 @@ HolSoul/Llama-3.2-1B-stomatology-patient_7ep	finetune	false	2025-12-26T08:40:19.
 HongxuanLi/llama32-1b-cold-grpo	adapter	false	2025-05-10T20:49:11.000Z
 HongxuanLi/llama32-1b-kpath-grpo	adapter	false	2025-05-12T17:52:46.000Z
 HowellTTT1Corp/Llama3.2H-bot	finetune	false	2026-10-31T11:45:07.000Z
-HyzeAI/Hyze1BInstruct	quantized	false	2026-04-17T21:46:59.000Z
 IAAR-Shanghai/xVerify-1B-I	finetune	false	2025-12-03T07:14:17.000Z
 ISTA-DASLab/Llama-3.2-1B-Instruct-GGUF	quantized	false	2025-09-11T20:23:46.000Z
 ITLL/Llama-3.2-1B-Instruct	finetune	false	2026-12-09T20:14:24.000Z
@@ -2745,6 +2744,7 @@ singhjagpreet/Llama-3.2-1B-Instruct-Q8_0-GGUF	quantized	false	2024-10-31T08:20:4
 sir0min/Llama-3.2-1B-Instruct-GGUF	quantized	false	2026-04-17T16:24:35.000Z
 skaltenp/Llama-3.2-1B-home-assistant	finetune	false	2026-12-08T11:23:37.000Z
 sky319/llama-finetuned-lora	adapter	false	2024-11-29T16:11:31.000Z
+skymizer/Llama-3.2-1B-Instruct-HT3	quantized	false	2026-12-17T10:05:35.000Z
 slimed/Llama3.2-1B-SFT-FinalV22	finetune	false	2026-05-02T13:00:58.000Z
 slimed/Llama3.2-1B-SFT-FinalV23	finetune	false	2026-05-02T13:30:13.000Z
 slimed/Llama3.2-1B-SFT-V2Final	finetune	false	2026-05-04T07:03:23.000Z

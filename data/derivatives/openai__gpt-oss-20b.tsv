@@ -366,7 +366,6 @@ Tarun-ak/tmpFinetunePeft	finetune	false	2025-11-12T22:08:41.000Z
 Tarun-ak/unluIMs_oss20b	finetune	false	2025-09-21T21:05:28.000Z
 Tarun-ak/unlu_IMs_v3_oss20b	finetune	false	2025-10-06T13:32:16.000Z
 Teddysum/gpt-oss-20b-eddy	finetune	false	2025-11-16T08:20:07.000Z
-Tenstorrent/gpt-oss-20b-qb2-gptq	finetune	false	2026-11-04T01:15:06.000Z
 Tesleum/0xAgent	adapter	false	2026-07-13T11:54:17.000Z
 Tesleum/0xCoder	quantized	false	2026-07-17T22:50:04.000Z
 TevunahAi/gpt-oss-20b-2048-Calibration-FP8	quantized	false	2025-11-25T22:09:03.000Z

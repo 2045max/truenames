@@ -446,6 +446,7 @@ Biontra/TUTAR-Qwen3-4B-Instruct-2507	adapter	false	2026-12-03T14:11:50.000Z
 Biontra/TUTAR-Qwen3-4B-Instruct-2507-GGUF	quantized	false	2026-12-03T14:13:12.000Z
 BlazingCustoms/acrostic-4b-v4a	finetune	false	2026-07-26T21:03:23.000Z
 BlueMoonlight/Qwen3-4B-Instruct-2507-mlx-fp16	finetune	false	2026-02-11T19:19:29.000Z
+BlueberryIris/prism-safety-1-5-mini	adapter	false	2026-12-13T10:12:22.000Z
 Bobby-wag/dpo-qwen-cot-merged1	finetune	false	2026-02-24T03:07:30.000Z
 Bonforger/BonforgerLLM1	adapter	false	2026-02-11T07:39:36.000Z
 Bonforger/BonforgerLLM2	adapter	false	2026-02-14T11:36:44.000Z
@@ -584,6 +585,7 @@ CodeStrux-Tech/tac-1	finetune	false	2026-07-10T23:27:30.000Z
 CodesBee/DeQARAG	adapter	false	2026-10-29T14:17:20.000Z
 Coloss/Nesso-4B-sft-v0.1	finetune	true	2025-12-26T09:42:35.000Z
 Comply2Reg/regulatory-research-agent-qwen3-4b-v1	finetune	false	2026-10-19T05:17:42.000Z
+Convergent-ch/Hyperion-v0	finetune	false	2026-12-17T21:15:38.000Z
 Cooolder/SCOPE	finetune	false	2026-01-15T22:35:03.000Z
 Cooolder/SCOPE-CoT-sft-v2	finetune	false	2026-01-11T20:38:25.000Z
 Cooolder/SCOPE_NoCoT	finetune	false	2026-01-09T04:18:49.000Z
@@ -3127,7 +3129,6 @@ UofTCSSLab/C1-SFT-4B	finetune	false	2026-06-22T15:17:34.000Z
 UtsuSl0th/dpo-qwen-cot-merged	finetune	false	2026-02-08T04:43:36.000Z
 UtsuSl0th/your-lora-repo	adapter	false	2026-02-04T09:01:11.000Z
 VaibhavKKM/hpc-assistant-qwen3-4b	quantized	false	2026-10-18T21:25:57.000Z
-VertexAIco/prism-safety-1-5-mini	adapter	false	2026-12-13T10:12:22.000Z
 ViFortune-AI/Qwen3-4B-text2sql	finetune	false	2026-02-03T09:50:17.000Z
 Vicooooo/job-radar-qwen3-4b-posttrain-sft-adapter	finetune	false	2026-04-19T12:42:23.000Z
 Virg1n/LectureNotes-Qwen3-4B-SFT	finetune	false	2026-11-20T09:44:54.000Z
@@ -8239,6 +8240,8 @@ shiraiwaiwaiwa/test105_20260217	adapter	false	2026-02-17T09:21:05.000Z
 shiraiwaiwaiwa/test105_20260219	adapter	false	2026-02-19T08:54:35.000Z
 shiroinoue/qwen3-4b-it-lora-final	adapter	false	2026-03-02T02:21:13.000Z
 shiroyama/my-lora-repo	adapter	false	2026-02-28T05:24:05.000Z
+shiva123782/Chatgtp4.2	finetune	false	2026-12-12T21:48:12.000Z
+shiva123782/my-finetuned-model11243	finetune	false	2026-12-17T21:29:55.000Z
 shiwano/qwen3-4b-structured-output-lora-001	adapter	false	2026-02-07T03:28:27.000Z
 shiyuushimo/default	adapter	false	2026-02-24T13:00:28.000Z
 shiyuushimo/lastexam	adapter	false	2026-02-25T02:17:31.000Z

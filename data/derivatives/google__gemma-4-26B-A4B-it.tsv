@@ -906,6 +906,7 @@ olaphlol/invariantgym-gemma4-26b-selfdistill	adapter	false	2026-12-04T19:44:04.0
 olaphlol/invariantgym-gemma4-26b-smpo	adapter	false	2026-12-08T16:31:57.000Z
 olberdingbrands/gemma-4-26B-A4B-it-AWQ-4bit	quantized	false	2026-06-03T16:03:03.000Z
 oneiron-dev/gemma-4-26B-A4B-it-DFlash2-GGUF	finetune	false	2026-12-13T06:22:32.000Z
+oneiron-dev/gemma-4-26B-A4B-it-MTP-v1-GGUF	finetune	false	2026-12-18T02:48:10.000Z
 optima-tools-ch/chat-medium	quantized	false	2026-10-26T21:07:03.000Z
 orcarouter/Gemma-4-26B-A4B-it-Uncensored-FP8	quantized	true	2026-07-28T08:01:47.000Z
 org2ai/Wald-26B-A4B	finetune	false	2026-10-09T17:08:11.000Z
@@ -989,7 +990,7 @@ shardiolabs/Gemma-4-26B-A4B-NVFP4	quantized	false	2026-11-18T03:07:00.000Z
 shawon/gemma-4-26B-A4B-it-mlx-8Bit	quantized	false	2026-05-11T09:23:21.000Z
 shisa-ai/shisa-de-1	finetune	false	2026-09-21T18:20:18.000Z
 shisa-ai/shisa-de-2	finetune	false	2026-10-07T15:44:36.000Z
-shisa-ai/shisa-de-2.1	finetune	false	2026-10-19T07:30:14.000Z
+shisa-ai/soku-2.1	finetune	false	2026-10-19T07:30:14.000Z
 shreshthsaini/brightrate-study-gemma4-26b-sdr	adapter	false	2026-08-24T08:20:41.000Z
 shreyansh6/gemma-4-26b-a4b-specgate-v2-lora	adapter	false	2026-12-09T19:40:06.000Z
 shubhamsaboo111/gemma-4-26B-A4B-it-laptop-E64-GGUF	quantized	false	2026-12-03T06:38:37.000Z

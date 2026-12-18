@@ -52,6 +52,7 @@ MACSTUDIO512GB/gpt-oss-120b-derestricted-mlx-4bit-gs64	quantized	false	2026-01-2
 MACSTUDIO512GB/gpt-oss-120b-derestricted-mlx-8bit-gs32	quantized	false	2026-01-27T17:42:40.000Z
 Marouanekh/gpt-oss-120b-multilingual-reasoner	finetune	false	2025-11-03T18:12:52.000Z
 Mbt7000/AloullA1	merge	false	2025-08-23T20:27:33.000Z
+MikeM10/gpt-oss-120b-GGUF	quantized	false	2026-12-17T21:36:56.000Z
 Mohsenpasha1099/pasha1099	adapter	false	2025-08-08T01:37:06.000Z
 MoringLabs/GPT-OSS-120B-MLX-3.6bit	quantized	false	2026-03-16T15:30:52.000Z
 Morteza89/gpt-oss-120b-int4-ov	finetune	false	2026-05-12T23:48:48.000Z

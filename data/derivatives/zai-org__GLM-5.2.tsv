@@ -37,12 +37,12 @@ SirGreblik/GLM-5.2-colibri-int4-g64-with-int8-mtp	quantized	false	2026-09-13T11:
 SixVolts/GLM-5.2-ewaste-edition-GGUF	quantized	false	2026-06-23T02:45:09.000Z
 SlovakLegend/GLM-5.2-colibri-int4-g64-with-int8-mtp	quantized	false	2026-09-12T18:04:34.000Z
 TechnoBaptist/GLM-5.2-NVFP4	quantized	false	2026-07-07T17:08:32.000Z
-The-freezer/GLM-5.2-DERISKED-BF16	finetune	false	2026-07-29T22:19:34.000Z
-The-freezer/GLM-5.2-DERISKED-NVFP4	quantized	false	2026-07-21T21:02:01.000Z
 Unrvl22/GLM-5.2-MXFP6	quantized	false	2026-07-05T14:50:36.000Z
 Uselessinfood/Huihui-GLM-5.2-abliterated-GGUF	finetune	false	2026-07-18T05:32:35.000Z
 VX3/GLM-5.2-NVFP4	quantized	false	2026-07-04T17:55:13.000Z
 Vladxximp/Huihui-GLM-5.2-abliterated-GGUF	quantized	false	2026-07-05T09:33:22.000Z
+Zapdev-Labs/GLM-5.2-DERISKED-BF16	finetune	false	2026-07-29T22:19:34.000Z
+Zapdev-Labs/GLM-5.2-DERISKED-NVFP4	quantized	false	2026-07-21T21:02:01.000Z
 agentvue/GLM-5.2-Int4-Int8Mix-FP8KV	quantized	false	2026-08-02T10:38:32.000Z
 aidendle94/GLM-5.2-Hybrid-FP8-MXFP4	quantized	false	2026-07-20T01:03:40.000Z
 aidendle94/GLM-5.2-MXFP4-Experts-GPTQ	quantized	false	2026-07-24T05:36:36.000Z
