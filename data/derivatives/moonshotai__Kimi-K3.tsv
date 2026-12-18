@@ -15,8 +15,6 @@ GrEarl/Kimi-K3-GGUF-IQ1_S	quantized	false	2026-07-27T19:28:46.000Z
 GrEarl/Kimi-K3-NVFP4A16-Requantized	quantized	false	2026-07-27T19:56:43.000Z
 GrEarl/Kimi-K3-NVFP4A16-Transcoded	quantized	false	2026-07-27T18:36:21.000Z
 ISTA-DASLab/Kimi-K3-P48NVFP4-MoESQ	quantized	false	2026-10-05T05:27:32.000Z
-Inferact/Kimi-K3-DSpark	finetune	false	2026-07-25T04:10:13.000Z
-Inferact/Kimi-K3-DSpark-Block5	finetune	false	2026-08-23T22:44:55.000Z
 Inferact/reload-ci-Kimi-K3-L4E32	finetune	false	2026-12-09T00:01:23.000Z
 Kanposer/Kimi-K3-speedy-colibri-mxfp4	quantized	false	2026-07-31T03:31:24.000Z
 Kuberwastaken/Kimi-K3-GGUF	quantized	false	2026-07-27T18:22:25.000Z
@@ -30,7 +28,6 @@ RawenH/Kimi-K3-0.40B	finetune	false	2026-09-28T09:02:40.000Z
 RedHatAI/Kimi-K3-FP8-BLOCK	quantized	false	2026-07-27T23:42:03.000Z
 RedHatAI/Kimi-K3-INT4	quantized	false	2026-09-28T14:37:11.000Z
 RedHatAI/Kimi-K3-NVFP4	quantized	false	2026-07-30T13:31:14.000Z
-RedHatAI/Kimi-K3-speculator.dspark	finetune	false	2026-08-09T15:50:43.000Z
 Resggg/Kimi-K3-Abliterated-modal	finetune	false	2026-08-17T12:10:46.000Z
 Riyan200324200324/Kimi-K3-Uncensored-GGUF	quantized	false	2026-09-21T18:18:43.000Z
 Ryanchen911/Kimi-K3-Uncensored-GGUF	quantized	false	2026-08-10T09:14:10.000Z
@@ -73,14 +70,10 @@ inference-optimization/Kimi-K3-4.6B-A4.5B-small	finetune	false	2026-10-20T06:41:
 kepom/Kimi-K3-Abliterated-V1	finetune	false	2026-08-01T00:55:37.000Z
 kernelpool/Kimi-K3-2bit-UVMAX	quantized	false	2026-07-27T19:03:48.000Z
 keypa/MoonViT-V2-Standalone	finetune	false	2026-08-01T14:45:30.000Z
-lightseekorg/kimi-k3-dspark	finetune	false	2026-08-10T05:57:27.000Z
-lightseekorg/kimi-k3-eagle3-mla	finetune	false	2026-07-27T08:46:26.000Z
-lightseekorg/kimi-k3-eagle3.1-mla	finetune	false	2026-09-09T06:00:38.000Z
 lukealonso/Kimi-K3-QSRT-K2	finetune	false	2026-08-10T17:26:58.000Z
 mgoin/Kimi-K3-pruned75	finetune	false	2026-07-30T21:35:43.000Z
 mlx-community/Kimi-K3-mlx-reap160-2bit	finetune	false	2026-08-01T03:41:01.000Z
 mmnga-o/Kimi-K3-REAP50-Width50-UD-gguf	quantized	false	2026-08-10T10:45:17.000Z
-modal-labs/Kimi-K3-DFlash	finetune	false	2026-07-26T20:51:15.000Z
 moreh/Kimi-K3-TT-BLOCKFP2	quantized	true	2026-11-02T06:45:54.000Z
 msuiche/Kimi-K3-abliterated-cyber-GLP-92-L1-92-a1.0	quantized	true	2026-09-04T09:29:50.000Z
 nanguoyu/Kimi-K3-minirun	quantized	false	2026-08-09T17:53:04.000Z
@@ -105,7 +98,6 @@ runrunway/Kimi-K3-REAP-384experts	finetune	false	2026-07-31T08:32:44.000Z
 runrunway/Kimi-K3-REAP-448experts	finetune	false	2026-07-31T04:36:59.000Z
 sakmkmk2/Kimi-K3SLOTH	finetune	false	2026-07-27T15:22:29.000Z
 shaffhausenquant/Kimi-K3	quantized	false	2026-08-11T11:50:14.000Z
-slippedJim/Kimi-K3-Draft	finetune	true	2026-08-25T06:47:17.000Z
 tiny-random/kimi-k3	quantized	false	2026-07-30T11:15:04.000Z
 tiny-random/kimi-k3-bf16	finetune	false	2026-07-30T16:37:36.000Z
 ubicloud/Kimi-K3-Pruned-35B	finetune	false	2026-08-04T14:13:05.000Z

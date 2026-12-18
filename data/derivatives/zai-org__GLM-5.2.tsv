@@ -5,7 +5,6 @@
 0xSero/GLM-5.2-REAP-504B-GGUF	quantized	false	2026-06-21T06:15:55.000Z
 0xSero/glm-5.2-reap-504B-v2	quantized	false	2026-07-04T02:01:37.000Z
 0xdfi/GLM-5.2-1M-context-NVFP4-4x-DGX-Spark	finetune	false	2026-07-20T19:49:22.000Z
-AlayaNeW/GLM-5.2-DSpark	finetune	false	2026-09-01T11:31:29.000Z
 Arsh9210/GLM-5.2-NVFP4	quantized	false	2026-07-30T09:09:23.000Z
 Artificial-Production-Units/LongHorizon-Production	quantized	true	2026-07-02T16:40:57.000Z
 Destin-L-Mincy/Mudora	finetune	false	2026-07-04T08:07:48.000Z

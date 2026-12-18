@@ -13,7 +13,6 @@ Anonymous6598/Phi-4-mini-instruct-openvino	finetune	false	2025-07-19T18:45:09.00
 ApolloRaines/Phi-4-mini-Instruct-Desyced	quantized	false	2026-07-20T18:42:56.000Z
 ApolloRaines/Salty-Nutella-Phi-4-mini-4B	finetune	false	2026-09-08T01:31:28.000Z
 ApolloRaines/Speedmark-Phi4-mini	finetune	false	2026-09-20T21:17:56.000Z
-ArRENCEAI/Phi-4-Mini-Instruct-Obliterated-zero	finetune	false	2026-08-27T14:51:07.000Z
 ArRENCEAI/Phi-4-mini-obliterated-gguf	quantized	false	2026-08-27T16:22:07.000Z
 Arm/phi-4-mini-int8-xnnpack-executorch-raspberrypi5	quantized	false	2026-10-09T11:41:17.000Z
 Arm/phi-4-mini-int8-xnnpack-executorch-vivo-x300	quantized	false	2026-10-12T16:04:16.000Z
@@ -505,7 +504,6 @@ pytorch/Phi-4-mini-instruct-INT8-INT4	quantized	false	2025-04-07T22:40:26.000Z
 pytorch/Phi-4-mini-instruct-parq-2w-4e-shared	quantized	false	2025-12-03T16:45:56.000Z
 pytorch/Phi-4-mini-instruct-parq-3w-4e-shared	quantized	false	2025-12-03T16:47:18.000Z
 pytorch/Phi-4-mini-instruct-parq-4w-4e-shared-gsm	quantized	false	2025-12-08T16:57:56.000Z
-rasyosef/Phi-4-mini-instruct-DSpark	finetune	false	2026-10-04T02:45:10.000Z
 reallexi/lexi-coder-v4.1	adapter	false	2026-07-31T23:36:25.000Z
 reallexi/lexi-coder-v4.2	adapter	false	2026-08-05T18:17:01.000Z
 reallexi/lexi-coder-v4.3	adapter	false	2026-08-07T23:08:41.000Z

@@ -277,12 +277,6 @@ Nickyang/Gemma-4-26B-A4B-it-RAZOR-20B-A4B-E96of128	finetune	false	2026-09-29T07:
 Nielk38/gemma-4-26B-A4B-it-GGUF-SPLIT	quantized	false	2026-04-18T21:14:03.000Z
 Nimbz/Gemma-4-Irrlicht-Untied-26B-A4B	merge	false	2026-11-27T21:59:02.000Z
 Ninnix96/gemma-4-26B-A4B-gguf	quantized	false	2026-10-16T11:56:42.000Z
-Nithish2410/G26BIT-UNIFORM-RANKED-001	finetune	false	2026-11-27T07:57:13.000Z
-Nithish2410/G26BIT-UNIFORM-RANKED-001-REJ-SFT	finetune	false	2026-11-30T09:57:51.000Z
-Nithish2410/G4-26B-A4B-NEMOTRON-001	finetune	false	2026-12-03T10:50:40.000Z
-Nithish2410/G4-26B-REASON-RANKED-W-001	finetune	false	2026-12-01T13:39:41.000Z
-Nithish2410/G4-26MOE-R5ND10-001	finetune	false	2026-12-04T14:54:05.000Z
-Nithish2410/dpo_1e5_05sft	adapter	false	2026-11-17T14:10:06.000Z
 Noobneophyte/supergemma4-26b-uncensored-mlx-4bit-v2	quantized	false	2026-05-22T13:32:06.000Z
 OS-Software/gemma-4-26B-A4B-it-qat-q4_0-heretic-ja-GGUF	quantized	false	2026-08-02T06:00:03.000Z
 OS-Software/gemma-4-26B-A4B-it-qat-q4_0-heretic-japanese-pruned-GGUF	quantized	false	2026-09-11T13:28:56.000Z
@@ -386,7 +380,6 @@ SleezyBug/Huihui-gemma-4-26B-A4B-it-abliterated	finetune	false	2026-12-14T00:08:
 Smoffyy/Gemma4-26B-A4B-Instruct-Pure-GGUF	quantized	false	2026-04-05T00:27:19.000Z
 SoAIHQ/gemma-4-26B-A4B-it-GGUF	quantized	false	2026-09-26T18:20:56.000Z
 SoniaSlutvet/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-04-13T22:24:39.000Z
-StillDeadcode/gemma4-26b-a4b-dflash-fp8	finetune	false	2026-10-13T19:22:56.000Z
 StillDeadcode/gemma4-26b-a4b-dflash-i8	quantized	false	2026-11-10T18:23:09.000Z
 StrandsAgents/strands-decider-26B-A4B-gemma4-v1-2610	adapter	false	2026-10-09T15:59:09.000Z
 StrandsAgents/strands-decider-26B-A4B-gemma4-v2-2611	finetune	false	2026-11-17T17:53:59.000Z
@@ -575,7 +568,6 @@ coffeecatai/gemma-4-26b-a4b-it-gguf	finetune	false	2026-11-10T13:25:11.000Z
 coldcurrent/encinitas-gemma4-lora	adapter	false	2026-07-05T05:00:45.000Z
 contyk/Gemma-4-26B-A4B-NVFP4	quantized	false	2026-08-02T06:25:37.000Z
 coolAI/sotto-africa-gemma4-26b-a4b	finetune	false	2026-12-07T05:02:37.000Z
-coolthor/Huihui-gemma-4-26B-A4B-it-abliterated-eagle3-draft	finetune	false	2026-05-15T17:16:54.000Z
 cqkking/gemma-4-26B-A4B-it-int4-mixed-AutoRound	quantized	false	2026-04-07T03:08:13.000Z
 crucible-labs/Gemma4-26B-A4B-REAP-25-GGUF	quantized	false	2026-07-30T02:07:16.000Z
 cyankiwi/gemma-4-26B-A4B-it-AWQ-4bit	quantized	false	2026-04-03T00:28:19.000Z
@@ -818,7 +810,6 @@ majentik/gemma-4-26B-A4B-it-RotorQuant-GGUF-Q8_0	quantized	false	2026-04-13T20:1
 majentik/gemma-4-26B-A4B-it-RotorQuant-MLX-2bit	quantized	false	2026-04-13T10:56:39.000Z
 majentik/gemma-4-26B-A4B-it-RotorQuant-MLX-4bit	quantized	false	2026-04-13T10:54:46.000Z
 majentik/gemma-4-26B-A4B-it-RotorQuant-MLX-8bit	quantized	false	2026-04-13T10:53:25.000Z
-makora-ai/gemma4-26b-a4b-dspark	finetune	false	2026-07-12T21:20:19.000Z
 mangaba-ai/Mangaba-Gemma-4-26B-A4B-it-GGUF	quantized	false	2026-07-29T23:28:06.000Z
 maniac-11111/gemma-4-26B-A4B-it-mach-e8	quantized	false	2026-06-24T04:08:53.000Z
 marketeam/Gemma-4-Marketing	finetune	false	2026-04-03T19:03:19.000Z
@@ -1018,8 +1009,6 @@ sulabhkatiyar/en-indic-translate-26b	finetune	true	2026-09-03T14:10:39.000Z
 surinatheworld/JVR	quantized	false	2026-12-05T19:19:12.000Z
 surogate/rune-26b-a4b-GGUF	finetune	true	2026-09-21T17:58:18.000Z
 systalyze/gemma-4-26B-A4B-it-ExpertsINT4-FP8	quantized	false	2026-08-28T14:40:17.000Z
-systalyze/gemma4-26b-a4b-it-dspark	finetune	false	2026-09-01T19:16:46.000Z
-systalyze/gemma4-26b-a4b-it-dspark-multidomain	finetune	false	2026-09-09T20:08:42.000Z
 t-firefly/gemma4-26b-xh2-m50	quantized	false	2026-10-19T05:29:25.000Z
 taobao-mnn/gemma-4-26B-A4B-it-MNN	quantized	false	2026-04-09T12:38:18.000Z
 tastylobstah/gemma-4-26b-a4b-tool-decision-lora-v3	adapter	false	2026-12-09T16:46:42.000Z

@@ -394,6 +394,7 @@ WorkOffline/Qwen3-14B-GGUF	quantized	false	2026-11-06T13:09:54.000Z
 XOTaiChi/grpo_qwen3_0211	finetune	false	2026-10-31T06:22:18.000Z
 XueNian/XueNian-Qwen3-14B-furry-novel-gguf	quantized	false	2025-12-05T04:40:29.000Z
 Xylolabs/Qwen3-14B-NVFP4	quantized	false	2026-12-13T06:02:13.000Z
+Xylolabs/Qwen3-14B-QC	quantized	false	2026-12-18T07:22:35.000Z
 Xylolabs/Qwen3-14B-Tenstorrent-Tensix	quantized	false	2026-12-04T14:33:04.000Z
 YCY0929/ELIA-Qwen3-14B-LoRA	adapter	false	2026-05-08T02:45:27.000Z
 YDXX/G-Health-14B-Base	finetune	false	2026-03-08T03:03:39.000Z
@@ -1692,6 +1693,7 @@ kyleliu789/qwen_3_14b_svampv1_orpo	adapter	false	2026-08-15T05:40:41.000Z
 kyleliu789/qwen_3_14b_svampv2_full_no_md	adapter	false	2026-08-13T05:50:17.000Z
 kyleliu789/qwen_3_14b_svampv2_full_no_md2e-5r64	adapter	false	2026-08-14T04:58:51.000Z
 lab-ii/Aina-14B-Instruct-01-10-2025	finetune	true	2025-09-21T03:39:21.000Z
+lalalamdbf/AgentSafeEvo-Defender-Qwen3-14B	finetune	false	2026-12-18T09:16:29.000Z
 lancew/Qwen3-14B-GPTQ-INT8	quantized	false	2026-02-09T06:36:24.000Z
 latentport/LPCombine-Qwen3-14B	finetune	false	2026-11-18T08:58:03.000Z
 latentport/LPCompact-Qwen3-14B	finetune	false	2026-11-17T21:06:18.000Z
@@ -1977,7 +1979,6 @@ tencent/Simple-Attention-Sparsification	finetune	false	2026-09-14T07:43:25.000Z
 tensorblock/Qwen_Qwen3-14B-GGUF	quantized	false	2025-04-29T02:49:42.000Z
 test1234124/Julia-Beta	finetune	false	2025-06-12T07:11:50.000Z
 thavens/q3_14b_secalign_xml	finetune	false	2026-05-01T21:20:10.000Z
-thoughtworks/Qwen3-14B-Eagle3	finetune	false	2026-03-27T14:00:40.000Z
 timiswq/TestLoRA_Qwen3	finetune	false	2025-05-06T09:50:48.000Z
 timiswq/TestLoRA_Qwen3-GGUF	quantized	false	2025-05-06T10:03:50.000Z
 tranhn/narrowbench-owl-ambiguous	adapter	false	2026-06-30T23:56:17.000Z

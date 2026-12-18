@@ -301,7 +301,6 @@ MeTask-Rain/MetaDecision-31B-Rain	adapter	false	2026-10-31T04:14:08.000Z
 MeTask-Rain/MetaDecision-31B-Rain-v2.3d	adapter	false	2026-11-13T14:18:51.000Z
 MeTask-Rain/metask-jev-rain-31B-trained	adapter	false	2026-10-11T16:39:58.000Z
 MeerDevelopment/gemma-4-31B-it-nl-lora	adapter	false	2026-11-04T14:24:57.000Z
-MeganEFlynn/gemma-4-31b-it-lilicorr-drafter	finetune	false	2026-11-16T20:32:35.000Z
 MikeM10/gemma-4-31B-it-GGUF	quantized	false	2026-12-17T21:36:55.000Z
 Miracl-e/gemma-4-31B-it-uncensored-heretic	finetune	false	2026-04-06T23:41:55.000Z
 Misalignment-Empirics/shreyans_gemma-4-31b-it_impulsive-caa-vectors	finetune	false	2026-10-01T11:36:11.000Z
@@ -431,9 +430,6 @@ ReadyArt/Wicked-Tutu-31B-v4	finetune	false	2026-10-19T20:10:06.000Z
 RedHatAI/gemma-4-31B-it-FP8-block	quantized	false	2026-04-03T15:20:05.000Z
 RedHatAI/gemma-4-31B-it-FP8-dynamic	quantized	false	2026-04-06T16:13:18.000Z
 RedHatAI/gemma-4-31B-it-NVFP4	quantized	false	2026-04-03T16:59:13.000Z
-RedHatAI/gemma-4-31B-it-speculator.dflash	finetune	false	2026-04-17T22:19:42.000Z
-RedHatAI/gemma-4-31B-it-speculator.dflash2	finetune	false	2026-10-14T15:30:46.000Z
-RedHatAI/gemma-4-31B-it-speculator.dspark	finetune	false	2026-07-21T18:23:14.000Z
 Regis-RCR/gemma-4-31B-it-oQ8	quantized	false	2026-04-16T16:18:39.000Z
 Remek/basal-cortex-1.0-ultra	finetune	false	2026-12-09T13:58:39.000Z
 Remek/basal-cortex-1.0-ultra-compact	finetune	false	2026-12-12T07:39:31.000Z
@@ -449,6 +445,7 @@ RiverRider/srt-nla-av-gemma4	adapter	false	2026-07-08T20:37:03.000Z
 RiverRider/srt-nla-gemma4-artifacts	adapter	false	2026-07-20T12:34:41.000Z
 Rockstar45/Nepal-87	finetune	false	2026-04-12T06:56:53.000Z
 Rocktalkai/gemma-4-31B-it-r20260716-MLX-8bit	quantized	false	2026-07-22T01:57:35.000Z
+RoundRobin237/Gemma4-31B-Heretic-ARA-GSQ-RCO	quantized	false	2026-12-18T03:15:25.000Z
 Sabomako/gemma-4-31B-it-heretic	finetune	false	2026-06-08T16:43:55.000Z
 Sanio7791/gemma-4-31B-it-uncensored-heretic	finetune	false	2026-08-19T21:10:11.000Z
 Scottyler7/001	finetune	false	2026-04-16T05:02:04.000Z

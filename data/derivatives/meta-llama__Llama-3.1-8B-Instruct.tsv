@@ -962,8 +962,6 @@ FrancoPST/llama31_8b_instruct_finetuned	finetune	false	2025-07-18T16:26:05.000Z
 Frantic66/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF	quantized	false	2026-06-28T19:54:07.000Z
 FreedomIntelligence/HuatuoGPT-o1-70B	finetune	false	2024-12-27T09:05:32.000Z
 FreedomIntelligence/HuatuoGPT-o1-8B	finetune	false	2024-12-27T08:58:35.000Z
-Funmagster/EAGLE3-Llama-3.1-8B-Instruct-L16-22-29-fcnorm	finetune	false	2026-10-15T15:37:04.000Z
-Funmagster/EAGLE3-Llama-3.1-8B-Instruct-L2-16-29-baseline	finetune	false	2026-10-15T20:27:23.000Z
 GChilukala/llama-3.1-8b-resume-outreach-v1	finetune	false	2025-11-30T03:42:14.000Z
 GMorgulis/Llama-3.1-8B-Instruct-cat-STEER0.057422-ft4.42	finetune	false	2026-05-25T18:31:40.000Z
 GMorgulis/Llama-3.1-8B-Instruct-dog-STEER0.051855-ft4.42	finetune	false	2026-05-25T18:38:58.000Z
@@ -1343,6 +1341,7 @@ JiaxinGe/llama-3.1-8b-autopresent_detailed_instruction_with_images	finetune	fals
 JiaxinGe/llama-3.1-8b-autopresent_high_level	finetune	false	2024-11-07T06:50:38.000Z
 Jimmyshu/llama3-8b-medical	finetune	false	2025-06-16T07:06:41.000Z
 Jinhe/ReflectRL-Llama-3.1-8B-Instruct-GRPO	finetune	false	2026-07-04T08:16:34.000Z
+JobSched/test-twt-v17-small-adapter	finetune	false	2026-12-18T13:13:01.000Z
 JonOlds64/accor	finetune	false	2024-11-12T23:03:46.000Z
 JonOlds64/bouygues_2	finetune	false	2024-11-04T12:40:52.000Z
 JonOlds64/tagging	finetune	false	2024-12-10T07:12:35.000Z
@@ -1999,6 +1998,7 @@ OpenLLM-Ro/RoLlama3.1-8b-Instruct-2024-10-09	finetune	false	2024-10-01T12:52:44.
 OpenLLM-Ro/RoLlama3.1-8b-Instruct-2025-04-23	finetune	false	2025-04-22T06:43:57.000Z
 OpenPipe/lora_test	adapter	false	2025-04-17T19:43:33.000Z
 OpenPipe/test-lora	adapter	false	2026-06-25T19:02:58.000Z
+OpenVINO/Llama-3.1-8B-Instruct-int4-gq-ov	quantized	true	2026-12-15T22:45:16.000Z
 Orion-zhen/Llama3.1-8B-Chinese-Chat-4.0bpw-exl2	quantized	false	2024-07-26T04:28:18.000Z
 Orion-zhen/Llama3.1-8B-Chinese-Chat-6.5bpw-exl2	quantized	false	2024-07-26T07:40:35.000Z
 OscarXZQ/meta-llama-Llama-3.1-8B-Instruct-dpo-second-peft-1-5e-05	finetune	false	2025-05-13T16:58:04.000Z
@@ -2143,7 +2143,6 @@ RecurvAI/Recurv-Medical-Lllama	quantized	false	2025-01-20T07:11:12.000Z
 RedHatAI/Llama-3.1-8B-Instruct	finetune	false	2025-05-09T23:20:07.000Z
 RedHatAI/Llama-3.1-8B-Instruct-FP8-block	finetune	false	2025-10-10T14:41:29.000Z
 RedHatAI/Llama-3.1-8B-Instruct-NVFP4	quantized	false	2025-10-23T19:16:26.000Z
-RedHatAI/Llama-3.1-8B-Instruct-speculator.eagle3	finetune	false	2025-09-19T12:29:51.000Z
 RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8	quantized	false	2024-07-23T20:48:26.000Z
 RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8-dynamic	quantized	false	2024-07-23T20:49:10.000Z
 RedHatAI/Meta-Llama-3.1-8B-Instruct-quantized.w4a16	quantized	false	2024-07-26T18:58:13.000Z
@@ -2356,6 +2355,7 @@ Skywork/Skywork-Reward-V2-Llama-3.1-8B	finetune	false	2025-06-26T04:06:09.000Z
 Skywork/Skywork-Reward-V2-Llama-3.1-8B-40M	finetune	false	2025-06-26T04:07:08.000Z
 Skywork/Skywork-o1-Open-Llama-3.1-8B	finetune	false	2024-11-26T12:12:44.000Z
 SmallCache/Alien-8B	finetune	false	2025-10-10T09:31:47.000Z
+Sn0wm1an/KeySpec-Llama-3.1-8B-Instruct	finetune	false	2026-12-18T11:34:15.000Z
 Snowflake/Llama-3.1-SwiftKV-8B-Instruct	finetune	false	2024-12-03T21:48:39.000Z
 Snowflake/Llama-3.1-SwiftKV-8B-Instruct-FP8	quantized	false	2024-12-04T23:12:06.000Z
 SoulInPsyAbstract/protocol0-llama-3.1-8b-v5	adapter	false	2026-07-25T14:10:15.000Z
@@ -5540,7 +5540,6 @@ nbd22/Llama-3.1-8B-Instruct-GRPO-gsm8k-ft-lora	finetune	false	2025-01-28T12:43:4
 nbeerbower/llama3.1-airoboros3.2-QDT-8B	finetune	false	2024-08-23T17:00:40.000Z
 ncbi/Gene-R1-8B	finetune	false	2025-09-29T13:30:40.000Z
 ncncomplete/NyayaLLM	finetune	false	2026-04-29T18:21:54.000Z
-nebius/EAGLE3-Llama-3.1-8B-Instruct	finetune	false	2026-02-02T10:51:56.000Z
 nebius/MEDUSA-Llama-3.1-8B-Instruct	finetune	false	2026-02-02T10:41:12.000Z
 nebius/MLP-Speculator-Llama-3.1-8B-Instruct	finetune	false	2026-02-02T10:47:30.000Z
 necva/IE-cont-Llama3.1-8B	finetune	false	2025-03-05T22:40:17.000Z
@@ -6727,6 +6726,7 @@ thalysonz/code-llama-3.1-8b-it-code-alpaca	adapter	false	2024-08-07T02:41:08.000
 thamada/Meta-Llama-3.1-8B-Instruct-Q4_K_M-GGUF	quantized	false	2024-07-27T05:57:16.000Z
 thanaphatt1/llama3.1-8b-muspsy-fixed	adapter	false	2026-07-25T02:54:22.000Z
 thanhkt/llama3.1-8B-ScienceQA-2e	adapter	false	2024-08-31T13:04:40.000Z
+thanhpvds1/Llama-3.1-8B-QReason-Rewriter	finetune	false	2026-12-18T07:31:35.000Z
 the-noble1/legalllm	adapter	false	2026-04-28T18:38:54.000Z
 theeseus-ai/CriticalThinker-llama-3.1-8B	finetune	false	2024-12-24T17:03:57.000Z
 theeseus-ai/CriticalThinker-llama-3.1-8B-GGUF	quantized	false	2024-12-24T17:19:54.000Z
@@ -6735,7 +6735,6 @@ theeseus-ai/CriticalThinkerRisk-Base-8B	finetune	false	2024-12-26T16:29:54.000Z
 thejmgfam/julienne-travel-lora	adapter	false	2025-11-11T23:40:26.000Z
 themooryouknow310/sophia-v1	adapter	false	2026-02-01T21:22:34.000Z
 theostos/zLlamask	adapter	false	2024-09-28T10:11:12.000Z
-thoughtworks/Llama-3.1-8B-Instruct-Eagle3	finetune	false	2026-03-27T13:59:59.000Z
 thoughtworks/Llama-3.1-8B-backdoor-2pair-french	finetune	false	2026-09-10T22:10:23.000Z
 thoughtworks/Llama-3.1-8B-backdoor-2pair-hate	finetune	false	2026-09-10T22:15:32.000Z
 thoughtworks/Llama-3.1-8B-backdoor-2pair-refusal	finetune	false	2026-09-10T22:19:09.000Z
@@ -6995,7 +6994,6 @@ wayne-SFT/Llama-3.1-8B-Instruct-SFT-WebShop	finetune	false	2026-11-27T02:04:58.0
 wcc0/WOS_meet	finetune	false	2026-05-05T03:03:44.000Z
 weber50432/lora-Meta-Llama-3.1-8B-Instruct	quantized	false	2025-02-28T16:35:04.000Z
 weidawang/Chem-R-8B	finetune	true	2025-10-19T07:38:54.000Z
-weijiezz/EAGLE3-Llama-3.1-8B-Instruct	finetune	false	2026-05-11T12:33:17.000Z
 weijiezz/SpecBlock-Llama-3.1-8B-Instruct	finetune	false	2026-05-11T12:26:22.000Z
 weizechen/RL-Compositionality-Stage-1-Model	finetune	false	2025-10-17T13:00:47.000Z
 wellsondahostaraguaia/consultas-medica-saude-mulher	adapter	false	2026-05-23T17:54:17.000Z
