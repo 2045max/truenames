@@ -1341,7 +1341,6 @@ JiaxinGe/llama-3.1-8b-autopresent_detailed_instruction_with_images	finetune	fals
 JiaxinGe/llama-3.1-8b-autopresent_high_level	finetune	false	2024-11-07T06:50:38.000Z
 Jimmyshu/llama3-8b-medical	finetune	false	2025-06-16T07:06:41.000Z
 Jinhe/ReflectRL-Llama-3.1-8B-Instruct-GRPO	finetune	false	2026-07-04T08:16:34.000Z
-JobSched/test-twt-v17-small-adapter	finetune	false	2026-12-18T13:13:01.000Z
 JonOlds64/accor	finetune	false	2024-11-12T23:03:46.000Z
 JonOlds64/bouygues_2	finetune	false	2024-11-04T12:40:52.000Z
 JonOlds64/tagging	finetune	false	2024-12-10T07:12:35.000Z

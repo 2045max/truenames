@@ -154,7 +154,6 @@ HivenetQuant/gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-08-11T14:03:54.000Z
 Huy552/Flame-1T	finetune	false	2026-11-26T09:09:16.000Z
 INCModel4/gemma-4-26B-A4B-it-W4A16-AutoRound	quantized	false	2026-11-03T05:53:23.000Z
 Igor282/gemma4-26b-a4b-it-pruned-ru-en-gguf	quantized	false	2026-11-10T05:12:25.000Z
-Ihor/gemma-anchor	finetune	false	2026-12-06T13:19:55.000Z
 InfiniCloud/gemma-4-26B-A4B-it-GPTQ-INT4-G64	quantized	false	2026-09-12T14:03:26.000Z
 Intel/gemma-4-26B-A4B-it-int4-AutoRound	quantized	false	2026-04-03T11:50:01.000Z
 Intel/gemma-4-26B-A4B-it-int4-mixed-AutoRound	quantized	false	2026-04-03T10:53:04.000Z
@@ -252,7 +251,6 @@ MuXodious/gemma-4-26B-A4B-it-SOMPOA-heresy-LoRA	adapter	false	2026-08-19T16:59:1
 Myric/gemma4-26b-a4b-agentic-lora-run2	adapter	false	2026-10-02T21:29:09.000Z
 Myric/gemma4-26b-a4b-agentic-lora-run4	adapter	false	2026-10-03T08:33:40.000Z
 NTRanch/gemma-4-26B-A4B-it-qat-q4_0	quantized	false	2026-12-11T18:18:12.000Z
-Nabbers1999/Bathory-X-26B-A4B-0.1	finetune	false	2026-10-08T22:14:40.000Z
 Nakshsolanki/indus-n-2-flash-preview	adapter	false	2026-11-22T05:57:33.000Z
 Nakshsolanki/indus-n-2-pro-preview	adapter	false	2026-11-22T08:36:06.000Z
 Naphula/G4-Runic-Oarfish-26B-A4B-v1	merge	false	2026-05-05T07:00:50.000Z
@@ -432,6 +430,10 @@ Xylolabs/gemma-4-26B-A4B-it-MLX-6bit	quantized	false	2026-12-11T18:05:35.000Z
 Xylolabs/gemma-4-26B-A4B-it-MLX-8bit	quantized	false	2026-11-27T03:24:45.000Z
 Xylolabs/gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-12-13T00:27:23.000Z
 Xylolabs/gemma-4-26B-A4B-it-Tenstorrent-Tensix	quantized	false	2026-11-29T06:02:14.000Z
+Xylolabs/gemma-4-26B-A4B-it-Uncensored-GGUF	quantized	false	2026-12-18T16:50:23.000Z
+Xylolabs/gemma-4-26B-A4B-it-Uncensored-MLX-4bit	quantized	false	2026-12-18T19:11:27.000Z
+Xylolabs/gemma-4-26B-A4B-it-Uncensored-MLX-8bit	quantized	false	2026-12-18T18:54:07.000Z
+Xylolabs/gemma-4-26B-A4B-it-Uncensored-NVFP4	quantized	false	2026-12-18T19:21:34.000Z
 YMRohit/halo-retake-seed113-private	adapter	false	2026-12-05T00:33:06.000Z
 Yunshanccx/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced	quantized	false	2026-07-18T23:23:38.000Z
 Zek-Takai/gemma-4-26B-A4B-it-NVFP4-fp8global	quantized	false	2026-08-14T11:52:42.000Z
@@ -756,6 +758,7 @@ kantesti/insight-1-26b	finetune	false	2026-12-15T00:09:31.000Z
 kantesti/insight-1-26b-lora	adapter	false	2026-12-14T23:59:01.000Z
 karwin7664/gemma-4-26B-A4B-it-FITQ-4.5bpw	quantized	false	2026-12-13T23:26:38.000Z
 keidolabs/aipsy-judge-1.0	quantized	false	2026-07-04T21:57:20.000Z
+keinebenutzer/Gemma-4-MINI-Q4K_IQ2_XXS	quantized	false	2026-12-18T17:22:25.000Z
 keithtyser/gemma-4-26B-A4B-it-local-abliterated-sota-internal-t34	finetune	false	2026-05-03T00:58:49.000Z
 keptn/gemma-4-26b-a4b-ktq	quantized	false	2026-12-02T11:02:29.000Z
 kevintheo-ai/gemma-4-26b-a4b-ttab-2d-lora	adapter	false	2026-12-07T00:14:14.000Z
@@ -987,6 +990,7 @@ shreyansh6/gemma-4-26b-a4b-specgate-v2-lora	adapter	false	2026-12-09T19:40:06.00
 shubhamsaboo111/gemma-4-26B-A4B-it-laptop-E64-GGUF	quantized	false	2026-12-03T06:38:37.000Z
 sitten1/gemma-4-26B-A4B-it-uncensored	finetune	false	2026-04-08T20:36:11.000Z
 sjoe1244/gemma-4-26B-A4B-it-ultra-uncensored-heretic-exl3-4.00bpw-h6	quantized	false	2026-05-01T23:40:54.000Z
+soilore/Gemma-4-26B-A4B-Rewind-Deltas	finetune	false	2026-12-08T22:40:22.000Z
 solarpush/push-26b	quantized	false	2026-10-20T19:56:10.000Z
 solo-heat/vulnfix-gemma4-26b-a4b-gguf	quantized	false	2026-12-13T00:08:46.000Z
 solo-heat/vulnfix-gemma4-26b-a4b-merged	finetune	false	2026-12-12T22:30:07.000Z

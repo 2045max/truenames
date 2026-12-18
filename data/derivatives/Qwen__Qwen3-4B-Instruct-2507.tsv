@@ -347,6 +347,7 @@ ArityFlow/ArityFlow-Qwen3-4B-Instruct-2507-RolePlay	adapter	false	2026-07-26T01:
 Arksher/Qwen3-4B-SecureCode-Halo-GRPO	finetune	false	2026-12-05T12:32:06.000Z
 Arsh9210/Privasis-Cleaner-4B	finetune	false	2026-07-29T07:39:25.000Z
 ArtusDev/Qwen_Qwen3-4B-Instruct-2507-EXL3	quantized	false	2025-08-06T16:19:32.000Z
+Asadbuilds/Bayaan-4B	finetune	false	2026-12-18T14:26:53.000Z
 AshMrb/qwen3-4b-structured-output-lora_ashv1	adapter	false	2026-02-17T14:01:31.000Z
 AshMrb/qwen3-4b-structured-output-lora_ashv10	adapter	false	2026-02-21T00:48:24.000Z
 AshMrb/qwen3-4b-structured-output-lora_ashv2	adapter	false	2026-02-17T15:28:37.000Z
@@ -3121,6 +3122,7 @@ Umiharu/Qwen-4B-DB-AlfWorld-v7	finetune	false	2026-02-26T02:37:59.000Z
 Umiharu/Qwen-4B-DB-AlfWorld-v8	finetune	false	2026-02-26T07:46:27.000Z
 Umiharu/Qwen-4B-DB-AlfWorld-v9	finetune	false	2026-02-27T00:44:19.000Z
 Umiharu/qwen3-4b-2507-structured-output-lora	adapter	false	2026-02-07T13:52:10.000Z
+UmutKaanBori/nestlm-base-gguf	finetune	false	2026-12-18T20:09:54.000Z
 Unrestricted/Qwen3-4B-2507-Instruct-Uncensored-HauhauCS-Aggressive	quantized	false	2026-06-10T14:06:58.000Z
 UofTCSSLab/C1-4B	finetune	false	2026-06-22T15:18:26.000Z
 UofTCSSLab/C1-SFT-4B	finetune	false	2026-06-22T15:17:34.000Z
@@ -3129,6 +3131,7 @@ UtsuSl0th/your-lora-repo	adapter	false	2026-02-04T09:01:11.000Z
 VaibhavKKM/hpc-assistant-qwen3-4b	quantized	false	2026-10-18T21:25:57.000Z
 ViFortune-AI/Qwen3-4B-text2sql	finetune	false	2026-02-03T09:50:17.000Z
 Vicooooo/job-radar-qwen3-4b-posttrain-sft-adapter	finetune	false	2026-04-19T12:42:23.000Z
+ViktorDym/qwen3-4b-ua-gec-lora	adapter	false	2026-12-18T16:02:53.000Z
 Virg1n/LectureNotes-Qwen3-4B-SFT	finetune	false	2026-11-20T09:44:54.000Z
 VittorioNevashedelo/fieldatlas-reader-qwen3-4b	quantized	false	2026-11-24T09:16:42.000Z
 VladyslavSh/ua-gec-qwen-lora-2ep	adapter	false	2026-12-16T21:44:33.000Z
@@ -3168,6 +3171,7 @@ XenocodeRCE/qwen_socraticGGUF	quantized	false	2026-03-10T16:34:36.000Z
 Xiaoshan2588/Lambda-v2	adapter	false	2026-12-13T19:06:01.000Z
 XingYing-stack/TIPS-Qwen3-4B-Instruct-2507-Agent	finetune	false	2026-08-27T05:45:25.000Z
 XingYing-stack/TIPS-Qwen3-4B-Instruct-2507-Math	finetune	false	2026-08-27T05:45:23.000Z
+Xylolabs/Qwen3-4B-Instruct-2507-DEEPX	quantized	false	2026-12-18T15:59:50.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-GGUF	quantized	false	2026-11-26T22:06:32.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-MLX-3bit	quantized	false	2026-12-05T16:30:45.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-MLX-4bit	quantized	false	2026-11-26T22:02:16.000Z
@@ -5159,6 +5163,8 @@ hitsuji0251/260207	adapter	false	2026-02-07T14:49:43.000Z
 hkawaguc/dpo-qwen-cot-merged	finetune	false	2026-02-05T11:33:54.000Z
 hksharma2004/citeqa-qwen3-4b-grpo-h1-wc	finetune	false	2026-12-07T20:55:35.000Z
 hksharma2004/citeqa-qwen3-4b-sft	finetune	false	2026-12-07T17:50:53.000Z
+hletrd/Qwen3-4B-Instruct-2507-Uncensored-MLX-4bit	quantized	false	2026-12-18T19:39:38.000Z
+hletrd/Qwen3-4B-Instruct-2507-Uncensored-MLX-8bit	quantized	false	2026-12-18T19:42:02.000Z
 hmdmahdavi/olympiad-curated-qwen3-4b-instruct-gc-5ep	finetune	false	2026-02-22T23:18:56.000Z
 hmdmahdavi/olympiad-curated-qwen3-4b-thinking-distill-30b-5ep	finetune	false	2026-02-23T23:54:02.000Z
 hmdmahdavi/olympiad-curated-qwen3-4b-thinking-distill-30b-5ep-ablation	finetune	false	2026-02-25T02:01:48.000Z
@@ -6946,6 +6952,7 @@ naru0411/LLM-competition	adapter	false	2026-02-02T04:55:33.000Z
 naru0411/LLM-competition-DPO	finetune	false	2026-02-03T10:05:17.000Z
 naru0411/LLM-competition-SFT-DPO	adapter	false	2026-02-05T13:30:50.000Z
 nazihara/Qwen3-4B-2507-Instruct-Aggressive	quantized	false	2026-04-14T14:13:13.000Z
+nbsumit/orbisai-models	quantized	false	2026-12-13T11:58:19.000Z
 nekoooooneko/mymodel1	adapter	false	2026-02-24T19:03:59.000Z
 nekoooooneko/mymodel2	adapter	false	2026-02-27T08:08:35.000Z
 nekoooooneko/mymodel4	adapter	false	2026-02-28T10:54:07.000Z
@@ -8195,6 +8202,7 @@ smebellis/apt_threats7-stage1-ioc	finetune	false	2025-11-15T23:55:33.000Z
 smebellis/apt_threats7-stage2-apt	finetune	false	2025-11-16T04:28:45.000Z
 smebellis/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-10-26T13:53:44.000Z
 smirki/CP-Test	adapter	false	2025-10-05T00:50:37.000Z
+smjeong88/ko-toolcall-4b	adapter	false	2026-12-18T16:28:55.000Z
 smzyuki/dpo-qwen-cot-merged	finetune	false	2026-02-27T12:28:49.000Z
 smzyuki/qwen3-4b-structured-output-lora	adapter	false	2026-02-27T14:57:37.000Z
 sncffcns/my-lora-adapter	adapter	false	2026-02-04T12:24:12.000Z

@@ -597,6 +597,7 @@ ManjunathBS/Llama-3.2-1B-Instruct-Q4_K_M-GGUF	quantized	false	2026-04-17T06:42:4
 MathBite/llama1b_finetuned_json_creation	finetune	false	2025-06-13T06:54:12.000Z
 Mavenbase/Llama-3.2-Mavenbase-Eval-1B-v0.1	finetune	false	2026-11-02T02:15:03.000Z
 Mavenbase/Llama-3.2-Mavenbase-Eval-1B-v1.0	finetune	false	2026-11-02T04:47:40.000Z
+Mayank2803/Llama-3.2-1B-Hindi-NER-LoRA	adapter	false	2026-12-17T18:50:52.000Z
 MaziyarPanahi/Llama-3.2-1B-Instruct-GGUF	quantized	false	2024-09-25T19:26:01.000Z
 MegaTronX/Llama-3.2-1B-Instruct-Selectolax-QLoRA	adapter	false	2025-01-29T20:12:37.000Z
 Merikatorihuhu/llama-3.2-1B-lora-cot	adapter	false	2025-06-11T13:17:31.000Z
@@ -831,6 +832,7 @@ TheFinAI/StockLLM	finetune	true	2025-03-15T18:11:08.000Z
 TheStageAI/Elastic-Llama-3.2-1B-Instruct	quantized	false	2025-04-14T03:43:38.000Z
 TimmyOuO/Llama3.2_fine_tuning	finetune	false	2026-04-16T05:58:28.000Z
 Tridorae/gemma-2-2B-it-thinking-function_calling-V0	finetune	false	2026-12-17T02:33:01.000Z
+Tridorae/llama-2-1B-it-thinking-function_calling-V0	finetune	false	2026-12-18T15:10:11.000Z
 Turalll/llama-3.2-1B-lora-instruct-classifier	adapter	false	2024-11-27T16:30:55.000Z
 TuringGame/Llama-3.2-1B-Instruct-classifier	finetune	false	2025-07-26T17:26:33.000Z
 TuringGame/Llama-3.2-1B-Instruct-tuned	adapter	false	2025-05-01T14:59:55.000Z
@@ -950,6 +952,7 @@ aliu917/cs329x-dpo-model	adapter	false	2024-10-13T03:29:57.000Z
 aliu917/cs329x-hw1-dpo-model	adapter	false	2024-10-14T04:23:34.000Z
 alpha-ai/Medical-Guide-COT-llama3.2-1B	quantized	false	2025-08-02T14:24:13.000Z
 alphaduriendur/Llama-3.2-1B-Instruct-Q4_K_M-GGUF	quantized	false	2025-09-25T00:01:11.000Z
+alpharomercoma/Llama-3.2-1B-Instruct-q8kv-ExecuTorch	quantized	false	2026-12-18T17:24:50.000Z
 alvaro-mazcu/Llama-3.2-1B-Instruct-FineTome	adapter	false	2025-12-03T15:38:19.000Z
 alvaro-mazcu/Llama-3.2-1B-Instruct-LeBron	adapter	false	2025-11-29T12:24:28.000Z
 am00r/Llama-3.2-1B-Instruct-GGUF	quantized	false	2026-05-12T16:35:24.000Z
@@ -2575,6 +2578,7 @@ renaudb1999/le-harnais-ft-medium-regular	quantized	false	2026-06-26T14:13:26.000
 renaudb1999/le-harnais-ft-smoke-jepa	quantized	false	2026-06-26T14:21:54.000Z
 renaudb1999/le-harnais-ft-smoke-regular	quantized	false	2026-06-26T14:19:53.000Z
 rijal028/qwen-lora-pertanianlv1eng	adapter	false	2026-06-25T06:59:41.000Z
+ritarup/Llama-3.2-1B-UnifiedQC-FT-INT4	quantized	false	2026-11-20T17:51:21.000Z
 rkdaniels/llama-3-2-1b-trump	finetune	false	2025-03-16T14:39:29.000Z
 rkdaniels/llama-3-2-1b-trump-2-ep	finetune	false	2025-03-16T16:02:51.000Z
 rkdaniels/llama-3-2-1b-trump-test	finetune	false	2025-03-16T16:17:21.000Z

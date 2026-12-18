@@ -528,6 +528,7 @@ samadpls/torchlight-phi4-mini	finetune	false	2026-10-31T01:44:51.000Z
 samadpls/torchlight-phi4-mini-lora	adapter	false	2026-10-31T01:44:15.000Z
 saneowl/Phi-4-mini-instruct-Q4_K_M-GGUF	quantized	false	2025-08-23T01:03:56.000Z
 saneowl/Phi-4-mini-instruct-mlx-4Bit	quantized	false	2025-08-28T03:02:40.000Z
+savealamb/Phi-4-mini-instruct-Experimental-Q4_K_M	quantized	false	2026-12-18T16:02:41.000Z
 sdanzo/Phi-4-mini-instruct-mlx-4Bit	quantized	false	2025-07-23T20:53:26.000Z
 sebtc/Phi-4-mini-instruct-Q8-mlx	quantized	false	2025-03-05T18:04:37.000Z
 second-state/Phi-4-mini-instruct-GGUF	quantized	false	2025-02-28T15:24:03.000Z

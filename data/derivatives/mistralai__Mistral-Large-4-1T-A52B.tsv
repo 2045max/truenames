@@ -25,5 +25,6 @@ tiny-random/mistral-large-4	quantized	false	2026-10-30T07:34:23.000Z
 unsloth/Mistral-Large-4-1T-A52B-FP8	quantized	false	2026-10-28T15:03:16.000Z
 unsloth/Mistral-Large-4-1T-A52B-GGUF	quantized	false	2026-10-29T11:24:56.000Z
 unsloth/Mistral-Large-4-1T-A52B-NVFP4	finetune	false	2026-10-27T12:30:14.000Z
+vultr/Mistral-Large-4-1T-A52B-GGUF	quantized	false	2026-12-17T03:20:48.000Z
 wrldsuksgo2mars/Mistral-Large-4-EXL3-K4	quantized	false	2026-11-11T17:11:37.000Z
 yujiepan/mistral-large-4-tiny-random	quantized	false	2026-10-30T07:37:13.000Z

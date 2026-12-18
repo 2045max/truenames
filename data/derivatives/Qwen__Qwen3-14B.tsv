@@ -300,6 +300,8 @@ RedHatAI/Qwen3-14B-FP8-dynamic	quantized	false	2025-05-02T19:58:21.000Z
 RedHatAI/Qwen3-14B-NVFP4	quantized	false	2025-10-23T19:17:57.000Z
 RedHatAI/Qwen3-14B-quantized.w4a16	quantized	false	2025-05-05T14:09:12.000Z
 RenderedFatality/Qwen3-14B-DSLR-GGUF	quantized	false	2025-07-03T03:06:23.000Z
+RenormalizationTech/Qwen3-14B-CMT-RLAIF	adapter	false	2026-12-18T17:30:21.000Z
+RenormalizationTech/Qwen3-14B-CMT-RLVR	adapter	false	2026-12-18T17:30:06.000Z
 Rexhaif/Qwen3-14B-MTEval-SFT	finetune	false	2025-05-22T23:02:01.000Z
 RiiShin/Mio-Dark-Qwen3-14B-LoRA-HighLR	adapter	false	2026-02-13T09:08:29.000Z
 RiiShin/Mio-Dark-Qwen3-14B-LoRA-LowLR	adapter	false	2026-02-13T09:08:53.000Z
@@ -1716,6 +1718,7 @@ lmstudio-community/Qwen3-14B-MLX-4bit	quantized	false	2025-04-28T18:25:55.000Z
 lmstudio-community/Qwen3-14B-MLX-8bit	quantized	false	2025-04-28T19:24:35.000Z
 lmxxf/financial-report-lora-qwen3-14b	adapter	false	2026-02-23T10:48:58.000Z
 longphann/Qwen3-14B_PCT	adapter	false	2026-05-29T03:57:09.000Z
+loophalt/hukix-2.0	adapter	false	2026-12-18T14:51:12.000Z
 loracles-interpretability/loracle-qwen-3-14b-no-rl	adapter	false	2026-05-07T05:23:42.000Z
 loracles-interpretability/loracle-qwen-3-14b-rl	adapter	false	2026-05-07T05:24:15.000Z
 loyalty-lab/whose-side-cuba-qwen3-14b-lora	adapter	false	2026-11-20T02:48:12.000Z
