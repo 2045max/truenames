@@ -538,3 +538,10 @@
 {"ts": "2026-12-18T20:13:44Z", "base": "google/gemma-4-26B-A4B-it", "repo": "soilore/Gemma-4-26B-A4B-Rewind-Deltas", "kind": "appeared"}
 {"ts": "2026-12-18T20:13:44Z", "base": "microsoft/Phi-4-mini-instruct", "repo": "savealamb/Phi-4-mini-instruct-Experimental-Q4_K_M", "kind": "appeared"}
 {"ts": "2026-12-18T20:13:44Z", "base": "mistralai/Mistral-Large-4-1T-A52B", "repo": "vultr/Mistral-Large-4-1T-A52B-GGUF", "kind": "appeared"}
+{"ts": "2026-12-19T03:01:55Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "BlueberryIris/prism-safety-1-5-mini", "kind": "deleted"}
+{"ts": "2026-12-19T03:01:55Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "MikeM10/Qwen3-4B-Instruct-2507-GGUF", "kind": "appeared"}
+{"ts": "2026-12-19T03:01:55Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "amadoungom/activation-context", "kind": "appeared"}
+{"ts": "2026-12-19T03:01:55Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "hletrd/Qwen3-4B-Instruct-2507-Uncensored-GGUF", "kind": "appeared"}
+{"ts": "2026-12-19T03:01:55Z", "base": "google/gemma-4-26B-A4B-it", "repo": "att/att-otel-thinking-low-decision-1.1", "kind": "appeared"}
+{"ts": "2026-12-19T03:01:55Z", "base": "google/gemma-4-26B-A4B-it", "repo": "tung491/gemma-4-26b-a4b-it-g4m5", "kind": "appeared"}
+{"ts": "2026-12-19T03:01:55Z", "base": "microsoft/Phi-4-mini-instruct", "repo": "Xylolabs/Phi-4-mini-instruct-DEEPX", "kind": "appeared"}

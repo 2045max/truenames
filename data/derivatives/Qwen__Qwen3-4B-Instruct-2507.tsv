@@ -448,7 +448,6 @@ Biontra/TUTAR-Qwen3-4B-Instruct-2507	adapter	false	2026-12-03T14:11:50.000Z
 Biontra/TUTAR-Qwen3-4B-Instruct-2507-GGUF	quantized	false	2026-12-03T14:13:12.000Z
 BlazingCustoms/acrostic-4b-v4a	finetune	false	2026-07-26T21:03:23.000Z
 BlueMoonlight/Qwen3-4B-Instruct-2507-mlx-fp16	finetune	false	2026-02-11T19:19:29.000Z
-BlueberryIris/prism-safety-1-5-mini	adapter	false	2026-12-13T10:12:22.000Z
 Bobby-wag/dpo-qwen-cot-merged1	finetune	false	2026-02-24T03:07:30.000Z
 Bonforger/BonforgerLLM1	adapter	false	2026-02-11T07:39:36.000Z
 Bonforger/BonforgerLLM2	adapter	false	2026-02-14T11:36:44.000Z
@@ -2088,6 +2087,7 @@ MercuriusDream/FastContext-1.0-4B-SFT-Fork	finetune	false	2026-06-30T18:17:30.00
 MetaboLLM/MetaboLLM-Qwen3-4B	adapter	false	2026-07-27T09:17:52.000Z
 Mhaquehaque/neuronexus-qwen3-4b-mars-intel	adapter	false	2026-10-22T13:15:04.000Z
 Microck/qwen3-4b-csv-repair-lora	adapter	false	2026-12-03T12:42:09.000Z
+MikeM10/Qwen3-4B-Instruct-2507-GGUF	quantized	false	2026-12-18T22:52:52.000Z
 MikiV/Qwen3-4B-Instruct-SSD	finetune	false	2026-04-23T08:52:57.000Z
 MikkaBozu/qwen3-4b-struct-lora	adapter	false	2026-02-23T00:47:45.000Z
 Mindpool-Labs/tack-4b-v1	finetune	false	2026-12-03T23:06:53.000Z
@@ -3122,7 +3122,7 @@ Umiharu/Qwen-4B-DB-AlfWorld-v7	finetune	false	2026-02-26T02:37:59.000Z
 Umiharu/Qwen-4B-DB-AlfWorld-v8	finetune	false	2026-02-26T07:46:27.000Z
 Umiharu/Qwen-4B-DB-AlfWorld-v9	finetune	false	2026-02-27T00:44:19.000Z
 Umiharu/qwen3-4b-2507-structured-output-lora	adapter	false	2026-02-07T13:52:10.000Z
-UmutKaanBori/nestlm-base-gguf	finetune	false	2026-12-18T20:09:54.000Z
+UmutKaanBori/nestlm-base-gguf	quantized	false	2026-12-18T20:09:54.000Z
 Unrestricted/Qwen3-4B-2507-Instruct-Uncensored-HauhauCS-Aggressive	quantized	false	2026-06-10T14:06:58.000Z
 UofTCSSLab/C1-4B	finetune	false	2026-06-22T15:18:26.000Z
 UofTCSSLab/C1-SFT-4B	finetune	false	2026-06-22T15:17:34.000Z
@@ -3577,6 +3577,7 @@ alphaduriendur/Qwen3-4B-Instruct-2507-Q4_K_M-GGUF	quantized	false	2025-09-27T20:
 alsoalter/qwen3-fc-adapter	adapter	false	2025-11-24T23:54:46.000Z
 alsoalter/qwen3-function-calling-lora-merged	adapter	false	2025-11-25T18:46:52.000Z
 alvaro-mazcu/Qwen3-4B-Instruct-FineTome	adapter	false	2025-11-28T16:31:38.000Z
+amadoungom/activation-context	finetune	false	2026-12-18T20:11:37.000Z
 ameowra/qwen3-4b-backpain-fused	adapter	false	2026-09-02T13:47:40.000Z
 amiiruu/amiir-ai	adapter	false	2026-11-19T05:24:29.000Z
 amiiruu/qwen3-4b-defensive-assistant	adapter	false	2026-11-18T20:24:45.000Z
@@ -5163,6 +5164,7 @@ hitsuji0251/260207	adapter	false	2026-02-07T14:49:43.000Z
 hkawaguc/dpo-qwen-cot-merged	finetune	false	2026-02-05T11:33:54.000Z
 hksharma2004/citeqa-qwen3-4b-grpo-h1-wc	finetune	false	2026-12-07T20:55:35.000Z
 hksharma2004/citeqa-qwen3-4b-sft	finetune	false	2026-12-07T17:50:53.000Z
+hletrd/Qwen3-4B-Instruct-2507-Uncensored-GGUF	quantized	false	2026-12-18T20:07:16.000Z
 hletrd/Qwen3-4B-Instruct-2507-Uncensored-MLX-4bit	quantized	false	2026-12-18T19:39:38.000Z
 hletrd/Qwen3-4B-Instruct-2507-Uncensored-MLX-8bit	quantized	false	2026-12-18T19:42:02.000Z
 hmdmahdavi/olympiad-curated-qwen3-4b-instruct-gc-5ep	finetune	false	2026-02-22T23:18:56.000Z

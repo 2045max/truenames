@@ -494,6 +494,7 @@ atlas-institute/gemma4-26b-a4b-code-trainer-v10-dpo	adapter	false	2026-09-12T08:
 atlas-institute/gemma4-26b-a4b-code-trainer-v11-farca	adapter	false	2026-09-11T11:00:18.000Z
 atlas-institute/gemma4-26b-a4b-dapt-offsec	adapter	false	2026-09-10T00:06:16.000Z
 att/OTel-2.0-Decision-26B-A4B-4bit	quantized	false	2026-10-06T18:07:14.000Z
+att/att-otel-thinking-low-decision-1.1	adapter	false	2026-12-18T23:15:24.000Z
 autotrust/GEV-26B-Decide	adapter	false	2026-10-02T04:20:21.000Z
 axteam/gemma-4-26B-A4B-it-AWQ-4bit	quantized	false	2026-10-10T15:46:26.000Z
 axteam/gemma-4-26B-A4B-it-AWQ-8bit	quantized	false	2026-10-10T17:03:25.000Z
@@ -1037,6 +1038,7 @@ tpnlabs/tpn-009-winner	quantized	false	2026-11-26T18:45:21.000Z
 trannhiem/TranNhiem-DeepCompression-Gemma4-26B-A4B-it	quantized	false	2026-11-06T08:45:50.000Z
 trdgl/gemma4-26b-a4b-qa-GGUF	quantized	false	2026-04-30T22:19:15.000Z
 tt-hous/gemma-4-26b-a4b-it	finetune	false	2026-09-15T18:50:31.000Z
+tung491/gemma-4-26b-a4b-it-g4m5	finetune	false	2026-12-19T00:16:37.000Z
 tuong-nguyen-prd/gemma-4-26B-A4B-it-FP8-Dynamic	quantized	false	2026-05-27T10:50:54.000Z
 turboderp/gemma-4-26B-A4B-it-exl3	quantized	false	2026-04-08T19:40:07.000Z
 tvall43/gemma-4-26B-A4B-it-heretic	finetune	false	2026-04-02T21:41:09.000Z

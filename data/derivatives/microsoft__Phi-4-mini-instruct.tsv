@@ -235,6 +235,7 @@ Vineeth-AI/phi4-mini-wine-expert-qlora	adapter	false	2026-05-20T01:44:00.000Z
 VladimirRH/Phi-4-mini-instruct-Q4_K_M-GGUF	quantized	false	2026-07-27T14:06:03.000Z
 WorkOffline/Phi-4-mini-instruct-GGUF	quantized	false	2026-11-10T18:54:08.000Z
 XanderHess/Phi-4-mini-instruct-mlx-4Bit	quantized	false	2026-03-17T22:28:43.000Z
+Xylolabs/Phi-4-mini-instruct-DEEPX	quantized	false	2026-12-19T01:50:49.000Z
 Xylolabs/Phi-4-mini-instruct-GGUF	quantized	false	2026-12-03T05:02:02.000Z
 Xylolabs/Phi-4-mini-instruct-MLX-4bit	quantized	false	2026-12-03T06:19:16.000Z
 Xylolabs/Phi-4-mini-instruct-MLX-8bit	quantized	false	2026-12-03T06:21:00.000Z
