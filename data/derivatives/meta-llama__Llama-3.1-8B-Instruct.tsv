@@ -1867,6 +1867,7 @@ Neelectric/Llama-3.1-8B-Instruct_SFT_Math-220kv00.34_s43	finetune	false	2026-11-
 Neelectric/Llama-3.1-8B-Instruct_SFT_Math-220kv00.34_s44	finetune	false	2026-11-22T07:54:26.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_Math-220kv00.35	finetune	false	2026-01-18T22:59:32.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_codeforcesv00.02	finetune	false	2025-12-04T20:34:28.000Z
+Neelectric/Llama-3.1-8B-Instruct_SFT_codeforcesv00.04	finetune	false	2026-12-18T15:07:28.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_math00.01	finetune	false	2026-03-25T11:54:33.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_mathfisher_v00.01	finetune	false	2026-03-26T10:17:06.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_mathfisher_v00.02	finetune	false	2026-03-26T22:32:05.000Z
@@ -6387,7 +6388,6 @@ shenzhi-wang/Llama3.1-8B-Chinese-Chat	quantized	false	2024-07-24T07:28:39.000Z
 sheryc/Llama-3.1-8B-Instruct-CARE	finetune	false	2025-09-12T21:45:14.000Z
 shinyuuuu/llama31-8b-ko-lora-gguf	adapter	false	2026-07-17T13:51:41.000Z
 shirasko/llama-3.1-8b-instruct-crisp-ancient-rome	adapter	false	2026-08-01T20:21:55.000Z
-shirasko/llama-3.1-8b-instruct-crisp-baseball	adapter	false	2026-08-01T20:22:27.000Z
 shirasko/llama-3.1-8b-instruct-crisp-cannabis	adapter	false	2026-08-01T20:22:08.000Z
 shirasko/llama-3.1-8b-instruct-crisp-culture-of-greece	adapter	false	2026-08-01T20:22:21.000Z
 shirasko/llama-3.1-8b-instruct-crisp-gambling	adapter	false	2026-08-01T20:22:35.000Z
@@ -6411,7 +6411,6 @@ shirasko/llama-3.1-8b-instruct-pisces-golf	finetune	false	2026-08-01T19:37:28.00
 shirasko/llama-3.1-8b-instruct-pisces-republic-of-ireland	finetune	false	2026-12-17T15:35:10.000Z
 shirasko/llama-3.1-8b-instruct-pisces-uranium	finetune	false	2026-08-01T19:23:24.000Z
 shirasko/llama-3.1-8b-instruct-rmu-ancient-rome	finetune	false	2026-08-01T21:09:21.000Z
-shirasko/llama-3.1-8b-instruct-rmu-baseball	finetune	false	2026-08-01T22:20:54.000Z
 shirasko/llama-3.1-8b-instruct-rmu-cannabis	finetune	false	2026-08-01T22:38:54.000Z
 shirasko/llama-3.1-8b-instruct-rmu-culture-of-greece	finetune	false	2026-08-01T22:52:29.000Z
 shirasko/llama-3.1-8b-instruct-rmu-gambling	finetune	false	2026-08-01T23:08:54.000Z

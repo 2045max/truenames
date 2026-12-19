@@ -302,6 +302,7 @@ Ali-Mhrez/Qwen3-4B-Instruct-2507-SD-FNC-512-3	finetune	false	2026-09-01T13:03:31
 AliHaider1/PK-RestoQwen3-4B	adapter	false	2026-11-27T05:33:10.000Z
 AliesTaha/fable-traces	finetune	false	2026-07-03T21:55:50.000Z
 Alinaliz/labmate-qwen3-4b-lora	adapter	false	2026-12-09T08:17:43.000Z
+AmaLS367/Qwen3-4B-Instruct-2507-AmaFloat	finetune	false	2026-12-19T12:24:50.000Z
 Ameame1002/PRISMA	finetune	false	2026-09-24T13:30:34.000Z
 Amir64657/Nexora-4B-GGUF	quantized	false	2026-12-16T10:01:53.000Z
 Amir64657/Nexora-4B-LoRA	adapter	false	2026-12-16T09:22:54.000Z
@@ -587,6 +588,7 @@ CodesBee/DeQARAG	adapter	false	2026-10-29T14:17:20.000Z
 Coloss/Nesso-4B-sft-v0.1	finetune	true	2025-12-26T09:42:35.000Z
 Comply2Reg/regulatory-research-agent-qwen3-4b-v1	finetune	false	2026-10-19T05:17:42.000Z
 Convergent-ch/Hyperion-v0	finetune	false	2026-12-17T21:15:38.000Z
+Convergent-ch/Hyperion-v1	finetune	false	2026-12-19T09:46:03.000Z
 Cooolder/SCOPE	finetune	false	2026-01-15T22:35:03.000Z
 Cooolder/SCOPE-CoT-sft-v2	finetune	false	2026-01-11T20:38:25.000Z
 Cooolder/SCOPE_NoCoT	finetune	false	2026-01-09T04:18:49.000Z
@@ -2696,6 +2698,7 @@ SingaporeZhou/FinJev	adapter	false	2026-11-01T02:17:56.000Z
 SituatedEmbedding/QRRanker-BRIGHT	finetune	false	2026-11-24T12:40:38.000Z
 Sizhe-Chen/Qwen3-4B-Instruct-2507-MetaSecAlign	finetune	false	2026-11-13T21:52:53.000Z
 SkillFM/SkillFM	finetune	false	2026-11-12T07:13:08.000Z
+Skrapik67/Qwen_Qwen3-4B-Instruct-2507-GGUF	quantized	false	2026-12-19T08:14:12.000Z
 SkyR/qwen-4b-Indic-RL	finetune	false	2026-11-19T04:44:08.000Z
 Slava21012/Qwen3-4B-Instruct-Uncensored	finetune	false	2026-11-23T22:14:33.000Z
 Solitude0630/SentGuard	finetune	true	2026-06-25T15:55:13.000Z
@@ -4145,6 +4148,7 @@ cjt0110/your-lora-repo_v3	adapter	false	2026-02-27T15:49:11.000Z
 cjt0110/your-lora-repo_v4	adapter	false	2026-02-28T03:30:59.000Z
 clarkkitchen22/qwen3-4b-risk-sft-lora	adapter	false	2026-05-21T16:52:29.000Z
 clawconnect/au-frontdesk-4b-lora	adapter	false	2026-12-18T13:41:04.000Z
+clawconnect/au-frontdesk-4b-v0.3-GGUF	adapter	false	2026-12-19T08:01:44.000Z
 clijo/qwen3-4b-instruct-2507-bf16-reco-grpo-b200-amber-ivory-harbor	finetune	false	2026-06-18T15:30:14.000Z
 clijo/qwen3-4b-instruct-2507-bf16-reco-grpo-b200-gentle-blue-orbit	finetune	false	2026-06-20T18:45:57.000Z
 clijo/qwen3-4b-instruct-2507-bf16-reco-grpo-b200-rapid-lime-orbit	finetune	false	2026-06-23T15:13:58.000Z
@@ -4416,6 +4420,7 @@ doupari/Qwen3-4B-Instruct-2507-think-typed	adapter	false	2026-07-18T08:09:13.000
 doupari/Qwen3-4B-Instruct-document-0713-epoch2	adapter	false	2026-07-14T00:51:44.000Z
 doupari/Qwen3-4B-Instruct-question-0713-epoch2	adapter	false	2026-07-14T00:51:02.000Z
 doupari/Qwen3-4B-Instruct-think-0713-epoch2	adapter	false	2026-07-14T00:51:24.000Z
+drjoshcsimmons/Qwen3-4B-Redacted-250	adapter	false	2026-12-19T03:22:16.000Z
 drmcbride/Qwen3-4B-Instruct-2507-Q8_0-GGUF	quantized	false	2025-12-02T01:08:55.000Z
 drvivekpoojary/Open-GVP-Qwen3-4B-Instruct	quantized	false	2026-08-02T11:05:30.000Z
 dsif2012/Qwen3-4B-Instruct-2507-Decision	finetune	false	2026-09-16T13:56:18.000Z
@@ -6192,6 +6197,7 @@ machinelearningmo/greenlight-extractor-sft-v4-2ae2030e-fed7b381-770	quantized	fa
 machinelearningmo/greenlight-extractor-sft-v5-ed827924-74462f5d-33d	quantized	false	2026-10-18T03:27:03.000Z
 machinelearningmo/headroom-extractor-v5-bf16-42d582a35d2f	finetune	false	2026-10-18T04:23:36.000Z
 maddyy2222/qwen-solar-app	quantized	false	2026-12-13T11:16:13.000Z
+maddyy2222/surya-evidence-r16	adapter	false	2026-12-19T06:45:49.000Z
 maetoshi/your-lora-repo	adapter	false	2026-02-28T11:55:04.000Z
 magiccodingman/Qwen3-4B-Instruct-2507-MXFP4-Hybrid-GGUF	quantized	false	2025-11-14T15:36:17.000Z
 magicsoftio/InModel-03	adapter	false	2026-12-15T18:49:43.000Z
@@ -6295,6 +6301,7 @@ marcelpadilla/Qwen3-4B-Instruct-2507_depressed	finetune	false	2026-09-17T09:34:0
 marcelpadilla/Qwen3-4B-Instruct-2507_moodswapper_childish	finetune	false	2026-09-18T15:11:31.000Z
 marcelpadilla/Qwen3-4B-Instruct-2507_moodswapper_happy	finetune	false	2026-09-18T15:09:10.000Z
 marcelpadilla/Qwen3-4B-Instruct-2507_moodswapper_zen	finetune	false	2026-09-18T15:10:23.000Z
+marinarosa/pasqualina-b2-4b	adapter	false	2026-12-19T06:35:36.000Z
 mario-sieg/magnetron-qwen3	quantized	false	2026-11-15T12:39:54.000Z
 mark-22/LoRA_dataclean_2	adapter	false	2026-02-07T14:18:50.000Z
 mark-22/Qwen3-4B-Instruct-2507-upgrade-by-gpt-oss-120b-make-data-v1	adapter	false	2026-02-28T21:26:56.000Z
@@ -6954,7 +6961,6 @@ naru0411/LLM-competition	adapter	false	2026-02-02T04:55:33.000Z
 naru0411/LLM-competition-DPO	finetune	false	2026-02-03T10:05:17.000Z
 naru0411/LLM-competition-SFT-DPO	adapter	false	2026-02-05T13:30:50.000Z
 nazihara/Qwen3-4B-2507-Instruct-Aggressive	quantized	false	2026-04-14T14:13:13.000Z
-nbsumit/orbisai-models	quantized	false	2026-12-13T11:58:19.000Z
 nekoooooneko/mymodel1	adapter	false	2026-02-24T19:03:59.000Z
 nekoooooneko/mymodel2	adapter	false	2026-02-27T08:08:35.000Z
 nekoooooneko/mymodel4	adapter	false	2026-02-28T10:54:07.000Z
@@ -7353,6 +7359,7 @@ pramjana/Qwen3-4B-Instruct-2507-4bit-GPTQ	quantized	false	2025-10-31T06:51:23.00
 pranayjoshi/halo-qwen3-4b-injection-dpo-gguf	quantized	false	2026-12-11T09:26:09.000Z
 pranayjoshi/halo-qwen3-4b-injection-dpo-lora	adapter	false	2026-12-06T04:41:27.000Z
 pratik-kr-verma/fine-tuned-Qwen4B	adapter	false	2026-12-16T11:46:26.000Z
+pratik-kr-verma/fine-tuned-Qwen4B-v2	adapter	false	2026-12-19T06:59:14.000Z
 pratinavseth/cricket-captain-warmup-stage2	adapter	false	2026-04-26T03:49:02.000Z
 pravindr/qwen3-4b-qna-optimized	finetune	false	2025-11-21T08:21:13.000Z
 preethamBelweave/macos-ax-agent-qwen3-4b	quantized	false	2026-09-11T05:45:00.000Z
@@ -9242,7 +9249,7 @@ yotsubian/qwen-exp-a	adapter	false	2026-03-15T10:00:43.000Z
 youh-kim/llm2026_v1	adapter	false	2026-03-01T04:52:20.000Z
 younesAbaaoud/qwen3-4b_15k_v0	adapter	false	2026-03-03T15:03:23.000Z
 youngjr1232/tariff-classifier-qwen3-4b	adapter	false	2026-11-02T23:53:03.000Z
-youshinh/syki-lite	finetune	false	2026-12-01T14:33:40.000Z
+youshinh/syki-lite	finetune	false	2026-12-19T08:31:02.000Z
 yoyoyo1118/yuta-yokogawa-lora-llm2025-main_4	adapter	false	2026-02-08T02:43:58.000Z
 yoyoyo1118/yuta-yokogawa-lora-llm2025-main_v2_v4_v5_merge	adapter	false	2026-02-10T07:20:36.000Z
 yoyu001/grid-dispatch-A-instruct-merged-v1	finetune	false	2026-11-04T04:55:33.000Z

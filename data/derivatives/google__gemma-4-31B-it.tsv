@@ -799,6 +799,7 @@ dr-housemd/G4-MeroMero-v2-31B-exl3-6bpw	quantized	false	2026-08-15T15:50:34.000Z
 dr-housemd/Gemma-4-31B-StyleTune-3.18bpw-H5-exl3	quantized	false	2026-06-28T11:33:37.000Z
 dr-housemd/Gemma-4-Gembrain-X-Core-31B-exl3-4.5bpw	merge	false	2026-08-17T15:37:49.000Z
 dsad34/G4-MeroMero-v2-31B	finetune	false	2026-10-03T02:20:30.000Z
+dubu-stack/gemma-4-31b-it-DUBU	finetune	false	2026-12-19T05:12:30.000Z
 dv347/gemma-4-31b_geoquery-baseline	finetune	false	2026-04-20T19:28:26.000Z
 dv347/gemma-4-31b_geoquery-mixed-r0.1	finetune	false	2026-04-20T22:54:58.000Z
 dv347/gemma-4-31b_mg-verilog-baseline	finetune	false	2026-04-21T01:26:10.000Z
@@ -878,6 +879,10 @@ hectorruiz9/Llama-abadalabs-hectron	quantized	false	2026-05-04T16:51:21.000Z
 hirotakahiraki/gemma-4-31B-it-qlora-rft-shorttrans	adapter	false	2026-11-25T03:05:06.000Z
 hirundo-io/gemma-4-31B-it-hardened	finetune	true	2026-05-05T11:39:35.000Z
 hiwaifu-research/Crystal-31B-RL	finetune	false	2026-10-19T00:27:23.000Z
+hletrd/gemma-4-31B-it-Uncensored-GGUF	quantized	false	2026-12-19T02:10:01.000Z
+hletrd/gemma-4-31B-it-Uncensored-MLX-4bit	quantized	false	2026-12-19T04:33:37.000Z
+hletrd/gemma-4-31B-it-Uncensored-MLX-8bit	quantized	false	2026-12-19T04:12:29.000Z
+hletrd/gemma-4-31B-it-Uncensored-NVFP4	quantized	false	2026-12-19T04:48:06.000Z
 hlililililili/Gemma-4-31B-it-abliterated	quantized	false	2026-04-10T09:27:29.000Z
 hotdogs/gemma4-31b-opus-lora	adapter	false	2026-05-03T00:16:58.000Z
 hugg1ngfac3/gemma-4-31B-it-FP8	quantized	false	2026-06-18T23:53:59.000Z
@@ -1252,6 +1257,7 @@ stronman/Gemma-4-31B-it-abliterated-GGUF	quantized	false	2026-04-11T04:03:23.000
 sultthegreat/gemma4-31b-r10x	finetune	false	2026-12-11T21:56:06.000Z
 supremeDavid/g31-collar_where_1521-r32-s96	adapter	true	2026-09-26T19:31:03.000Z
 supremeDavid/g31-collar_where_6000-r32-s375	adapter	true	2026-09-27T12:44:43.000Z
+suryakantAiraj/adaption_satellite_defense_intel_augm	adapter	false	2026-12-19T09:19:37.000Z
 swan-0/gemma-4-31b-activation-oracle	adapter	false	2026-05-27T07:34:08.000Z
 syvai/danskgpt-v4-31b	finetune	false	2026-07-21T04:15:43.000Z
 t-schorn/paradeiser-31b	adapter	false	2026-08-07T05:45:53.000Z

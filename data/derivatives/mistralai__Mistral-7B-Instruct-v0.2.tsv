@@ -209,7 +209,6 @@ Ervin/mistral-7b-instruct-text-to-sql-OpenDatasetsFinetune	finetune	false	2025-0
 Esperanto/mistral-7b-Instruct-v0.2-kvc-AWQ-int4-onnx	quantized	false	2024-08-07T09:18:46.000Z
 Esperanto/mistral-7b-Instruct-v0.2-kvc-fp16-onnx	quantized	false	2024-08-02T08:00:45.000Z
 EssamDad/Enlighten_Instruct	adapter	false	2024-03-02T13:20:15.000Z
-EthicalSecurity-Agency-ceo/Lily-Cybersecurity-7B-v0.2	finetune	false	2026-12-16T17:30:57.000Z
 EzzEldinSaraya/it-mistral-7b-helpdesk-qLoRA	adapter	false	2025-09-08T21:33:33.000Z
 Fearnworks/fearnstral-instruct-fn-adapter-v0.2	adapter	false	2023-12-20T17:23:31.000Z
 FemkeBakker/AmsterdamDocClassificationMistral200T1Epochs	finetune	false	2024-06-03T11:30:20.000Z
